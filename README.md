@@ -1,6 +1,6 @@
 # Everybody Codes solutions in Rust by TBali
 
-![rust v1.85](https://shields.io/badge/rust-1.85-blue?logo=rust)
+![rust v1.98](https://shields.io/badge/rust-1.98-blue?logo=rust)
 ![build](https://img.shields.io/github/actions/workflow/status/tbali0524/everybody-codes-rust/qa.yml)
 ![progress](https://img.shields.io/badge/progress%20⭐-12-yellow)
 ![license](https://img.shields.io/github/license/tbali0524/everybody-codes-rust)
@@ -20,13 +20,14 @@ rustup update stable
 cargo version
 cargo tree
 # -- lint
-cargo audit
+cargo audit # needs cargo plugin: cargo-audit
 cargo check
 cargo fmt
 cargo clippy
 # -- doc
 cargo doc --no-deps --document-private-items --open
 # -- test
+cargo nextest run # needs cargo plugin: <https://nexte.st/>
 cargo test
 cargo test 2024
 cargo test 2024q01
@@ -38,20 +39,20 @@ cargo run -- 2024
 cargo run -- 2024 1
 # -- run
 cargo build --release
-target/release/ec.exe
-target/release/ec.exe 2024
-target/release/ec.exe 2024 1
+target/release/ec
+target/release/ec 2024
+target/release/ec 2024 1
 cargo run --release
 # -- shortcut run (Windows)
 ./ec.bat
 ./ec.bat 2024
 ./ec.bat 2024 1
 ./ec.bat --help
-# -- shortcut qa+run (Windows)
-./qa.bat
 # -- cleanup
 cargo clean
 ```
+
+See also the [justfile](./justfile) for possible usage.
 
 ## Adding a new solution
 
