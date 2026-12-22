@@ -5,7 +5,7 @@ name = "everybody-codes-rust"
 version = "0.1.0"
 authors = ["Balint Toth"]
 edition = "2024"
-rust-version = "1.98"
+rust-version = "1.100"
 description = "Everybody Codes puzzle solutions in Rust by TBali"
 homepage = "https://everybody.codes/"
 repository = "https://github.com/tbali0524/everybody-codes-rust"
@@ -22,4 +22,4 @@ name = "ec"
 
 [dependencies]
 indicatif = {version = "0.18", features = ["rayon"]} # used by run_puzzles()
-rayon = "1.11" # used by run_puzzles()
+rayon = "1.12" # used by run_puzzles()

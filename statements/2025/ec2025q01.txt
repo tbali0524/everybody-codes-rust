@@ -1,0 +1,36 @@
+The Song of Ducks and Dragons [ 2025 ]
+
+Quest 1: Whispers in the Shell
+
+https://everybody.codes/event/2025/quests/1
+
+Part I
+There's something remarkable about the eggshell you hatched from. Faintly glowing dots and lines cover its entire surface. Even stranger is the fact that you understand what they mean! Is it a unique language that all members of your species are born knowing?
+After taking a closer look, it turns out that the eggshell has three separate sections. Each section contains a list of names and a list of instructions specifying how to navigate through the list of names. Before executing the first instruction, you are at the first name of the list. Each instruction begins with the letter  R  or  L , followed by a certain number, which simply indicates how many positions to move to the (R)ight or to the (L)eft from your current position.
+You're taking a closer look at the first section ( your notes ). The description says that if you can't follow the full instruction without going off the list, you do as many moves as you can to stay on it. For example, if the next instruction is  L3  and you are at the second name of the list, you move only one position to the left. The description additionally states that the name you land on at the end of the entire process represents the name of the dragonduck inside the egg! So, you're a dragonduck, and you'll find out your name soon!
+Example based on the following notes:
+Vyrdax,Drakzyph,Fyrryn,Elarzris
+
+R3,L2,R3,L1
+Start at the first name on the list: Vyrdax:
+  ↓
+Vyrdax  Drakzyph  Fyrryn  Elarzris
+The first instruction is  R3  , so you move three positions to the right, landing on Elarzris:
+                             ↓
+Vyrdax  Drakzyph  Fyrryn  Elarzris
+The next instruction is  L2  , so you move two positions to the left, landing on Drakzyph:
+           ↓
+Vyrdax  Drakzyph  Fyrryn  Elarzris
+The next instruction is  R3  , but the list is too short for that move. Instead, you move as far as possible - to Elarzris:
+                             ↓
+Vyrdax  Drakzyph  Fyrryn  Elarzris
+The final instruction is  L1  , moving one position left to  Fyrryn . This is where the process ends:
+                    ↓
+Vyrdax  Drakzyph  Fyrryn  Elarzris
+What is your name?
+
+Part II
+...
+
+Part III
+...
