@@ -9,6 +9,15 @@
 |[2026](#2026)|![-](https://img.shields.io/badge/stars%20⭐-0-red)       |
 |__Total__    |![total](https://img.shields.io/badge/stars%20⭐-12-yellow)   |
 
+## Legend
+
+- `-`   : not solved yet
+- `+`   : solved manually, all parts
+- `1`   : solved manually, part 1 only
+- `2`   : solved manually, part 1+2 only
+- `ai-a`: solved with AI assistance
+- `ai-s`: solved by AI agent autonomously
+
 ## Puzzles
 
 ### 2024

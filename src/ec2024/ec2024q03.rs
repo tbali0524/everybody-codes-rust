@@ -1,6 +1,6 @@
 //! [ec](https://everybody.codes/event/2024/quests/3)
 
-use crate::ec::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::ec::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Mining Maestro",
         solution: ("124", "2617", "10152"),
         example_solutions: vec![("35", "35", "29")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

@@ -2,7 +2,7 @@
 //!
 //! [ec](https://everybody.codes/event/YYYY/quests/DD)
 
-use crate::ec::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::ec::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {

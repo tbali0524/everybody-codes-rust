@@ -1,8 +1,8 @@
 //! Helper module to run any puzzle solution.
 
-use super::ansi::{ANSI_GREEN, ANSI_RESET, ANSI_YELLOW};
-use super::{PUZZLES, START_SEASON};
-use super::{PuzzleError, PuzzleExpected, PuzzleMetaData, Solver};
+use super::ansi::{ANSI_GREEN, ANSI_RED, ANSI_RESET, ANSI_YELLOW};
+use super::{MAX_DAYS, PUZZLES, START_SEASON};
+use super::{PuzzleError, PuzzleExpected, PuzzleMetaData, SolveMethod, Solver};
 use indicatif::ParallelProgressIterator;
 use rayon::prelude::*;
 use std::fs;
@@ -15,6 +15,21 @@ const MSG_FAIL: &str = "\x1b[1;37;41m[FAIL]\x1b[0m";
 const MSG_PASS_TOTAL: &str = "\x1b[1;37;42m[ OK ] All tests passed. \x1b[0m";
 const MSG_FAIL_TOTAL: &str = "\x1b[1;37;41m[FAIL] Some tests failed. \x1b[0m";
 const DURATION_THRESHOLD_MILLIS: u64 = 500; // puzzle duration printed in yellow if taking longer than this
+
+#[derive(Default)]
+struct PuzzleCounter {
+    pub seasons: usize,
+    pub puzzles: usize,
+    // pub skipped: usize,
+    pub failed: usize,
+    pub examples: usize,
+    pub not_solved: usize,
+    pub manual: usize,
+    pub manual_partial: usize,
+    pub ai_solved: usize,
+    pub ai_assisted: usize,
+    pub total: usize,
+}
 
 // ------------------------------------------------------------
 /// Runs multiple puzzles.
@@ -30,28 +45,42 @@ const DURATION_THRESHOLD_MILLIS: u64 = 500; // puzzle duration printed in yellow
 /// Returns true if all puzzles that were run passed.
 pub fn run_puzzles(year: Option<usize>, day: Option<usize>, parallel: bool) -> bool {
     let now = time::Instant::now();
-    let mut count_seasons = 0;
-    let mut count_puzzles = 0;
-    let mut count_examples = 0;
+    let mut counter = PuzzleCounter::default();
     let mut puzzle_list = Vec::new();
     for (idx_season, season_puzzles) in PUZZLES.iter().enumerate() {
-        if season_puzzles.is_none() {
-            continue;
-        }
         let season = START_SEASON + idx_season;
         if year.is_some() && year.unwrap() != season {
             continue;
         }
-        count_seasons += 1;
+        if season_puzzles.is_none() {
+            if idx_season < PUZZLES.len() - 1 {
+                counter.total += MAX_DAYS;
+                counter.not_solved += MAX_DAYS;
+            }
+            continue;
+        }
+        counter.seasons += 1;
         let season_puzzles = season_puzzles.unwrap();
         for (idx_day, puzzle_functions) in season_puzzles.iter().enumerate() {
-            if puzzle_functions.is_none() || (day.is_some() && day.unwrap() != idx_day + 1) {
+            if day.is_some() && day.unwrap() != idx_day + 1 {
+                continue;
+            }
+            counter.total += 1;
+            if puzzle_functions.is_none() {
+                counter.not_solved += 1;
                 continue;
             }
             let (metadata, solver) = puzzle_functions.unwrap();
             let puzzle = metadata();
-            count_puzzles += 1;
-            count_examples += puzzle.example_solutions.len();
+            counter.puzzles += 1;
+            counter.examples += puzzle.example_solutions.len();
+            match puzzle.solve_method {
+                SolveMethod::NotSolved => counter.not_solved += 1,
+                SolveMethod::Manual => counter.manual += 1,
+                SolveMethod::ManualPartial => counter.manual_partial += 1,
+                SolveMethod::AISolved => counter.ai_solved += 1,
+                SolveMethod::AIAssisted => counter.ai_assisted += 1,
+            }
             puzzle_list.push((puzzle, solver));
         }
     }
@@ -72,6 +101,9 @@ pub fn run_puzzles(year: Option<usize>, day: Option<usize>, parallel: bool) -> b
     let mut prev_season = 0;
     for (idx, (passed, message)) in results.iter().enumerate() {
         all_passed = all_passed && *passed;
+        if !passed {
+            counter.failed += 1;
+        }
         let season = puzzle_list[idx].0.year;
         if season != prev_season {
             println!("======= {season} ===================================================");
@@ -79,24 +111,52 @@ pub fn run_puzzles(year: Option<usize>, day: Option<usize>, parallel: bool) -> b
         prev_season = season;
         print!("{message}");
     }
+    let msg_skip_fail = if counter.failed > 0 {
+        format!(" ({ANSI_RED}{}{ANSI_RESET} failed)", counter.failed)
+    } else {
+        String::new()
+    };
     println!(
-        "=================== [Total time: {:5} ms] : [{} season{}, {}{}{} puzzle{}, {} example{}]\n",
+        "====== Total: === Time: {:5} ms, {} season{}, {}{}{} puzzle{}{}, {} example{}",
         elapsed.as_millis(),
-        count_seasons,
-        get_plural(count_seasons),
+        counter.seasons,
+        get_plural(counter.seasons),
         ANSI_GREEN,
-        count_puzzles,
+        counter.puzzles,
         ANSI_RESET,
-        get_plural(count_puzzles),
-        count_examples,
-        get_plural(count_examples),
+        get_plural(counter.puzzles),
+        msg_skip_fail,
+        counter.examples,
+        get_plural(counter.examples),
     );
+    if day.is_none() {
+        println!(
+            "====== Stats: === Solved: {}{}{} manually, {}{}{} partially, {}{}{} AI-assisted, {}{}{} by AI. Unsolved: {}{}{}, Total: {}",
+            ANSI_GREEN,
+            counter.manual,
+            ANSI_RESET,
+            ANSI_YELLOW,
+            counter.manual_partial,
+            ANSI_RESET,
+            ANSI_GREEN,
+            counter.ai_solved,
+            ANSI_RESET,
+            ANSI_GREEN,
+            counter.ai_assisted,
+            ANSI_RESET,
+            ANSI_YELLOW,
+            counter.not_solved,
+            ANSI_RESET,
+            counter.total,
+        );
+    }
+    println!();
     let msg = if all_passed {
         MSG_PASS_TOTAL
     } else {
         MSG_FAIL_TOTAL
     };
-    if count_puzzles > 0 {
+    if counter.puzzles > 0 {
         println!("{msg}\n");
     }
     all_passed
@@ -265,7 +325,7 @@ pub fn read_input(
 #[cfg(test)]
 pub mod tests {
     use super::*;
-    use crate::ec::{MetaData, PuzzleInput};
+    use crate::ec::{MetaData, PuzzleInput, SolveMethod};
 
     fn invalid_puzzle_metadata() -> PuzzleMetaData<'static> {
         PuzzleMetaData {
@@ -274,6 +334,7 @@ pub mod tests {
             title: "Test",
             solution: ("0", "0", "0"),
             example_solutions: vec![("0", "0", "0"), ("0", "0", "0")],
+            solve_method: SolveMethod::NotSolved,
         }
     }
 

@@ -1,9 +1,9 @@
 # Results for all seasons
 
-Output of local run using Rust `1.83` with `cargo run --release` on `2024.12.01`.
+Output of local run using Rust `1.100` with `cargo run --release` on `2026.12.23`.
 
 ```txt
-Everybody Codes - solutions in Rust, (c) 2024 by TBali
+Everybody Codes - solutions in Rust, (c) 2027 by TBali
 
 ======= 2024 ===================================================
 === EC 2024 Day  1 ===== [time:     0 ms] : The Battle for the Farmlands
@@ -14,7 +14,7 @@ Everybody Codes - solutions in Rust, (c) 2024 by TBali
 [ OK ] Puzzle     part #2 : 5237
 [ OK ] Puzzle     part #3 : 28225
 
-=== EC 2024 Day  2 ===== [time:    23 ms] : The Runes of Power
+=== EC 2024 Day  2 ===== [time:    18 ms] : The Runes of Power
 [ OK ] Example #1 part #1 : 4
 [ OK ] Example #1 part #2 : 42
 [ OK ] Example #1 part #3 : 10
@@ -38,7 +38,8 @@ Everybody Codes - solutions in Rust, (c) 2024 by TBali
 [ OK ] Puzzle     part #2 : 987977
 [ OK ] Puzzle     part #3 : 128994457
 
-=================== [Total time:    26 ms] : [1 season, 4 puzzles, 4 examples]
+====== Total: === Time:    20 ms, 3 seasons, 4 puzzles, 4 examples
+====== Stats: === Solved: 4 manually, 0 partially, 0 AI-assisted, 0 by AI. Unsolved: 56, Total: 60
 
 [ OK ] All tests passed.
 ```

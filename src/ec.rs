@@ -35,6 +35,14 @@ pub type Puzzle<'a> = (MetaData<'a>, Solver);
 /// The array of the implemented puzzles, used by the [`PUZZLES`] constant in this (`ec`) module.
 pub type Season<'a> = [Option<Puzzle<'a>>; MAX_DAYS];
 
+pub enum SolveMethod {
+    NotSolved,
+    Manual,
+    ManualPartial,
+    AISolved,
+    AIAssisted,
+}
+
 /// Each solution must have a `metadata()` function, returning an instance of this struct.
 pub struct PuzzleMetaData<'a> {
     pub year: usize,
@@ -42,6 +50,7 @@ pub struct PuzzleMetaData<'a> {
     pub title: &'a str,
     pub solution: PuzzleExpected<'a>,
     pub example_solutions: Vec<PuzzleExpected<'a>>,
+    pub solve_method: SolveMethod,
 }
 
 /// Array of seasons containing the arrays of the implemented puzzles.

@@ -1,6 +1,6 @@
 //! [ec](https://everybody.codes/event/2024/quests/1)
 
-use crate::ec::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::ec::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "The Battle for the Farmlands",
         solution: ("1404", "5237", "28225"),
         example_solutions: vec![("5", "28", "30")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

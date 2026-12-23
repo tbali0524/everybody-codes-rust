@@ -1,6 +1,6 @@
 //! [ec](https://everybody.codes/event/2024/quests/2)
 
-use crate::ec::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::ec::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashSet;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "The Runes of Power",
         solution: ("29", "5236", "11818"),
         example_solutions: vec![("4", "42", "10")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

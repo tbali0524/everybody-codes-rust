@@ -1,6 +1,6 @@
 //! [ec](https://everybody.codes/event/2024/quests/4)
 
-use crate::ec::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::ec::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Royal Smith's Puzzle",
         solution: ("88", "987977", "128994457"),
         example_solutions: vec![("10", "10", "8")],
+        solve_method: SolveMethod::Manual,
     }
 }
 
