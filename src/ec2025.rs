@@ -1,25 +1,25 @@
 //! Solutions for season 2025
 
-pub mod ec2025q01;
-pub mod ec2025q02;
-pub mod ec2025q03;
-pub mod ec2025q04;
-pub mod ec2025q05;
-pub mod ec2025q06;
-pub mod ec2025q07;
-pub mod ec2025q08;
-pub mod ec2025q09;
-pub mod ec2025q10;
-pub mod ec2025q11;
-pub mod ec2025q12;
-pub mod ec2025q13;
-pub mod ec2025q14;
-pub mod ec2025q15;
-pub mod ec2025q16;
-pub mod ec2025q17;
-pub mod ec2025q18;
-pub mod ec2025q19;
-pub mod ec2025q20;
+// pub mod ec2025q01;
+// pub mod ec2025q02;
+// pub mod ec2025q03;
+// pub mod ec2025q04;
+// pub mod ec2025q05;
+// pub mod ec2025q06;
+// pub mod ec2025q07;
+// pub mod ec2025q08;
+// pub mod ec2025q09;
+// pub mod ec2025q10;
+// pub mod ec2025q11;
+// pub mod ec2025q12;
+// pub mod ec2025q13;
+// pub mod ec2025q14;
+// pub mod ec2025q15;
+// pub mod ec2025q16;
+// pub mod ec2025q17;
+// pub mod ec2025q18;
+// pub mod ec2025q19;
+// pub mod ec2025q20;
 
 /// array of implemented solutions for the season
 pub const PUZZLES: crate::ec::Season = [

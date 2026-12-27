@@ -4,22 +4,22 @@ pub mod ec2024q01;
 pub mod ec2024q02;
 pub mod ec2024q03;
 pub mod ec2024q04;
-pub mod ec2024q05;
-pub mod ec2024q06;
-pub mod ec2024q07;
-pub mod ec2024q08;
-pub mod ec2024q09;
-pub mod ec2024q10;
-pub mod ec2024q11;
-pub mod ec2024q12;
-pub mod ec2024q13;
-pub mod ec2024q14;
-pub mod ec2024q15;
-pub mod ec2024q16;
-pub mod ec2024q17;
-pub mod ec2024q18;
-pub mod ec2024q19;
-pub mod ec2024q20;
+// pub mod ec2024q05;
+// pub mod ec2024q06;
+// pub mod ec2024q07;
+// pub mod ec2024q08;
+// pub mod ec2024q09;
+// pub mod ec2024q10;
+// pub mod ec2024q11;
+// pub mod ec2024q12;
+// pub mod ec2024q13;
+// pub mod ec2024q14;
+// pub mod ec2024q15;
+// pub mod ec2024q16;
+// pub mod ec2024q17;
+// pub mod ec2024q18;
+// pub mod ec2024q19;
+// pub mod ec2024q20;
 
 /// array of implemented solutions for the season
 pub const PUZZLES: crate::ec::Season = [

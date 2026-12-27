@@ -1,8 +1,7 @@
-... [ YYYY ]
-
-Quest DD: ...
-
+Year YYYY Quest DD
 https://everybody.codes/event/YYYY/quests/DD
+
+Quest DD: Title
 
 Part I
 ...

@@ -1,6 +1,6 @@
 # Everybody Codes solutions in Rust by TBali
 
-![rust v1.100](https://shields.io/badge/rust-1.100-blue?logo=rust)
+![rust v1.101](https://shields.io/badge/rust-1.101-blue?logo=rust)
 ![build](https://img.shields.io/github/actions/workflow/status/tbali0524/everybody-codes-rust/qa.yml)
 ![progress](https://img.shields.io/badge/progress%20⭐-12-yellow)
 ![license](https://img.shields.io/github/license/tbali0524/everybody-codes-rust)
@@ -67,3 +67,12 @@ See also the [justfile](./justfile) for possible usage.
     * edit `src/lib.rs`: add a `pub mod ecYYYY;` line
     * edit `src/ec.rs`: increase `MAX_SEASONS` and add a `Some(...)` item to `PUZZLES`
     * add and update `src/ecYYYY.rs` using the template in `src/ecYYYY.rs`
+
+## Agentic coding
+
+The repo contains generic [instructions](./AGENTS.md) and some specific skills for AI agents:
+
+* [download-puzzle](.agents/skills/download-puzzle/SKILL.md)
+* [solve-puzzle](.agents/skills/solve-puzzle/SKILL.md)
+
+There is a build script to generate symlinks for other locations such as `.claude/`

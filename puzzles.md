@@ -2,12 +2,16 @@
 
 ## Seasons
 
-|Year         |Status                                                       |
-|-------------|:------------------------------------------------------------|
-|[2024](#2024)|![-](https://img.shields.io/badge/stars%20⭐-12-yellow)       |
-|[2025](#2025)|![-](https://img.shields.io/badge/stars%20⭐-0-red)       |
-|[2026](#2026)|![-](https://img.shields.io/badge/stars%20⭐-0-red)       |
-|__Total__    |![total](https://img.shields.io/badge/stars%20⭐-12-yellow)   |
+|Year           |Status                                                       |
+|---------------|:------------------------------------------------------------|
+|[2024](#2024)  |![-](https://img.shields.io/badge/stars%20⭐-12-yellow)      |
+|[2025](#2025)  |![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
+|[2026](#2026)  |![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
+|[s01](#Story 1)|![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
+|[s02](#Story 2)|![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
+|[s03](#Story 3)|![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
+|[s04](#Story 4)|![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
+|__Total__      |![total](https://img.shields.io/badge/stars%20⭐-12-yellow)  |
 
 ## Legend
 
@@ -15,8 +19,8 @@
 - `+`   : solved manually, all parts
 - `1`   : solved manually, part 1 only
 - `2`   : solved manually, part 1+2 only
-- `ai-a`: solved with AI assistance
-- `ai-s`: solved by AI agent autonomously
+- `ai a`: solved with AI assistance
+- `ai s`: solved by AI agent autonomously
 
 ## Puzzles
 
@@ -100,3 +104,43 @@ Lord of the Wings
 |  -  |2026| 18|                                          |             |
 |  -  |2026| 19|                                          |             |
 |  -  |2026| 20|                                          |             |
+
+### Story 1
+
+Echoes of Enigmatus
+
+|Done?|Year|Day| Title                                    | Topics      |
+|:---:|----|--:|:-----------------------------------------|:------------|
+|  -  |s01 |  1|                                          |             |
+|  -  |s01 |  2|                                          |             |
+|  -  |s01 |  3|                                          |             |
+
+### Story 2
+
+The Entertainment Hub
+
+|Done?|Year|Day| Title                                    | Topics      |
+|:---:|----|--:|:-----------------------------------------|:------------|
+|  -  |s02 |  1|                                          |             |
+|  -  |s02 |  2|                                          |             |
+|  -  |s02 |  3|                                          |             |
+
+### Story 3
+
+Melody Made of Code
+
+|Done?|Year|Day| Title                                    | Topics      |
+|:---:|----|--:|:-----------------------------------------|:------------|
+|  -  |s03 |  1|                                          |             |
+|  -  |s03 |  2|                                          |             |
+|  -  |s03 |  3|                                          |             |
+
+### Story 4
+
+The Digital Atelier
+
+|Done?|Year|Day| Title                                    | Topics      |
+|:---:|----|--:|:-----------------------------------------|:------------|
+|  -  |s04 |  1|                                          |             |
+|  -  |s04 |  2|                                          |             |
+|  -  |s04 |  3|                                          |             |

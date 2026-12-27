@@ -60,14 +60,7 @@ mod tests {
     }
 
     #[test]
-    #[ignore]
     fn invalid_single_line() {
         test_invalid_msg(&[&"a", &"b"], solve, "input must have a single line");
-    }
-
-    #[test]
-    #[ignore]
-    fn invalid() {
-        test_invalid_msg(&[&"a"], solve, "...");
     }
 }
