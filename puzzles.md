@@ -7,10 +7,10 @@
 |[2024](#2024)  |![-](https://img.shields.io/badge/stars%20⭐-12-yellow)      |
 |[2025](#2025)  |![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
 |[2026](#2026)  |![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
-|[s01](#Story 1)|![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
-|[s02](#Story 2)|![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
-|[s03](#Story 3)|![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
-|[s04](#Story 4)|![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
+|[Story 1](#Story 1)|![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
+|[Story 2](#Story 2)|![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
+|[Story 3](#Story 3)|![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
+|[Story 4](#Story 4)|![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
 |__Total__      |![total](https://img.shields.io/badge/stars%20⭐-12-yellow)  |
 
 ## Legend

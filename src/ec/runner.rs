@@ -1,7 +1,7 @@
 //! Helper module to run any puzzle solution.
 
-use super::ansi::{ANSI_GREEN, ANSI_RED, ANSI_RESET, ANSI_YELLOW};
-use super::{MAX_DAYS, PUZZLES, START_SEASON};
+use super::ansi::{ANSI_GREEN, ANSI_LIGHT_CYAN, ANSI_RED, ANSI_RESET, ANSI_YELLOW};
+use super::{MAX_DAYS, MAX_STORY_DAYS, MAX_STORY_SEASONS, PUZZLES, START_SEASON};
 use super::{PuzzleError, PuzzleExpected, PuzzleMetaData, SolveMethod, Solver};
 use indicatif::ParallelProgressIterator;
 use rayon::prelude::*;
@@ -48,7 +48,7 @@ pub fn run_puzzles(year: Option<usize>, day: Option<usize>, parallel: bool) -> b
     let mut counter = PuzzleCounter::default();
     let mut puzzle_list = Vec::new();
     for (idx_season, season_puzzles) in PUZZLES.iter().enumerate() {
-        let season = START_SEASON + idx_season;
+        let season = if idx_season >= MAX_STORY_SEASONS { START_SEASON + idx_season } else { idx_season + 1};
         if year.is_some() && year.unwrap() != season {
             continue;
         }
@@ -62,6 +62,9 @@ pub fn run_puzzles(year: Option<usize>, day: Option<usize>, parallel: bool) -> b
         counter.seasons += 1;
         let season_puzzles = season_puzzles.unwrap();
         for (idx_day, puzzle_functions) in season_puzzles.iter().enumerate() {
+            if season <= MAX_STORY_SEASONS && idx_day >= MAX_STORY_DAYS {
+                continue;
+            }
             if day.is_some() && day.unwrap() != idx_day + 1 {
                 continue;
             }
@@ -117,37 +120,43 @@ pub fn run_puzzles(year: Option<usize>, day: Option<usize>, parallel: bool) -> b
         String::new()
     };
     println!(
-        "====== Total: === Time: {:5} ms, {} season{}, {}{}{} puzzle{}{}, {} example{}",
+        "====== Total: === Time: {:5} ms, {}{}{} season{}, {}{}{} puzzle{}{}, {}{}{} example{}",
         elapsed.as_millis(),
+        ANSI_LIGHT_CYAN,
         counter.seasons,
+        ANSI_RESET,
         get_plural(counter.seasons),
         ANSI_GREEN,
         counter.puzzles,
         ANSI_RESET,
         get_plural(counter.puzzles),
         msg_skip_fail,
+        ANSI_LIGHT_CYAN,
         counter.examples,
+        ANSI_RESET,
         get_plural(counter.examples),
     );
     if day.is_none() {
         println!(
-            "====== Stats: === Solved: {}{}{} manually, {}{}{} partially, {}{}{} AI-assisted, {}{}{} by AI. Unsolved: {}{}{}, Total: {}",
+            "====== Stats: === Solved: {}{}{} manually, {}{}{} partially, {}{}{} AI-assisted, {}{}{} by AI. Unsolved: {}{}{}, Total: {}{}{}",
             ANSI_GREEN,
             counter.manual,
             ANSI_RESET,
             ANSI_YELLOW,
             counter.manual_partial,
             ANSI_RESET,
-            ANSI_GREEN,
+            ANSI_LIGHT_CYAN,
             counter.ai_solved,
             ANSI_RESET,
-            ANSI_GREEN,
+            ANSI_LIGHT_CYAN,
             counter.ai_assisted,
             ANSI_RESET,
             ANSI_YELLOW,
             counter.not_solved,
             ANSI_RESET,
+            ANSI_LIGHT_CYAN,
             counter.total,
+            ANSI_RESET,
         );
     }
     println!();
@@ -365,19 +374,19 @@ pub mod tests {
         let input = input_s.lines().collect::<Vec<&str>>();
         let ans = solve(&input, 1).unwrap();
         if !expected.0.is_empty() && expected.0 != "0" {
-            assert_eq!(&ans, expected.0);
+            assert_eq!(&ans, expected.0, "Testing part 1");
         }
         if !expected.1.is_empty() && expected.1 != "0" {
             let input_s = read_input(&puzzle, case, 2).unwrap();
             let input = input_s.lines().collect::<Vec<&str>>();
             let ans = solve(&input, 2).unwrap();
-            assert_eq!(&ans, expected.1);
+            assert_eq!(&ans, expected.1, "Testing part 2");
         }
         if !expected.2.is_empty() && expected.2 != "0" {
             let input_s = read_input(&puzzle, case, 3).unwrap();
             let input = input_s.lines().collect::<Vec<&str>>();
             let ans = solve(&input, 3).unwrap();
-            assert_eq!(&ans, expected.2);
+            assert_eq!(&ans, expected.2, "Testing part 3");
         }
     }
 

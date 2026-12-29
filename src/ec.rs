@@ -8,6 +8,8 @@ pub mod runner;
 pub const START_SEASON: usize = 2024;
 pub const MAX_SEASONS: usize = 4; // empty YYYY season also included as a template
 pub const MAX_DAYS: usize = 20;
+pub const MAX_STORY_SEASONS: usize = 4;
+pub const MAX_STORY_DAYS: usize = 3;
 
 pub use error::PuzzleError;
 
@@ -54,7 +56,11 @@ pub struct PuzzleMetaData<'a> {
 }
 
 /// Array of seasons containing the arrays of the implemented puzzles.
-pub const PUZZLES: [Option<Season>; MAX_SEASONS] = [
+pub const PUZZLES: [Option<Season>; MAX_STORY_SEASONS + MAX_SEASONS] = [
+    Some(crate::ec1::PUZZLES),
+    None,
+    None,
+    None,
     Some(crate::ec2024::PUZZLES),
     Some(crate::ec2025::PUZZLES),
     Some(crate::ec2026::PUZZLES),

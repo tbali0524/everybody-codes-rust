@@ -11,6 +11,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "",
         solution: ("0", "0", "0"),
         example_solutions: vec![("0", "0", "0")],
+        solve_method: SolveMethod::NotSolved,
     }
 }
 

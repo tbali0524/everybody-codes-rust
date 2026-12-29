@@ -14,10 +14,6 @@ pub fn metadata() -> PuzzleMetaData<'static> {
 }
 
 pub fn solve(input: PuzzleInput, part: usize) -> PuzzleResult {
-    // ---------- Check input
-    if input.len() != 1 {
-        Err("input must have a single line")?;
-    }
     // ---------- Part 1+2+3
     match part {
         1 => solve_part1(input),
@@ -27,17 +23,17 @@ pub fn solve(input: PuzzleInput, part: usize) -> PuzzleResult {
     }
 }
 
-fn solve_part1(input: PuzzleInput) -> PuzzleResult {
+fn solve_part1(_input: PuzzleInput) -> PuzzleResult {
     let ans = 0;
     Ok(ans.to_string())
 }
 
-fn solve_part2(input: PuzzleInput) -> PuzzleResult {
+fn solve_part2(_input: PuzzleInput) -> PuzzleResult {
     let ans = 0;
     Ok(ans.to_string())
 }
 
-fn solve_part3(input: PuzzleInput) -> PuzzleResult {
+fn solve_part3(_input: PuzzleInput) -> PuzzleResult {
     let ans = 0;
     Ok(ans.to_string())
 }
@@ -56,15 +52,5 @@ mod tests {
     #[test]
     fn puzzle() {
         test_case(metadata, solve, 0);
-    }
-
-    #[test]
-    fn invalid_single_line() {
-        test_invalid_msg(&["a", "b"], solve, "input must have a single line");
-    }
-
-    #[test]
-    fn invalid() {
-        test_invalid_msg(&["Z"], solve, "input must contain only ABC");
     }
 }
