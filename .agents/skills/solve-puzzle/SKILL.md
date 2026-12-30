@@ -8,6 +8,9 @@ description: Solve an Everybody Codes (EC) puzzle. Use this skill when the user 
 - This repo is for solutions in __Rust__. Refuse if the user asks for a different coding language.
 - You need Rust installed on your system. You can check it with `rustc --version`. If it is not installed, do not install it, just terminate with an error message.
 - For the correct local filenames and locations refer to the "Repo structure" section in the agent instructions.
+
+## Solving a puzzle part
+
 - First check if the puzzle __statement__ and __input__ for the puzzle part you are working on are available in the repo. If not, download them using the `download-puzzle` skill.
 - If Part 1 is already solved, and you are working on Part 2, check if the statement also contains Part 2 description. If not, download and append it to the statement using the `download-puzzle` skill.
 - If Part 1 and 2 are already solved, and you are working on Part 3, check if the statement also contains Part 3 description. If not, download and append it to the statement using the `download-puzzle` skill.
@@ -41,6 +44,20 @@ description: Solve an Everybody Codes (EC) puzzle. Use this skill when the user 
 - Submit a POST request to: [https://api.everybody.codes/event/{YYYY}/quest/{D}/part/{P}/answer] with the payload: `{ "answer": "ANSWER" }`, where `{D}` is the day without padding, `{P}` is the part, and `ANSWER` is the puzzle part solution.
 - The site has rate limiting. Do not pass solutions to any puzzle twice within 60 seconds. If your answer is not accepted,  report this to the user but do not retry with another submit.
 
+## Solving and submitting a puzzle completely
+
+If the user asks to solve and submit all parts of a puzzle that was not yet solved, do the following steps:
+
+- Download part 1 statement
+- Solve part 1
+- Submit part 1 solution to EC site
+- Download part 2 statement
+- Solve part 2
+- Submit part 2 solution to EC site
+- Download part 3 statement
+- Solve part 3
+- Submit part 3 solution to EC site
+
 ## Report
 
 - After solving the puzzle, create or update a report markdown file in the `reports/{YYYY}/` subfolder. Create the folder if it does not exist. Filename convention is `ec{YYYY}q{DD}.report.md`.
@@ -52,7 +69,7 @@ description: Solve an Everybody Codes (EC) puzzle. Use this skill when the user 
 ## Logging
 
 - After solved a puzzle part, append a single line (per part solved) to the log file `agent_log.md`:
-    - template: `[{date-time}] solved [Year {YYYY} Quest {DD}](src/ec{YYYY}/ec{YYYY}q{DD}.rs) part {P}`, where {P} is the part number.
+    - template: `[{date-time}] solved part {P} for [Year {YYYY} Quest {DD}](src/ec{YYYY}/ec{YYYY}q{DD}.rs)`, where `{P}` is the part number.
     - `{date-time}` format is `YYYY-MM-DD HH:MM`, it is the current local time.
 
 ## Note

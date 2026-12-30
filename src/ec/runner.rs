@@ -200,15 +200,21 @@ pub fn run_puzzle(puzzle: &PuzzleMetaData, solve: Solver) -> (bool, String) {
     }
     let elapsed = now.elapsed();
     let threshold = time::Duration::from_millis(DURATION_THRESHOLD_MILLIS);
+    let msg_ai = if puzzle.solve_method == SolveMethod::AISolved {
+        format!("{ANSI_LIGHT_CYAN}[AI]{ANSI_RESET}")
+    } else {
+        "====".to_string()
+    };
     let (msg_pre, msg_post) = if elapsed >= threshold {
         (ANSI_YELLOW, ANSI_RESET)
     } else {
         ("", "")
     };
     let message = format!(
-        "=== EC {} Day {:2} ===== [time: {}{:5} ms{}] : {}\n{}\n",
+        "=== EC {} Day {:2} {} [time: {}{:5} ms{}] : {}\n{}\n",
         puzzle.year,
         puzzle.day,
+        msg_ai,
         msg_pre,
         elapsed.as_millis(),
         msg_post,

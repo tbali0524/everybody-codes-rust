@@ -4,14 +4,14 @@
 
 |Year           |Status                                                       |
 |---------------|:------------------------------------------------------------|
-|[2024](#2024)  |![-](https://img.shields.io/badge/stars%20⭐-15-yellow)      |
+|[2024](#2024)  |![-](https://img.shields.io/badge/stars%20⭐-21-yellow)      |
 |[2025](#2025)  |![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
 |[2026](#2026)  |![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
 |[Story 1](#Story 1)|![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
 |[Story 2](#Story 2)|![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
 |[Story 3](#Story 3)|![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
 |[Story 4](#Story 4)|![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
-|__Total__      |![total](https://img.shields.io/badge/stars%20⭐-15-yellow)  |
+|__Total__      |![total](https://img.shields.io/badge/stars%20⭐-21-yellow)  |
 
 ## Legend
 
@@ -34,8 +34,8 @@ The Kingdom of Algorithmia
 |  +  |2024|  2|The Runes of Power                        |             |
 |  +  |2024|  3|Mining Maestro                            |             |
 |  +  |2024|  4|Royal Smith's Puzzle                      |             |
-|  -  |2024|  5|Pseudo-Random Clap Dance                  |             |
-|  -  |2024|  6|The Tree of Titans                        |             |
+|ai s |2024|  5|Pseudo-Random Clap Dance                  |             |
+|ai s |2024|  6|The Tree of Titans                        |             |
 |ai s |2024|  7|Not Fast but Furious                      |             |
 |  -  |2024|  8|A Shrine for Nullpointer                  |             |
 |  -  |2024|  9|Sparkling Bugs                            |             |

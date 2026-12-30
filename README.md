@@ -2,13 +2,15 @@
 
 ![rust v1.101](https://shields.io/badge/rust-1.101-blue?logo=rust)
 ![build](https://img.shields.io/github/actions/workflow/status/tbali0524/everybody-codes-rust/qa.yml)
-![progress](https://img.shields.io/badge/progress%20⭐-12-yellow)
+![progress](https://img.shields.io/badge/progress%20⭐-21-yellow)
 ![license](https://img.shields.io/github/license/tbali0524/everybody-codes-rust)
 
 * [EC website](https://everybody.codes/)
 * [Puzzle list](puzzles.md) with topics and my completion status
 * [Results and running times](results.md)
 * [This repo on GitHub](https://github.com/tbali0524/everybody-codes-rust)
+
+This repo contains EC solutions in Rust (manual and AI-generated), and a simple CLI runner.
 
 ## Usage
 
@@ -29,24 +31,24 @@ cargo doc --no-deps --document-private-items --open
 # -- test
 cargo nextest run # needs cargo plugin: <https://nexte.st/>
 cargo test
-cargo test 2024
-cargo test 2024q01
+cargo test 2026
+cargo test 2026q01
 cargo test cli
 # in Powershell:
 $env:RUST_BACKTRACE=1 ; cargo test
 cargo run
-cargo run -- 2024
-cargo run -- 2024 1
+cargo run -- 2026
+cargo run -- 2026 1
 # -- run
 cargo build --release
 target/release/ec
-target/release/ec 2024
-target/release/ec 2024 1
+target/release/ec 2026
+target/release/ec 2026 1
 cargo run --release
 # -- shortcut run (Windows)
 ./ec.bat
-./ec.bat 2024
-./ec.bat 2024 1
+./ec.bat 2026
+./ec.bat 2026 1
 ./ec.bat --help
 # -- cleanup
 cargo clean
