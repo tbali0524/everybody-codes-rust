@@ -1,0 +1,54 @@
+Year 2026 Quest 12
+https://everybody.codes/event/2026/quests/12
+
+Quest 12: The Castastrophe
+
+Part I
+Story section
+We were already making our way towards the final portal when something behind me suddenly flashed red. I turned just in time to see the egg Frodoff was carrying glowing with a deep crimson light. The same red, mixed with gold, burned in Frodoff's eyes. Before I could say a word, Frodoff pushed me with strength no one should have possessed. I flew straight into one of the portals we had just passed.
+For a fraction of a second, I saw the portal come alive with thick black and crimson clouds. I knew that sight. It could mean only one thing. I had been thrown into the Abyss of Unmarked Recursion, the place where the most dangerous demons were banished to repeat their punishment for all eternity.
+And something was waiting for me there. Stackrog. I had sent him into this abyss myself during our previous expedition to destroy another cursed egg in Nulldor. That had been ages ago. Back then I was young, quick and strong. Now, standing before him once again, I was not nearly as certain that I could win. Fortunately, my memory had not failed me. I still remembered exactly how Stackrog could be defeated.
+Stackrog attacked by hurling enormous stacks of magma towards me. Each stack broke apart in the air into individual magma blocks, forming a perfect rectangle before rushing towards me. That was the one thing working in my favour. Stackrog's attacks were powerful, but they were also remarkably orderly. Every separate stack always formed its own rectangle, which made reflecting the magma much easier than it might have been otherwise. I still remembered his first attack #YOUR_NOTES. Each # represents a magma block, while each . represents empty space.
+Fortunately, the reflection spell I had used against him all those years ago came back to me. When cast, it travelled through a straight horizontal or vertical line of neighbouring magma blocks, reflecting every block it touched back towards Stackrog. The spell could travel only through magma. It stopped as soon as it reached an empty space. Each spell could therefore reflect one continuous horizontal or vertical line of magma blocks.
+For example, a 3 by 6 stack:
+######
+######
+######
+could be reflected using 3 horizontal spells, one for each row:
+------
+------
+------
+or 6 vertical spells, one for each column:
+||||||
+||||||
+||||||
+I could keep casting, but that was exactly what Stackrog was counting on. Every spell consumed some of my energy, and I had no idea how long this fight might last. I had to make every spell count and reflect all the magma blocks using as few spells as possible.
+Example based on the following notes:
+........#.
+.##.......
+.##..####.
+.##..####.
+.....####.
+.###......
+This attack contains four separate stacks of magma.
+The single magma block at the top requires 1 spell, which can be horizontal or vertical.
+The 2 by 3 stack can be reflected using 2 vertical spells.
+The 4 by 3 stack can be reflected using 3 horizontal spells.
+Finally, the stack consisting of a single horizontal line requires only 1 spell.
+The smallest total number of spells is therefore:
+1 + 2 + 3 + 1 =
+ 7
+The spells are shown below. For better readability, dots marking empty cells have been replaced with blank spaces. Dashes mark horizontal spells, and vertical bars mark vertical spells:
+        |
+ ||
+ ||  ----
+ ||  ----
+     ----
+ ---
+What is the smallest number of spells needed to reflect all the magma blocks?
+
+Part II
+...
+
+Part III
+...

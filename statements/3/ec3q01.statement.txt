@@ -1,0 +1,41 @@
+Story 3 Quest 1
+https://everybody.codes/story/3/quests/1
+
+Quest 1: Scales, Bags and a Bit of a Mess
+
+Part I
+When the Great Master Thaddeus retired, he left his vast collection of dragonduck scales to Veronica, his most trusted student, who took over the research of this rare and mysterious species. Each scale was carefully catalogued, but for years no one fully understood what they truly contained. Further analysis revealed that the scales store much more than just a DNA identifier.
+They preserve detailed traits of each individual dragonduck, such as eye colour, scale colour, and subtle physical differences. As Veronica studied the patterns more closely, she began to notice something unusual. She suspects that the tone of a dragonduck's voice may be linked to its colouring.
+The colour of each dragonduck scale is stored as three colour components: red, green, and blue. Each component is written as six letters, either uppercase or lowercase: Rr for red, Gg for green, and Bb for blue. An example colour can be written as RrRRrR GgggGG bBbBBb .
+Veronica noticed that if we convert each component into a binary number and mix the colours in these proportions, we get the colour of the analysed scale! We only need to treat uppercase letters as ones and lowercase letters as zeros:
+ Value   Binary   Red      Green    Blue
+     0   000000   rrrrrr   gggggg   bbbbbb
+     1   000001   rrrrrR   gggggG   bbbbbB
+     2   000010   rrrrRr   ggggGg   bbbbBb
+     3   000011   rrrrRR   ggggGG   bbbbBB
+     4   000100   rrrRrr   gggGgg   bbbBbb
+     5   000101   rrrRrR   gggGgG   bbbBbB
+     6   000110   rrrRRr   gggGGg   bbbBBb
+     7   000111   rrrRRR   gggGGG   bbbBBB
+     8   001000   rrRrrr   ggGggg   bbBbbb
+     9   001001   rrRrrR   ggGggG   bbBbbB
+                                      etc.
+To practise understanding the rules, the nerdmaster gives you a list with scale identifiers and colour components. Your first task is to find all scales where the green value is dominant (greater than red and greater than blue), and then give the sum of the identifiers of those scales.
+Example based on the following notes:
+2456:rrrrrr ggGgGG bbbbBB
+7689:rrRrrr ggGggg bbbBBB
+3145:rrRrRr gggGgg bbbbBB
+6710:rrrRRr ggGGGg bbBBbB
+After converting the components, we get the following values:
+2456:   rrrrrr:  0   ggGgGG: 11   bbbbBB:  3
+7689:   rrRrrr:  8   ggGggg:  8   bbbBBB:  7
+3145:   rrRrRr: 10   gggGgg:  4   bbbbBB:  3
+6710:   rrrRRr:  6   ggGGGg: 14   bbBBbB: 13
+Green has the highest value in scales 2456 and 6710 , so the answer for this example is 9166 .
+What is the sum of the identifiers of the scales where green is the dominant colour?
+
+Part II
+...
+
+Part III
+...

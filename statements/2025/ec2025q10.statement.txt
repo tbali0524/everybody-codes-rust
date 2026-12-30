@@ -1,0 +1,89 @@
+Year 2025 Quest 10
+https://everybody.codes/event/2025/quests/10
+
+Quest 10: Feast on the Board
+
+Part I
+Story section
+Thanks to the study of family connections based on scales received from Thaddeus, you now know that you most likely come from the dragonduck clan residing in the distant Kingdom of Algorithmia. The ability of the local families for solving complex problems is very well known throughout the world.
+However, these dragonducks are also known for their care of their offspring and never abandon their young. If you ended up at the blacksmith in such a distant village, there must have been a very good reason for that. Before you can think further, a breathless nerdmaster bursts into the chamber, nearly tripping over his scrolls.
+- Thaddeus, it's time! The Dragon Chess Tournament is about to begin!
+You look questioningly at Veronica, who quickly explains that this is a crucial event in the Sanctuary - a match where the sharpest minds among all the nerdmasters compete. You also learn that the tournament winner will get to speak with the Grand Bytefather. He is the most important figure in the entire Sanctuary. He personally receives all incoming messages and determines the community's next course of action.
+Talking to such a great figure is the greatest honor for nerdmasters. However, you see this as an opportunity to learn more about the current situation in the Kingdom of Algorithmia.
+You rush to the room where the competition is about to take place. On the way, Veronica explains the rules of the game.
+Dragon Chess is played on a rectangular chessboard. The size of this chessboard can vary depending on the game.
+There is one dragon figurine and a lot of sheep figurines on the board. If at any moment the dragon and the sheep end up on the same square of the board, the sheep figurine is removed from the board as eaten by the dragon.
+It is very important to understand how the dragon moves. The simplest way to explain it would be that the dragon moves exactly like a knight in classic chess, but you have no idea what classic chess is, so Veronica explains it to you as best as she can.
+In a single move, the dragon must move exactly 2 squares in any of the 4 directions: up, down, right, or left, and then exactly one square in a direction perpendicular to the chosen one. The shape defined by such a move resembles the letter L. The dragon can usually move to 8 squares, but if it's near the edge, the number of possible squares is smaller.
+Below are several examples of chessboards, marking the dragon D and the squares it can move to in its next move X .
+.......       ...X...       ......D       .......       .......
+..X.X..       .D.....       ....X..       .......       ....X.X
+.X...X.       ...X...       .....X.       .......       ...X...
+...D...       X.X....       .......       .......       .....D.
+.X...X.       .......       .......       ..X.X..       ...X...
+..X.X..       .......       .......       .X...X.       ....X.X
+.......       .......       .......       ...D...       .......
+You decide to practice the dragon's moves a bit. You imagine a chessboard, in the centre of which you place a single dragon figurine D and many sheep figurines around it S #YOUR_NOTES. Then you check how many sheep are within the range of
+ 4
+moves of the dragon.
+Example based on the following notes:
+...SSS.......
+.S......S.SS.
+..S....S...S.
+..........SS.
+..SSSS...S...
+.....SS..S..S
+SS....D.S....
+S.S..S..S....
+....S.......S
+.SSS..SS.....
+.........S...
+.......S....S
+SS.....S..S..
+For the sake of the example, we check only
+ 3
+moves of the dragon instead of
+ 4
+. Below you can find the squares marked with X that are reachable in a certain number of moves. The sheep have been omitted for better readability:
+   moves: 0          moves: 1          moves: 2          moves: 3
+.............     .............     .............     ...X.X.X.X...
+.............     .............     .............     ..X.X.X.X.X..
+.............     .............     ....X.X.X....     .X.XXXXXXX.X.
+.............     .............     ...X.X.X.X...     X.XXXXXXXXX.X
+.............     .....X.X.....     ..X..XXX..X..     .XXX.XXX.XXX.
+.............     ....X...X....     ...XXX.XXX...     X.XXXXXXXXX.X
+......X......     ......X......     ..X.X.X.X.X..     .XXXXXXXXXXX.
+.............     ....X...X....     ...XXX.XXX...     X.XXXXXXXXX.X
+.............     .....X.X.....     ..X..XXX..X..     .XXX.XXX.XXX.
+.............     .............     ...X.X.X.X...     X.XXXXXXXXX.X
+.............     .............     ....X.X.X....     .X.XXXXXXX.X.
+.............     .............     .............     ..X.X.X.X.X..
+.............     .............     .............     ...X.X.X.X...
+Now all you need to do is count how many squares within the dragon's range have sheep:
+ X
+.
+...XSX.......
+.S......X.XS.
+..S....X...X.
+..........XS.
+..XXSX...X...
+.....XX..X..X
+SX....D.X....
+X.X..X..X....
+....S.......S
+.SXX..XX.....
+.........X...
+.......S....S
+SS.....X..S..
+In the above example, there are 27 sheep within the range of
+ 3
+dragon moves.
+How many sheep are within the range of
+ 4
+dragon moves?
+
+Part II
+...
+
+Part III
+...

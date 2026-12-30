@@ -1,0 +1,94 @@
+Story 2 Quest 3
+https://everybody.codes/story/2/quests/3
+
+Quest 3: The Dice that Never Lie (Unless I Tell Them To)
+
+Part I
+Some inventions are born out of necessity. Some inventions are the result of sheer brilliance. And a few. well, a few are just born, simply because I was bored one rainy afternoon and had access to a lathe. That's how I ended up designing the world's first truly rollable die.
+Not the usual cube nonsense, mind you. Those things don't roll - they ricochet, they leap, and they spin like caffeinated goats. Whoever coined the phrase "roll a die" clearly never tried it. I mean, come on - you don't roll a cube, you unleash it and pray it lands somewhere legal.
+My creation, on the other hand? Oh, it rolls. A finely cut polygonal cylinder - a kind of angular log with numbers on the sides. It moves with purpose, with grace. with physics! And when it stops, you can trust what it shows. No funny business. No airborne acrobatics. Just a fair roll.
+Now I only need to design the game around this magnificent invention. It has to be fun to play, hard to predict, and - of course - wildly addictive. Coins will follow. They always do.
+My version of the die can have any number of faces, with any values, even negative ones. On one hand, rolling the die must return a random result. If that weren't the case, the Golden Duck Order's inspection would have noticed it very quickly. On the other hand, the ability to predict the next results is the only way to ensure the safety of my coins.
+This is why I placed a mechanism inside each die that fully determines its subsequent results, even though they appear to be random. Let's take a closer look at the sample die configuration:
+ 1: faces=[1,2,4,-1,5,7,9] seed=3 
+Here is what the die looks like:
+The first number indicates the id, and it is used to identify each die in the game. The second parameter is a list of the faces arranged in the order they are placed on the die. This is the list of possible results the die can return. The next element is the seed parameter, which is used by the algorithm to generate the subsequent results. Each die also has an inner pulse and counter of rolls, also used by the algorithm:
+First, initialise the inner pulse of the die with the seed parameter:
+ pulse = seed .
+For each roll, calculate how many faces the die has to spin as:
+ spin = roll_number * pulse .
+For the first roll, we start from the first face from the faces list. For the next roll, we start from the previously rolled face. Roll number starts at 1 and is incremented each time the die is rolled.
+Now you know the next result rolled with the die! The only thing left is to update the pulse.
+Add "spin" value to the pulse:
+ pulse = pulse + spin .
+Divide the pulse by the seed parameter and set the reminder as the new pulse (modulo operation):
+ pulse = pulse % seed .
+Increment the pulse by one and add the roll_number and the seed parameter to it:
+ pulse = pulse + 1 + roll_number + seed .
+Increment roll_number and go back to the second step for the next roll.
+Here is a list of sample results for the dice above:
+ Roll number      Spin    Result    Pulse after roll
+           -         -         -                   3
+           1         3        -1                   5
+           2        10         9                   6
+           3        18        -1                   7
+           4        28        -1                  10
+           5        50         5                   9
+           6        54         4                  10
+           7        70         4                  13
+           8       104         2                  12
+           9       108         5                  13
+          10       130         2                  16
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+          20       500         4                  24
+          30       990         5                  34
+          40      1720         9                  46
+          50      2750         2                  54
+          60      3780         2                  64
+          70      5110         4                  76
+          80      6800         2                  84
+          90      8370         4                  94
+         100     10300         7                 106
+To be 100% sure that the mechanism is working correctly, I prepared a few configurations of dice. The task is simple. Simulate consecutive rolls of all the dice simultaneously and add the number of rolled digits as your points. Your goal is to reach a total of 10000 points (or more).
+Example based on the following notes:
+1: faces=[1,2,3,4,5,6] seed=7
+2: faces=[-1,1,-1,1,-1] seed=13
+3: faces=[9,8,7,8,9] seed=17
+Here is the list of results:
+ Roll number     Die 1     Die 2     Die 3    Roll Points    Total Points
+           1         2         1         7             10              10
+           2         2         1         9             12              22
+           3         2        -1         8              9              31
+           4         2        -1         9             10              41
+           5         4        -1         9             12              53
+           6         4        -1         9             12              65
+           7         6         1         9             16              81
+           8         6        -1         8             13              94
+           9         6        -1         9             14             108
+          10         4        -1         9             12             120
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+          20         2        -1         8              9             244
+          30         2         1         8             11             357
+          40         2        -1         9             10             475
+          50         4        -1         8             11             579
+          60         3        -1         9             11             694
+          70         6         1         8             15             823
+          80         2        -1         8              9             948
+          90         6        -1         8             13            1068
+         100         6         1         9             16            1183
+         200         3         1         8             12            2367
+         300         2        -1         8              9            3551
+         400         4         1         9             14            4756
+         500         6        -1         8             13            5910
+         600         2        -1         8              9            7110
+         700         6        -1         8             13            8294
+         800         4        -1         9             12            9481
+         844         5         1         8             14           10003
+For the example above, the total points goal is reached after 844 rolls.
+After how many rolls will you reach a total of 10000 (or more) points?
+
+Part II
+...
+
+Part III
+...

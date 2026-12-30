@@ -1,0 +1,16 @@
+Kalsar,Kalther,Kalmirath,Hazmirath,Hazsar,Hazther,Nymirath,Nyther,Nysar
+
+e > r
+s > a
+K > a
+i > r
+H > a
+m > i
+y > m,b
+z > s,t,m
+N > y
+r > a
+t > h
+h > e
+a > t,b,r
+l > s,t,m

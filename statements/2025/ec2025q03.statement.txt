@@ -1,0 +1,33 @@
+Year 2025 Quest 3
+https://everybody.codes/event/2025/quests/3
+
+Quest 3: The Deepest Fit
+
+Part I
+Story section
+You are carrying the completed breastplate that you just finished in the forge with the blacksmith. Everyone you pass along the path is drawn to the shiny, finely carved symbols. The knight gets up from the bench and walks over to have a close look at the work as soon as he notices you coming.
+- This... is incredible! - he shouts, taking the breastplate in his hands. - How did you achieve this, blacksmith?
+The blacksmith smiles with satisfaction but points at you.
+- It's not just my success, sir. My friend here has something extraordinary in him. Without his calculating abilities, the drawing on the breastplate would never look so accurate.
+The knight shifts his attention to you, his face expressing wonder and interest. You briefly discuss how you got to the blacksmith's and how curious you are about your origins.
+- Since you have such an extraordinary talent, maybe you can also help me with one problem? In return for this favour, I will take you with me to the garrison, where I will arrange an escort to Stacktrace Sanctuary. The best place to find answers is in the world's books and scrolls. Ah! Where are my manners! With all this, I forgot to introduce myself. My name is Sir Mandelbrot. Nice to meet you. My family has been using the engraving's pattern for centuries. I am very curious about how much we will be able to uncover regarding its secrets in the future .
+You recognise the knight's good intentions, so you agree to help. Also, you have a feeling that these complex numbers could be very useful, but this is something for a completely different story .
+The knight came to the village to get supplies for the army. He has a number of horse-drawn wagons that are full of different-sized wooden crates. The carts are already filled with some goods. There are many empty crates still, but it's clear that not all of them will fit on the carts. But the knight has an idea. For as long as possible, he wants to put smaller crates inside bigger ones and bigger crates inside even bigger ones. Therefore, the crates will take up a lot less space since only the biggest one will be left from each set.
+The knight gives you a list of numbers #YOUR_NOTES. Each number represents the size of a single crate. If two crates differ in size, the smaller one can be packed within the larger one. A sequence of crates packed one inside another is called a set. The knight is curious about the largest possible set that can be formed, in terms of the total size of all crates forming it.
+Example based on the following notes:
+10,5,1,10,3,8,5,2,2
+A few sample sets of crates that can be packed one inside the other are listed below. For example, the notation 10 > 8 > 5 means that inside a crate of size 10, there is a crate of size 8, and inside that, there is a crate of size 5.
+10 > 8 > 5 > 3 > 2 > 1   the sum of the sizes: 10 + 8 + 5 + 3 + 2 + 1 = 29
+10 > 8 > 5 > 2 > 1       the sum of the sizes: 10 + 8 + 5 + 2 + 1 = 26
+10 > 5 > 3 > 2           the sum of the sizes: 10 + 5 + 3 + 2 = 20
+10 > 5 > 2               the sum of the sizes: 10 + 5 + 2 = 17
+There are many ways to pack crates; however, out of all the packing options, the largest possible set of crates is
+ 29
+.
+What is the largest possible set of crates that can be formed from a given list?
+
+Part II
+...
+
+Part III
+...

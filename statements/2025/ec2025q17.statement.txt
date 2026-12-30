@@ -1,0 +1,92 @@
+Year 2025 Quest 17
+https://everybody.codes/event/2025/quests/17
+
+Quest 17: Deadline-Driven Development
+
+Part I
+Story section
+Ascalgar’s trial posed no significant challenge. As you complete the final part of the task, you see in Ascalgar’s eyes a confirmation of what you already know - you’ve proven who you are.
+But then something completely unexpected happens. The ground begins to tremble. On the horizon, one by one, nearby volcanoes erupt, spewing pillars of fire and black smoke into the sky. Thunder shakes the air, and the roar of cracking rocks echoes throughout the valley.
+Panic breaks out in the village. People rush into the squares, pointing to the sky, horses neigh anxiously, and startled birds take flight in panic. The volcano nearest the settlement begins to emit thick smoke. Ascalgar falls silent, and a look of sudden comprehension and astonishment appears on his face.
+- This... can’t be... The prophecy of return!! The Golden Ducks were to return when the earth trembles and fire consumes the sky. The Prince... the black doom in flames... It wasn’t about the Dark Knight or the dragonduck lineage at all! It’s about us! The Guardian's Hearth! - at this moment, Ascalgar looks at you with pleading eyes - Save us, Prince! If the volcano next to us erupts, it will destroy not only this settlement but also the fields surrounding it. We grow plants there, created by the Golden Ducks. They don’t grow anywhere else in the world, and their powers are unlike anything else! Some can even control the flow of time!
+You feel a warm rush inside you, as if the air is filled with old magic. You must act quickly!
+You decide to start by understanding how the volcanoes that have already erupted behave. You take to the skies and observe one of them. You divide the area around the volcano into a grid, marking the volcano with @ , and assigning the remaining tiles random digits from 1 to 9 #YOUR_NOTES.
+It turns out that lava flows from the volcano at a very steady pace and equally fast in all directions, forming a perfect circle around the area. The size of this circle also grows uniformly, so you decide to break the entire process into discrete steps. Each step means increasing the radius of the lava’s reach by exactly one cell on your grid.
+Thanks to this approach, it becomes very easy to check which cells are already completely destroyed by the lava and which are not. You just need to calculate the distance of each cell from the volcano’s centre and compare it with the current radius. You recall a certain formula you saw in Stacktrace Sanctuary, developed by two geometry-obsessed nerdmasters, Pythagoras and Descartes. By marking the radius length as R , the volcano’s coordinates as [Xv, Yv] and the coordinates of the cell being checked as [Xc, Yc] , the formula is as follows:
+ (Xv - Xc) * (Xv - Xc) + (Yv - Yc) * (Yv - Yc) <= R * R
+Based on the formula, you picture a few regions of lava that cover the ground X with different radius R .
+  R=1        R=2          R=3            R=4              R=5                R=6
+.......................................................................................
+..............................................................................X........
+...........................................................X...............XXXXXXX.....
+..........................................X.............XXXXXXX...........XXXXXXXXX....
+...........................X............XXXXX..........XXXXXXXXX.........XXXXXXXXXXX...
+..............X..........XXXXX.........XXXXXXX.........XXXXXXXXX.........XXXXXXXXXXX...
+...X.........XXX.........XXXXX.........XXXXXXX.........XXXXXXXXX.........XXXXXXXXXXX...
+..X@X.......XX@XX.......XXX@XXX.......XXXX@XXXX.......XXXXX@XXXXX.......XXXXXX@XXXXXX..
+...X.........XXX.........XXXXX.........XXXXXXX.........XXXXXXXXX.........XXXXXXXXXXX...
+..............X..........XXXXX.........XXXXXXX.........XXXXXXXXX.........XXXXXXXXXXX...
+...........................X............XXXXX..........XXXXXXXXX.........XXXXXXXXXXX...
+..........................................X.............XXXXXXX...........XXXXXXXXX....
+...........................................................X...............XXXXXXX.....
+..............................................................................X........
+.......................................................................................
+The volcano you are observing will soon reach a radius of
+ 10
+. To check whether your intuition is correct, you decide to calculate the sum of all the cells that will be completely destroyed by the lava at that radius.
+Example based on the following notes:
+189482189843433862719
+279415473483436249988
+432746714658787816631
+428219317375373724944
+938163982835287292238
+627369424372196193484
+539825864246487765271
+517475755641128575965
+685934212385479112825
+815992793826881115341
+1737798467@7983146242
+867597735651751839244
+868364647534879928345
+519348954366296559425
+134425275832833829382
+764324337429656245499
+654662236199275446914
+317179356373398118618
+542673939694417586329
+987342622289291613318
+971977649141188759131
+If we keep only the cells within the range of the volcano with a radius of
+ 10
+, and replace the rest with . , we get the following map:
+..........4..........
+......473483436......
+....4671465878781....
+...219317375373724...
+..81639828352872922..
+..73694243721961934..
+.3982586424648776527.
+.1747575564112857596.
+.8593421238547911282.
+.1599279382688111534.
+1737798467@7983146242
+.6759773565175183924.
+.6836464753487992834.
+.1934895436629655942.
+.3442527583283382938.
+..43243374296562454..
+..46622361992754469..
+...179356373398118...
+....7393969441758....
+......622289291......
+..........4..........
+The sum of all those cells is
+ 1573
+.
+What is the sum of the cells completely destroyed by the volcano with a radius of 10 ?
+
+Part II
+...
+
+Part III
+...

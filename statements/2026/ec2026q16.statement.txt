@@ -1,0 +1,82 @@
+Year 2026 Quest 16
+https://everybody.codes/event/2026/quests/16
+
+Quest 16: The Sortcery
+
+Part I
+Story section
+We escaped from the tunnels beneath Nulldor just in time. I called for the Mammoth Eagles, and moments later we were already high above the fortress, heading away from the collapsing stronghold. From the air, we could see that the battle below was practically over. The Ents were making short work of what remained of Glitchron's army, while Nulldor's castle, towers and walls disappeared into a tangle of branches and roots. One structure after another collapsed into the mines beneath it. We had done it!
+Just before Nulldor vanished behind us, we noticed a lone knight escaping through the rear gate. He was dressed entirely in black armour and seemed to be in quite a hurry. Still, after everything we had just survived, who was going to worry about one fleeing knight?
+My new intuition kept pulling me towards the Deepstack Mountains. I could not yet explain why, but I was certain that something there could help Frodoff. The Mammoth Eagles carried us swiftly towards the mountains. As we crossed the vast range near Stacktrace Sanctuary, we passed surprisingly large flocks of Dragonducks, circling between the peaks and nesting on the rocky ledges below. They seemed perfectly content to ignore us, so we did the same.
+Hidden among the mountains, carved into one of the slopes, stood an ancient place known as The Library of Lost Order. Despite its name, it contained no books. Instead, many stone shelves held rows of ancient tablets, which had stood there for longer than anyone could remember. The library had always been considered some kind of ritual site. Generations had tried to understand the tablets one by one.
+To me, however, the place now looked completely different. Whatever had happened to me in the abyss had changed the way I could perceive things, and almost immediately I understood what everyone else had missed. The tablets were not meant to be read. They were meant to be ordered.
+I took a closer look at the first stone shelf. The tablets were almost identical, but their stone had several distinct shades. On my list #YOUR_NOTES, each shade was represented by a different letter. The tablets had to be grouped by shade, but we could not simply move them wherever we wanted. A shade was fully grouped once all its tablets were next to one another. A single tablet could form a group on its own. The library expected them to be arranged using a very specific procedure:
+Scan the shelf from left to right and pick the first shade that still appears in more than one group. If every shade is fully grouped, stop.
+Find the first and last groups of that shade on the shelf.
+Reverse the order of all tablets after the first group, up to and including the entire last group. This flip joins the two groups.
+Start scanning again from the left.
+At the end of the shelf I brushed the dust off a stone counter. The carving beside it showed a section of tablets being turned over, with a single tally mark beneath it. We had to set the counter before lifting any tablets. It would tick down by one each time we put a flipped section back on the shelf. The mechanism would work only if the counter reached zero just as the tablets came into order. We had to work out exactly how many flips we would need before we began.
+Example based on the following notes:
+RRGGBBGRRGGBBG
+Start with R , the first shade from the left. Its tablets are split across two groups. Find the first and last groups of R and do the flip.
+RRGGBBGRRGGBBG
+^^     ^^       < first and last groups
+  |||||||       < tablets to flip
+
+RRRRGBBGGGGBBG
+^^^^            < groups after the flip
+Scan from the left again. Skip R because all its tablets are now together. The first shade still split across groups is G . Flip using its first and last groups.
+RRRRGBBGGGGBBG
+    ^        ^  < first and last groups
+     |||||||||  < tablets to flip
+
+RRRRGGBBGGGGBB
+    ^^          < groups after the flip
+The first group of G tablets has grown, but there is still another G group further to the right. Flip using the first and last groups of G again.
+RRRRGGBBGGGGBB
+    ^^  ^^^^    < first and last groups
+      ||||||    < tablets to flip
+
+RRRRGGGGGGBBBB
+    ^^^^^^      < groups after the flip
+Every shade now forms a single group, so we stop after
+ 3
+flips.
+BBRGGRRGBBRGGBRGBBRRBRRRBGGRRRBGBGGBBRGGRRGBBRGGBRGBBRRBRRRBGGRRRBGBGG
+This shelf requires
+ 26
+flips in total. The log below shows the arrangement before each flip. In every line, the section marked in bold is the part that will be reversed by that flip:
+Flip 1:  BBRGGRRGBBRGGBRGBBRRBRRRBGGRRRBGBGGBBRGGRRGBBRGGBRGBBRRBRRRBGGRRRBGBGG
+Flip 2:  BBBGBRRRGGBRRRBRRBBGRBGGRBBGRRGGRBBGGBGBRRRGGBRRRBRRBBGRBGGRBBGRRGGRGG
+Flip 3:  BBBBBRGGBRGBBRRBRRRBGGRRRBGBGGBBRGGRRGBBRGGBRGBBRRBRRRBGGRRRBGGRRGGRGG
+Flip 4:  BBBBBBRRRGGBRRRBRRBBGRBGGRBBGRRGGRBBGGBGBRRRGGBRRRBRRBBGRBGGRGGRRGGRGG
+Flip 5:  BBBBBBBRGBBRRBRRRBGGRRRBGBGGBBRGGRRGBBRGGBRGBBRRBRRRBGGRRRGGRGGRRGGRGG
+Flip 6:  BBBBBBBBRRRBRRBBGRBGGRBBGRRGGRBBGGBGBRRRGGBRRRBRRBBGRGGRRRGGRGGRRGGRGG
+Flip 7:  BBBBBBBBBBRRBRRRBGGRRRBGBGGBBRGGRRGBBRGGBRGBBRRBRRRGRGGRRRGGRGGRRGGRGG
+Flip 8:  BBBBBBBBBBBRRBBGRBGGRBBGRRGGRBBGGBGBRRRGGBRRRBRRRRRGRGGRRRGGRGGRRGGRGG
+Flip 9:  BBBBBBBBBBBBRRRBGGRRRBGBGGBBRGGRRGBBRGGBRGBBRRRRRRRGRGGRRRGGRGGRRGGRGG
+Flip 10: BBBBBBBBBBBBBBGRBGGRBBGRRGGRBBGGBGBRRRGGBRRRRRRRRRRGRGGRRRGGRGGRRGGRGG
+Flip 11: BBBBBBBBBBBBBBBGGRRRBGBGGBBRGGRRGBBRGGBRGRRRRRRRRRRGRGGRRRGGRGGRRGGRGG
+Flip 12: BBBBBBBBBBBBBBBBGGRBBGRRGGRBBGGBGBRRRGGRGRRRRRRRRRRGRGGRRRGGRGGRRGGRGG
+Flip 13: BBBBBBBBBBBBBBBBBGBGGBBRGGRRGBBRGGRRRGGRGRRRRRRRRRRGRGGRRRGGRGGRRGGRGG
+Flip 14: BBBBBBBBBBBBBBBBBBBGRRGGRBBGGBGRGGRRRGGRGRRRRRRRRRRGRGGRRRGGRGGRRGGRGG
+Flip 15: BBBBBBBBBBBBBBBBBBBBGGBBRGGRRGGRGGRRRGGRGRRRRRRRRRRGRGGRRRGGRGGRRGGRGG
+Flip 16: BBBBBBBBBBBBBBBBBBBBBBGGRGGRRGGRGGRRRGGRGRRRRRRRRRRGRGGRRRGGRGGRRGGRGG
+Flip 17: BBBBBBBBBBBBBBBBBBBBBBGGGGRGGRRGGRGGRRRGGRGRRRRRRRRRRGRGGRRRGGRGGRRGGR
+Flip 18: BBBBBBBBBBBBBBBBBBBBBBGGGGGGRRGGRGGRRRGGRGRRRRRRRRRRGRGGRRRGGRGGRRGGRR
+Flip 19: BBBBBBBBBBBBBBBBBBBBBBGGGGGGGGRRGGRGGRRRGGRGRRRRRRRRRRGRGGRRRGGRGGRRRR
+Flip 20: BBBBBBBBBBBBBBBBBBBBBBGGGGGGGGGGRGGRRRGGRGRRRRRRRRRRGRGGRRRGGRGGRRRRRR
+Flip 21: BBBBBBBBBBBBBBBBBBBBBBGGGGGGGGGGGGRGGRRRGGRGRRRRRRRRRRGRGGRRRGGRRRRRRR
+Flip 22: BBBBBBBBBBBBBBBBBBBBBBGGGGGGGGGGGGGGRRRGGRGRRRRRRRRRRGRGGRRRGGRRRRRRRR
+Flip 23: BBBBBBBBBBBBBBBBBBBBBBGGGGGGGGGGGGGGGGRRRGGRGRRRRRRRRRRGRGGRRRRRRRRRRR
+Flip 24: BBBBBBBBBBBBBBBBBBBBBBGGGGGGGGGGGGGGGGGGRGRRRRRRRRRRGRGGRRRRRRRRRRRRRR
+Flip 25: BBBBBBBBBBBBBBBBBBBBBBGGGGGGGGGGGGGGGGGGGGRGRRRRRRRRRRGRRRRRRRRRRRRRRR
+Flip 26: BBBBBBBBBBBBBBBBBBBBBBGGGGGGGGGGGGGGGGGGGGGRRRRRRRRRRGRRRRRRRRRRRRRRRR
+Final:   BBBBBBBBBBBBBBBBBBBBBBGGGGGGGGGGGGGGGGGGGGGGRRRRRRRRRRRRRRRRRRRRRRRRRR
+How many flips are required to group all tablets on the first shelf by shade?
+
+Part II
+...
+
+Part III
+...

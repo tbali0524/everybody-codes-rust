@@ -1,0 +1,30 @@
+Story 4 Quest 2
+https://everybody.codes/story/4/quests/2
+
+Quest 2: Sir Sierpinski's Sparkballs
+
+Part I
+Sparkballs have long been an essential part of every celebration. The princess's wedding will be no exception, but of course the display must feel truly special and unique! The pyromancers and the nerdmasters are waiting for ideas for patterns that could light up the sky above the kingdom that evening.
+The rules need to be simple, so the patterns can be created with sparkballs. You think back to your meeting with Sir Sierpinski, who loved statistics and random processes. One of his observations seems to fit your needs perfectly, and may help you win the contest for the best sparkball pattern!
+As a quick reminder, sparkballs are a favourite trick of pyromancers. They launch glowing spheres filled with beetles whose wings have been coated with a special luminescent powder. The sphere bursts high in the sky, releasing the beetles, which fly off in every direction and scatter the glowing powder, creating a spectacular display overhead.
+Your goal is to prepare the coolest possible sparkball launch plan! To make planning easier, you decide to treat the sky as an infinitely large grid of sky squares. This allows every sky square to be described by two coordinates, X and Y . Your plan is to launch one giant sparkball at the coordinates START , together with three beetle beacons: A , B , and C . The beacons are configured to attract the beetles according to the sequence of MOVES .
+For Sir Sierpinski's method to work correctly, each beacon in the sequence must stay active until the swarm has travelled exactly halfway towards it, measured from the moment that step of the sequence began. At that point, all beacons briefly switch off so the beetles stop and illuminate one sky square with the powder. The next beacon in the sequence is then activated. After the final step, no further signals are sent, and the beetles scatter in every direction.
+To simplify the calculations, all coordinates are treated as integers. Any fractional values are always rounded down to the nearest integer. To see how this works in practice, you decide to test a small launch plan ( your notes ) and determine how many unique sky squares become illuminated.
+Example based on the following notes:
+START=[5,0]
+A=[0,0]
+B=[10,0]
+C=[5,10]
+MOVES=ABCCBABCA
+The swarm starts at START=[5,0] , so this starting sky square is already illuminated at step 0. The sequence ABCCBABCA is then processed from left to right. For each letter, the swarm moves halfway from its current position towards the matching beacon, and both coordinates are rounded down separately if needed.
+For example, the first active beacon is A at [0,0] . Halfway from [5,0] to [0,0] is [2.5,0] , which becomes [2,0] after rounding down. Later, when the swarm moves from [5,7] towards beacon B at [10,0] , the halfway point is [7.5,3.5] , so the illuminated sky square is [7,3] .
+Following the whole sequence makes the swarm visit these sky squares:
+[5,0], [2,0], [6,0], [5,5], [5,7], [7,3], [3,1], [6,0], [5,5], [2,2]
+The sky squares [6,0] and [5,5] appear twice, but each illuminated sky square is counted only once. Once the entire illumination plan has been completed, there are 8 illuminated sky squares.
+How many unique sky squares become illuminated by your launch plan?
+
+Part II
+...
+
+Part III
+...

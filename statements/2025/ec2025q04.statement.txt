@@ -1,0 +1,50 @@
+Year 2025 Quest 4
+https://everybody.codes/event/2025/quests/4
+
+Quest 4: Teeth of the Wind
+
+Part I
+Story section
+The heavy loads mean the wagons trundle slowly along the muddy road. You sit on one of them and take in the lovely scenery around you. The village where your story began is still visible behind you. The grain fields spread out in front of you, rolling like a golden sea. Three windmills are visible on the hill above the fields. A light breeze is blowing through the air, but their huge blades are absolutely still.
+The knight points to one of the mills and says, "That's where we stop. The garrison needs flour, and because you planned the packing of the crates so well, there is still some room left."
+From a distance, you see an older man with a grey beard covered in flour dust. He looks distressed. Before you had a chance to greet each other, he raised his hand in a gesture of apology, shouting, "Apologies sir! The mill is out of order!"
+You talk for a while to find out what happened. It turns out that the gears transmitting the wind's energy to the millstones have been replaced, but the mechanism has not yet been properly calibrated. The miller does not want to risk wasting the wheat grains and wants to first calculate everything precisely before restarting the mill. The knight looks in your direction, and you exchange a knowing nod.
+The miller hands you a list of numbers representing the gears of the first mill #YOUR_NOTES. Each number corresponds to the number of teeth on the given gear. The first gear on the list is connected directly to the windmill. The last gear is responsible for driving the millstones. The gears are connected to each other in the order on the list.
+Sample list of gears:
+10
+7
+13
+6
+looks like this in practice:
+To calibrate the first mill, you need to calculate the number of full turns the last gear will make if the first one makes exactly
+ 2025
+full rotations.
+Example based on the following notes:
+128
+64
+32
+16
+8
+The second gear (64) has half as many teeth as the first one (128). For this reason, for every full turn of the first gear, the second gear will make two full turns.
+The same relationship occurs between successive pairs of gears. The gear (32) will therefore turn twice for one turn of the gear (64) and thus 4 times for each turn of the gear (128).
+Analysing the movement of gears (16) and (8) analogously, it can be observed that for each single turn of gear (128), the last gear (8) will make exactly 16 full turns.
+Multiplying 16 by 2025 (the number of full turns of the first gear) gives you the final result for this example:
+ 32400
+.
+102
+75
+50
+35
+13
+In the second example, the relationship between the sizes of the gears no longer fits together perfectly, but you notice a faster and equally accurate method for calculating the required value. In this example, after 2025 full turns of the first gear, the last one will complete
+ 15888
+full turns.
+How many full turns will the last gear make if the first one turns exactly
+ 2025
+times?
+
+Part II
+...
+
+Part III
+...

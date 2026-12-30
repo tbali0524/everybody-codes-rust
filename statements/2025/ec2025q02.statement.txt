@@ -1,0 +1,71 @@
+Year 2025 Quest 2
+https://everybody.codes/event/2025/quests/2
+
+Quest 2: From Complex to Clarity
+
+Part I
+Story section
+You awaken on a bed of ash, still wrapped in the warmth of the dying embers.
+You don’t know how long you have slept, nor why instinct has led you here. As dawn stirs the world to life, you sense another presence. A man stands in the doorway, watching you with a mix of surprise and caution. He is tall and broad-shouldered, his hands bearing the marks of years spent working with fire and steel. In one hand, he grips a hammer, unsure whether you are a friend or a foe.
+You lift your gaze, meeting his with coal-black eyes, glinting with flecks of gold like smouldering embers. A brief moment passes before a small smile forms on both your faces; a silent agreement of peace.
+“Friend?” The sound that escapes your beak surprises both you and the blacksmith. After a moment’s pause, he nods.
+“Yes, friend. Looks like we both have many questions.” He gestures toward a sturdy wooden table in the corner. “But first… breakfast, wouldn’t you agree?”
+As you eat, the blacksmith explains he found you on his doorstep last night, left without any message or clue as to where you came from. He offers to help you find your home, but first, he must complete an urgent order for a knight who passed through the village a few days ago.
+You offer to help. The blacksmith smiles - after all, he has spent his whole life mastering his craft, while you have only just hatched from your egg. Still, he humours you and hands you a set of instructions by the knight.
+The first page of the instructions describes a series of mathematical operations involving numbers called "complex". However, you don’t find them complex at all. Interestingly, you grasp the formulas instantly, as if they were instinctive. Each "complex" number consists of a pair of integers, X and Y, written in square brackets as [X,Y] . These numbers can be added, multiplied, and divided, with the result always being another "complex" number.
+To add two "complex" numbers, simply sum the X and Y values separately, following this formula:
+[X1,Y1] + [X2,Y2] = [X1 + X2, Y1 + Y2]
+A few examples of addition:
+[1,1] + [2,2] = [1 + 2, 1 + 2] = [3,3]
+[2,5] + [3,7] = [2 + 3, 5 + 7] = [5,12]
+[-2,5] + [10,-1] = [-2 + 10, 5 + -1] = [8,4]
+[-1,-2] + [-3,-4] = [-1 + -3, -2 + -4] = [-4,-6]
+Multiplying two "complex" numbers follows a slightly more advanced formula:
+[X1,Y1] * [X2,Y2] = [X1 * X2 - Y1 * Y2, X1 * Y2 + Y1 * X2]
+Some examples of multiplication:
+[1,1] * [2,2] = [1 * 2 - 1 * 2, 1 * 2 + 1 * 2] = [2 - 2, 2 + 2] = [0,4]
+[2,5] * [3,7] = [2 * 3 - 5 * 7, 2 * 7 + 5 * 3] = [6 - 35, 14 + 15] = [-29,29]
+[-2,5] * [10,-1] = [-2 * 10 - 5 * -1, -2 * -1 + 5 * 10] = [-20 + 5, 2 + 50] = [-15,52]
+[-1,-2] * [-3,-4] = [-1 * -3 - -2 * -4, -1 * -4 + -2 * -3] = [3 - 8, 4 + 6] = [-5,10]
+Dividing two "complex" numbers involves dividing both X and Y pairs while ignoring the division rest. This means that when performing the division, we focus solely on the integer parts of each number, ignoring (not rounding!) any fractional components that might arise.
+[X1,Y1] / [X2,Y2] = [X1 / X2, Y1 / Y2]
+Some examples of division:
+[10,12] / [2,2] = [10 / 2, 12 / 2] = [5,6]
+[11,12] / [3,5] = [11 / 3, 12 / 5] = [3,2]
+[-10,-12] / [2,2] = [-10 / 2, -12 / 2] = [-5,-6]
+[-11,-12] / [3,5] = [-11 / 3, -12 / 5] = [-3,-2]
+To ensure you understand these calculations correctly, the instructions provide a sample number, referred to as: A #YOUR_NOTES, along with a sequence of operations to perform on it.
+Begin by setting the result to [0,0] . Then, complete three cycles of the following operations: Multiply the result by itself.
+Divide the result by [10,10] .
+Add A to the result.
+After three cycles, the final result is your answer.
+Example based on the following notes:
+A=[25,9]
+Here are the steps of the calculation, with the result stored as R:
+R = [0,0]
+
+Cycle I
+R = R * R = [0,0]
+R = R / [10,10] = [0,0]
+R = R + A = [25,9]
+
+Cycle II
+R = R * R = [544,450]
+R = R / [10,10] = [54,45]
+R = R + A = [79,54]
+
+Cycle III
+R = R * R = [3325,8532]
+R = R / [10,10] = [332,853]
+R = R + A = [357,862]
+The final result is:
+ [357,862]
+.
+What number will you get at the end of the process?
+The answer is a "complex" number, written in square brackets as [X,Y] without any spaces.
+
+Part II
+...
+
+Part III
+...

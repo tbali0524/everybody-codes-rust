@@ -1,0 +1,25 @@
+Year 2024 Quest 11
+https://everybody.codes/event/2024/quests/11
+
+Quest 11: Biological Warfare
+
+Part I
+The next tournament competition takes place in a very peculiar location, the Biological Weapons District. Unconventional and cunning warfare methods are a specialty of the Knights of the Order.
+One such method involves breeding Omnivorous Termites. Their strength lies not only in their ability to eat literally anything, including the enemy's weaponry, but also in their rapid population growth rate. Just a few suitable specimens sent near the enemy's castle can ensure that, within a short time, no trace of it will remain.
+However, for breeding purposes, it is crucial to consciously control the population size. Through years of work, the life cycle of the entire species has been identified. All individuals have been categorized, and for each category, the appearance of the next generation has been determined.
+Each individual converts into a new generation every day. You have noted down all conversions #YOUR_NOTES. The new individuals are also capable of converting the following day, so the overall population can grow extremely quickly, but it can also be very accurately predicted. This is precisely what the next tournament task involves. You start with a single A category termite, and you have to calculate the overall population after 4 days, based on the conversion notes.
+Example based on the following notes:
+A:B,C
+B:C,A
+C:A
+You start with a single A termite.
+After the first day, it converts into B and C category termites, so the population looks as follows: B,C
+After the second day, each termite converts again, so the population grows to 3: C,A,A
+After the third day, the population counts 5 termites: A,B,C,B,C, and after the fourth day, 8 termites: B,C,C,A,A,C,A,A.
+What will be the termite population count on the 4th day?
+
+Part II
+...
+
+Part III
+...

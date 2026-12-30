@@ -1,0 +1,65 @@
+Year 2025 Quest 18
+https://everybody.codes/event/2025/quests/18
+
+Quest 18: When Roots Remember
+
+Part I
+Story section
+The Recurlia loop worked! The Guardian's Hearth and the surrounding crops are safe! The guardians, along with the dragonducks, gather in the courtyard, cheering your success. Their cries of joy and gratitude echo throughout the settlement. For them, your victory is more than just the salvation of crops - you’ve saved the legacy of their ancestors.
+On your way back, you notice something new in the gardens. Some of the plants growing there have started to glow with a golden, pulsating light, as if the Recurlia loop have awakened a hidden power within them. The light is not random - the plants seem to move in synchrony, as though they were forming a single connected organism. As the excitement fades, you decide to ask Ascalgar about it:
+- Is this somehow related to the Golden Temple entrance?
+For the first time, confusion and uncertainty replace the usual wisdom and calm on Ascalgar's face. After a moment of silence, he fixes his eyes on the ground and then replies:
+- I don’t know... We don’t know exactly where the Golden Temple is. We pass on the belief that maintaining this settlement and the knowledge of the Golden Ducks is the temple of wisdom itself. But no one knows if this is the correct interpretation. These plants are very strange, and I see them glowing for the first time. We haven't found any useful properties in them, but if we try to remove them to make room for new ones, they always regrow in the same way, with their stems tangling in the same patterns. This garden was supposedly established by the Golden Ducks themselves, even before our order was founded, so perhaps the plants only worked for that extraordinary species somehow.
+His words sound almost implausible. The guardians, who have watched over something for centuries… don’t even know what they are guarding exactly? You decide to take a closer look at the plants. Your intuition tells you that it is not a coincidence.
+You find a small group of plants and look at them more closely.
+Each plant has its own thickness and may have one or more branches, each with its own thickness too. A branch can be free or connected to the main part of another plant. Altogether, they form a kind of network of connections.
+The plants always have either exactly one free branch with thickness 1 or one or more branches connected to other plants. You touch one of the free branches and notice it begins to glow faintly. Other plants connected to it also react by changing their glow. You observe that each branch can provide brightness energy equal to its thickness multiplied by the brightness energy of the plant to which it is connected. If the total incoming energy is less than the thickness of the plant, it will not glow and will not emit any energy to the next plants.
+At the end, there is a single plant, which only gathers energy from others and does not emit it further. Also, the connections are designed in such a way that no loops ever occur.
+You note down the thicknesses of all the plants and the connections between them #YOUR_NOTES. Then you decide to activate all free branches and calculate the energy gathered by the last plant to see if it matches your predictions.
+Example based on the following notes:
+Plant 1 with thickness 1:
+- free branch with thickness 1
+
+Plant 2 with thickness 1:
+- free branch with thickness 1
+
+Plant 3 with thickness 1:
+- free branch with thickness 1
+
+Plant 4 with thickness 17:
+- branch to Plant 1 with thickness 15
+- branch to Plant 2 with thickness 3
+
+Plant 5 with thickness 24:
+- branch to Plant 2 with thickness 11
+- branch to Plant 3 with thickness 13
+
+Plant 6 with thickness 15:
+- branch to Plant 3 with thickness 14
+
+Plant 7 with thickness 10:
+- branch to Plant 4 with thickness 15
+- branch to Plant 5 with thickness 21
+- branch to Plant 6 with thickness 34
+If we draw the connection diagram for this example, we get the following illustration:
+Activating all free branches means all of them deliver energy equal to their thickness.
+The energies of the individual plants and their branches are as follows:
+ Plant   Branches with the source           Incoming Energy   Thickness   Plant Energy
+                     Plant Energy
+    1                           1                         1           1              1
+    2                           1                         1           1              1
+    3                           1                         1           1              1
+    4                 15(1), 3(1)               15 + 3 = 18          17             18
+    5                11(1), 13(1)              11 + 13 = 24          24             24
+    6                       14(1)                        14          15              0
+    7       15(18), 21(24), 34(0)   (15*18) + (21*24) = 774          10            774
+The brightness energy of the last plant is
+ 774
+.
+What is the brightness energy of the last plant?
+
+Part II
+...
+
+Part III
+...

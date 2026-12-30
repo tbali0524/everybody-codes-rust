@@ -1,0 +1,62 @@
+Year 2026 Quest 13
+https://everybody.codes/event/2026/quests/13
+
+Quest 13: The Tickursion
+
+Part I
+Story section
+I had managed to defeat Stackrog. This time, for good. As his enormous shape disappeared into the darkness, something unexpected happened. I could suddenly feel my magical power growing far beyond anything I had ever experienced before.
+Knowledge flooded into my mind at the same time. Spells, symbols and ideas I had never even imagined could exist suddenly seemed obvious. Even my feathers and wizard robes changed from grey to brilliant white. At that moment, I reached the highest level of magical power and knowledge. I was no longer Ganduck the Greylog. I had become Ganduck the Whitelog. Problems that had once looked impossibly complex now seemed to have rather obvious edge cases.
+With my new sight, the Abyss of Unmarked Recursion looked completely different. Portals surrounded me in every direction. Some were alive, filled with swirling black and crimson clouds. Others were completely dead, their strange mechanisms frozen in place.
+Among all those portals, one felt different. I could not explain why, but my newly acquired intuition told me that it was the one I had to follow. I approached it and examined its strange mechanism more closely.
+The portal had three hands rotating around the same centre, like a peculiar clock. Around it, I found markings describing how those hands were meant to move. They showed the number of positions available to each hand, their directions, their current positions and how many more seconds each of them would keep moving #YOUR_NOTES.
+hands 6:8:12
+direction CW:CCW:CW
+current 2:4:8
+move 9:7:4
+The values after hands describe how many equally spaced positions around the full circle are available to each of the three hands. If a hand has 12 positions, they are numbered from 0 to 11 clockwise around the circle. Position 0 points in the same direction for all three hands. The values on each line correspond to hands 1, 2 and 3 in that order.
+The direction line tells whether each hand moves clockwise ( CW ) or counter-clockwise ( CCW ), while current gives its current position.
+Every moving hand advances by exactly one of its positions per second. Its movement between two positions is smooth, so two hands may meet at any moment during that second, not only when they reach their next positions.
+The values after move tell how many more seconds each hand will continue moving. All three hands move at the same time. When a hand completes its specified number of moves, it stops and remains in place while the other hands continue. A value of 0 means that the hand is already stopped.
+Whenever two hands point in exactly the same direction after previously pointing in different directions, they meet and the portal sends one magical signal. A meeting that happens exactly when a hand reaches its next position also counts.
+Signals are counted for every pair of hands separately. If all three hands come together at the same moment and no pair was already overlapping, all three possible pairs meet and the portal sends 3 signals. A pair that was already pointing in the same direction does not meet again until the hands separate and later come together again.
+Only after I understood the clock did the small calibration dial beside it make sense. The working portals had their dials set to the exact number of signals their clocks would still send from their current positions until all three hands stopped.
+The portal I had chosen was not calibrated. To activate it, I had to determine how many signals its clock would send from that moment onwards and set that exact value on the dial.
+Example based on the following notes:
+hands 6:8:12
+direction CW:CCW:CW
+current 2:4:8
+move 9:7:4
+In practice, the clock defined above behaved like this:
+Play Reset
+During the first second, the first and second hands meet once, so the portal sends 1 signal.
+At the end of the fourth second, all three hands meet while pointing in the same direction. All three possible pairs meet, producing another 3 signals.
+Later, after the third hand has stopped and then the second hand has stopped, the first hand meets the stationary second hand once more.
+No other meetings occur, so the correct calibration value is:
+1 + 3 + 1 =
+ 5
+hands 6:8:12
+direction CW:CCW:CW
+current 1:2:2
+move 10:12:15
+In practice, the clock defined above behaved like this:
+Play Reset
+Notice that the positions of hands 1 and 3 overlap at the beginning, but this does not count as a meeting. The correct calibration value for this example is
+ 7
+.
+hands 6:8:12
+direction CW:CCW:CW
+current 1:2:2
+move 10:12:20
+In practice, the clock defined above behaved like this:
+Play Reset
+Notice that hands 1 and 3 end in the same position, and this does count as a meeting. The correct calibration value for this example is
+ 9
+.
+What value should be set on the portal's calibration dial?
+
+Part II
+...
+
+Part III
+...

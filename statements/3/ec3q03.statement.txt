@@ -1,0 +1,37 @@
+Story 3 Quest 3
+https://everybody.codes/story/3/quests/3
+
+Quest 3: Plug and Play
+
+Part I
+The final missing element of the sounds produced by dragonducks is melody. Veronica has discovered that the scales contain certain components which suggest that they are, quite simply. musical notes. However, just like with the vocal bones, it appears that the scales do not store the melody itself, but rather a precise recipe for how to construct something that can later reveal it.
+Veronica shows her notes, filled with strange elements that at first glance seem to connect with one another in a chaotic way. It is precisely these elements which, when properly arranged, will reveal the sequence of sounds that forms the melody.
+The previous part of the analysis went exceptionally smoothly, so Veronica suggests to start again with a simplified version of the target mechanism.
+The melody is defined as a list of elements which Veronica has called "nodes". An example definition of a single node is shown below:
+id=1, plug=BLUE HEXAGON, leftSocket=GREEN CIRCLE, rightSocket=BLUE PENTAGON, data=...
+Each node consists of a unique identifier id , a single plug , and two sockets: leftSocket and rightSocket , each with a specific colour and shape. In addition, at the end of the node definition there is some data , where (according to the nerdmaster's suspicions) the melody itself is hidden, but you can completely ignore this part. A sample node like the one above can therefore be imagined as follows:
+Nodes are constructed one by one according to the list encoded on the scale and are connected into a larger structure called a "tree". The rules for building the tree are as follows. The first node in the list becomes the root of the tree. Each subsequent node circles the existing tree in a clockwise direction, starting from the root. Note that in Veronica's notation the root node is located at the bottom of the tree; therefore, when moving clockwise from the root, the first socket encountered is the left socket of the root. The traversal follows the outer boundary of the tree, and sockets are encountered in the order in which they appear along this clockwise path. When a node encounters a socket whose shape and colour match its plug, it connects at that exact point, ending its journey.
+Once all nodes from the list have found their target positions, the reading phase starts. Reading consists of constructing a special reading node, without a plug or sockets, which circles the tree in exactly the same way as the other nodes, but whose task is to read the data of all nodes in the order of its journey. Reading happens when the node passes the upper part of the node being read, marked in the diagram above as * , which is located exactly between the left and right socket.
+Veronica proposes a quick exercise using a short list of nodes. The list is guaranteed to connect all nodes into a single tree. Your task is to build the tree and read the node ids in the order produced by the reading node. Then calculate the checksum using the resulting list of ids, by multiplying each id by its position in that list (starting from 1) and adding everything together.
+Example based on the following notes:
+id=1, plug=BLUE HEXAGON, leftSocket=GREEN CIRCLE, rightSocket=BLUE PENTAGON, data=?
+id=2, plug=GREEN CIRCLE, leftSocket=BLUE HEXAGON, rightSocket=BLUE CIRCLE, data=?
+id=3, plug=BLUE PENTAGON, leftSocket=BLUE CIRCLE, rightSocket=BLUE CIRCLE, data=?
+id=4, plug=BLUE CIRCLE, leftSocket=RED HEXAGON, rightSocket=BLUE HEXAGON, data=?
+id=5, plug=RED HEXAGON, leftSocket=GREEN CIRCLE, rightSocket=RED HEXAGON, data=?
+Below are the individual steps of building the tree, along with the path which the tree is circled by the next node.
+Node 1 is first on the list, so it becomes the root of the tree.
+The plug of node 2 matches the left socket of node 1 .
+The plug of node 3 matches the right socket of node 1 .
+The plug of node 4 matches the right socket of node 2 and both sockets of node 3 . The direction in which the tree is circled determines that the first matching socket is the right socket of node 2 .
+The plug of node 5 matches the left socket of node 4 .
+After reading the ids of all nodes, we obtain the following list: 2, 5, 4, 1, 3 . Note that the ids are read along the path used to circle the tree, with each value being read at the * point of its respective node.
+The last step is to calculate the checksum:
+1 * 2 + 2 * 5 + 3 * 4 + 4 * 1 + 5 * 3 = 43
+What is the checksum of the tree constructed from the list of nodes?
+
+Part II
+...
+
+Part III
+...

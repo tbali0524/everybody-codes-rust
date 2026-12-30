@@ -1,0 +1,69 @@
+Story 1 Quest 3
+https://everybody.codes/story/1/quests/3
+
+Quest 3: The Conical Snail Clock
+
+Part I
+King Gitias the Forked faced a challenge only royalty could appreciate: too many daughters, which meant an overwhelming number of suitors. With alliances in jeopardy and no desire to force marriages, the King turned to the wisdom of the Order of the Golden Duck. This was the perfect chance to bring one of my more... unconventional ideas to life: the Conical Snail Clock.
+Some time ago, I encountered a peculiar species of snail. Unlike their sluggish relatives, these snails moved only in straight lines, at a perfectly constant speed. At that moment, I knew I had found the missing piece - the final component for the conical hourglass I had once designed.
+Instead of rejecting suitors outright, risking endless minor wars and grand displays of resentment, each candidate would be presented with a Conical Snail Clock. A test not of lineage, wealth, or combat skills - but of patience.
+The task? Care for the clock. Tend to the snails. Observe their unwavering movement along the circular paths. Should the day ever come when all snails align along the designated line, the suitor will be deemed worthy and granted the hand of the princess they seek.
+The device is deceptively small. Elegant, even. However, be aware that it has the potential to prolong the inevitable rejection for generations. Let history remember: diplomacy, like snails, is most effective when it moves slowly... but steadily.
+The device consists of wooden discs stacked on top of each other. Snails are placed on the sides of the discs, allowing them to move continuously around them. Each disc is designed so that a snail takes exactly 1 day to complete a circuit around the top disc, 2 days for the second disc, 3 for the third, and so on.
+To illustrate the layout and track the snails' positions more easily, you can use a triangular grid, where each diagonal represents one disc. The number of cells on the diagonal corresponds to the number of days required for the snail to complete a lap. Below is an example grid displaying 4 discs. The digits from 1 to 4 mark them sequentially.
+1234
+234
+34
+4
+This way, the full state of the machine can be represented using simple coordinates: x and y. The first cell in the top row has the coordinates x=1 and y=1. Every day, the snails take one step diagonally upwards. If a snail's y coordinate is 1, then the next day it wraps around to the bottom cell of its diagonal, with x reset to 1.
+Here's an example of a snail moving on a disc of size 3:
+Day 1      Day 2      Day 3      Day 4      Day 5      Day 6      Day 7
+x=1 y=3    x=2 y=2    x=3 y=1    x=1 y=3    x=2 y=2    x=3 y=1    x=1 y=3
+....       ....       ..@.       ....       ....       ..@.       ....
+...        .@.        ...        ...        .@.        ...        ...
+@.         ..         ..         @.         ..         ..         @.        ...
+.          .          .          .          .          .          .
+Being able to predict the future state of this clock is key to setting it for a specific time. So it's best to first practise how snails move around the discs. Below you can find a list of x and y coordinates of some snails ( your notes ). Your task is to predict their positions after 100 days.
+As your answer, calculate the sum of all snails' positions, using the formula for a single snail: x + (100 * y).
+Example based on the following notes:
+x=1 y=2
+x=2 y=3
+x=3 y=4
+x=4 y=4
+The initial state, shown on the grid, looks like this:
+.......
+@.....
+.@...
+..@@
+...
+..
+.
+Each day, every snail moves one step on its disc, following the rules described above.
+ Day 0     Day 1     Day 2     Day 3     Day 4     Day 5     Day 6
+ .......   .@.....   ...@...   .@...@@   .......   .@.....   ...@...
+ @.....    ..@...    @...@@    ......    @.....    ..@...    @.....
+ .@...     ...@@     .....     .....     .@...     .....     .....     ...
+ ..@@      ....      ....      @...      ....      ....      ..@.
+ ...       ...       ...       ...       ...       .@.       ..@
+ ..        ..        ..        ..        @.        .@        ..
+ .         .         .         .         @         .         .
+
+ Day 94    Day 95    Day 96    Day 97    Day 98    Day 99    Day 100
+ ...@..@   .@.....   .......   .@.....   ...@...   .@...@.   .......
+ @.....    ......    @.....    ..@...    @...@.    ......    @....@
+ .....     .....     .@...     ...@.     .....     ....@     .@...
+ ....      @...      ..@.      ....      ...@      @...      ....
+ ...       .@.       ...       ..@       ...       ...       ...
+ @.        ..        .@        ..        ..        ..        @.
+ .         @         .         .         .         .         .
+After 100 days, the snails are at the following positions:
+ [x=1 y=2], [x=6 y=2], [x=2 y=3], [x=1 y=6]
+When we use the formula x + (100 * y) for each snail, the sum is therefore:
+ 201 + 206 + 302 + 601 = 1310
+What is the sum of all snails' positions after 100 days?
+
+Part II
+...
+
+Part III
+...

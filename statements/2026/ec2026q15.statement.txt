@@ -1,0 +1,41 @@
+Year 2026 Quest 15
+https://everybody.codes/event/2026/quests/15
+
+Quest 15: The Explavigation
+
+Part I
+Story section
+I had finally made it back to the rest of the team! Our morale rose immediately, especially now that my new powers had greatly improved our chances of success. More importantly, the knowledge I had gained in the abyss had given me something we had not had before: hope for Frodoff.
+We were inside Nulldor's sulphur mines, which made this the perfect place to use the trap plant developed for us by the Ents. The original plan had been simple and rather grim: destroy Nulldor together with the egg right here, and let these mines become Frodoff's tomb as well.
+That was no longer necessary. I now knew how to break Glitchron's curse on both the egg and Frodoff. But first, we had to destroy Nulldor and send Glitchron back to wherever he had come from this time. Only then would it be safe to remove the curse.
+None of us could safely enter the deeper parts of the mine. The concentration of sulphur in the air was far too high. Fortunately, with a little magic, I was able to examine the caverns from a safe distance and prepare a detailed map of the mine #YOUR_NOTES.
+The caverns turned out to have a surprisingly regular structure. A single main corridor ran straight through the entire section, with a network of smaller tunnels branching away from it. None of those smaller tunnels crossed one another. On my map, walls were marked with # , open passages with . , and every rich sulphur deposit with @ .
+Luckily, Gimlock had already found a solution to the poisonous air. He had brought a whole toolbox with him, so naturally he built a mining wagon that we could control remotely. The machine could travel through the tunnels and collect sulphur from every deposit it reached. Legolink stared at it for a moment. "And you say elves over-engineer their solutions?"
+We decided to release the wagon at the point marked S . It had to collect sulphur from every deposit and finally reach E , a chamber directly beneath the main gate of Nulldor. That was where we would release the Ents' plants. Once activated, they would feed on all the sulphur carried by the wagon and grow through the surrounding rock at an incredible rate. Their roots would force the gate open, giving the Ents a way into Nulldor.
+The wagon moved one square at a time through horizontal or vertical passages, with each move taking one second. Gimlock had apparently considered a reverse gear unnecessary: the wagon could continue straight or turn left or right, but it could not immediately move backwards. With Frodoff's condition worsening, we could not afford to waste any time. We needed to find the shortest possible route from S to E that allowed the wagon to collect sulphur from every deposit along the way.
+Example based on the following notes:
+#####################################################
+#.@.........#................#.....................##
+#.#########@#.##############.#.###################.##
+#.#.......#.#.##..........##.#.###..@..@......@###.##
+#.#.#####.#.#.##.########.##.#.###@###########.###.##
+#.#.#@@@#.#.#.##.##....##.##@#.###.###.....###.###.##
+#.#.#.#.#.#.#.##.##.##.##.##.#.###.###.###.###.###.##
+S...................................................E
+#.#.#.#.#.#.#.##.##.##.##.##.#.###.###.###.###.###@##
+#.#.#...#.#.#.##@##.@..##.##.#.###.###@....###.###.##
+#.#.#####.#.#.##.########.##.#.###.###########.###.##
+#.#.......#.#.##..@.......##.#.###.............###.##
+#.#########.#.##############.#.###################.##
+#...........#................#................@....##
+#####################################################
+The shortest route that starts at S , collects sulphur from every deposit marked with @ , and finally reaches E takes
+ 184
+seconds, and it looks like this:
+What is the minimum number of seconds required for the wagon to collect sulphur from every deposit and reach E ?
+
+Part II
+...
+
+Part III
+...

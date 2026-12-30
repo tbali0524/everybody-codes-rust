@@ -1,0 +1,39 @@
+Story 2 Quest 2
+https://everybody.codes/story/2/quests/2
+
+Quest 2: The Pocket-Money Popper
+
+Part I
+I wouldn't quite be myself if I didn't have a little scheme for extracting coins from children's piggy banks too. After all, why stop at grown-ups when the youngsters are walking around with pocket money practically begging to be spent? What do children absolutely adore? Balloons, of course! Big, bright, bouncy ones - and especially when they go POP! Add a bit of tension, a dash of competition, and the unmistakable twang of a crossbow string - voilà!
+So if you happen to spot a mob of wide-eyed children at the festival, clustered around a cheerful crossbowman joker taking aim at a floating sea of balloons, rest assured: that's one of my finest coin-harvesting devices in full swing. It's colourful, it's loud, and it's profitable.
+Of course, the crossbow doesn't shoot real arrows. It is a design specifically created for shooting totally harmless fluffbolts. First, the crossbowman shoots a red fluffbolt, then a green one, followed by a blue one, after which he returns to the red one, executing the next sequences of shots: red, green, blue; as many times as needed to pop all the balloons.
+Balloons also come in one of three colours, just like fluffbolts, but their arrangement is random (or at least, people think so). When a fluffbolt hits a balloon, a loud "POP!" is heard and colourful glitter scatters all around. Kids will pay to join this play for sure, but there's also a way to win some coins. The goal is to guess how many fluffbolts need to be shot to destroy all the balloons. The closest guesses will be rewarded.
+Simple? Very simple! Well, maybe not entirely because if the fluffbolt hits a balloon of its own colour, it continues flying and can pop subsequent balloons. If the colours of the fluffbolt and the balloon it hits are different, the fluffbolt pops along with it.
+The simplest way to understand this is based on an example list of red R , green G and blue B balloons ( your notes ). For now, we assume that the balloons are lined up one behind the other and the fluffbolt can pass through all of them if the colours match.
+Example based on the following notes:
+GRBGGGBBBRRRRRRRR
+Fluffbolts are shot from the left, in the order of red R , green G and blue B . Here is how each shoot affects the balloons:
+Shoot     Fluffbolt         Ballons
+    -                 GRBGGGBBBRRRRRRRR
+    1            R    -RBGGGBBBRRRRRRRR
+    2            G     -BGGGBBBRRRRRRRR
+    3            B      --GGBBBRRRRRRRR
+    4            R        -GBBBRRRRRRRR
+    5            G         --BBRRRRRRRR
+    6            B           ---RRRRRRR
+    7            R              -------
+The first fluffbolt is red R and it hits the green G balloon, so it stops there.
+The second fluffbolt is green G and it hits the red R balloon, so it also stops there.
+The third fluffbolt is blue B and it hits the blue B balloon, so it flies passing through it, popping the green G balloon after it.
+The next fluffbolt is red R and it hits the green G balloon.
+The next fluffbolt is green G and it hits the green G balloon, so it flies passing through it.
+The next fluffbolt is blue B and it hits the blue B balloon, so it flies passing through it, and through the next blue B balloon after it. Finally it pops the red R balloon.
+The last fluffbolt is red R and it pops the last seven red R balloons.
+In total, 7 fluffbolts are needed to pop all the balloons.
+How many fluffbolts need to be shot to pop all the balloons?
+
+Part II
+...
+
+Part III
+...

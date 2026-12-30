@@ -1,0 +1,67 @@
+Year 2026 Quest 18
+https://everybody.codes/event/2026/quests/18
+
+Quest 18: The Keyometry
+
+Part I
+Story section
+Gimlock had taken another of the maps. His ingredient was something called Clear-Mind Ore, which sounded like the right task for someone who knew his way around mines. He climbed onto a Mammoth Eagle and headed towards the marked location.
+There was something unusual about his map. Instead of the usual X marking the destination, this one showed a small padlock. The reason became clear as soon as he landed. The entrance to the mine containing the ore was sealed by a heavy door with three separate locks.
+Gimlock did not seem worried. He opened his toolbox, pulled out a small lock-picking machine and connected it to the first lock. Apparently this was another tool he simply happened to carry around.
+The machine analysed the first lock and produced a list of measurements for the key #YOUR_NOTES. The machine used that same list to make the casting mould.
+Each line described a stack of squares on a grid. The x value gave the column, and y gave the number of squares in the stack, starting from the bottom. For example, x=2 y=3 marked the bottom three squares of column 2 :
+..#....
+..#....
+..#....
+0123456
+Once all the stacks were in place, the machine finished shaping the mould. Any empty square with a stack to its left and another to its right in the same row also became part of the mould.
+For example, these two lines:
+x=2 y=3
+x=5 y=2
+produced two stacks, three and two squares high. The machine added the four squares between them to the mould, marked below with = .
+..#....    ..#....
+..#..#. -> ..#==#.
+..#..#.    ..#==#.
+0123456    0123456
+Gimlock had to measure out exactly the right amount of material before he poured it. Too little would leave the key incomplete. Too much would spill over the edge. He needed 1 unit for each square the mould covered, including the original stacks and the gaps the machine filled.
+Example based on the following notes:
+x=0 y=5
+x=5 y=7
+x=6 y=8
+x=7 y=1
+x=8 y=3
+x=10 y=6
+x=15 y=3
+x=18 y=4
+The machine starts with the stacks from the data:
+......#............
+.....##............
+.....##...#........
+#....##...#........
+#....##...#.......#
+#....##.#.#....#..#
+#....##.#.#....#..#
+#....####.#....#..#
+0123456789111111111
+          012345678
+The machine then fills every empty square that has a stack to its left and another to its right in the same row. The added squares are marked with = below:
+......#............
+.....##............
+.....##===#........
+#====##===#........
+#====##===#=======#
+#====##=#=#====#==#
+#====##=#=#====#==#
+#====####=#====#==#
+0123456789111111111
+          012345678
+The finished mould includes all squares marked # or = . At one unit per square, the key needs
+ 96
+units of material.
+How many units of material does Gimlock need to cast the key for the first lock?
+
+Part II
+...
+
+Part III
+...

@@ -1,0 +1,101 @@
+Year 2024 Quest 18
+https://everybody.codes/event/2024/quests/18
+
+Quest 18: The Ring
+
+Part I
+Story section
+Near the rapidly constructed shrine of the god Nullpointer, a new area is being allocated for palm tree cultivation. The terrain of the desert is quite suitable for these plants but also challenging, requiring a well-planned irrigation system to ensure efficient growth.
+The irrigation system is a network of channels that will continuously supply water to the trees. However, there are concerns about the distance over which an adequate amount of water can be delivered. The sun may evaporate the stream so quickly that the water disappears before reaching all the targets.
+The first palm farm is already under construction, but the knights are still analysing its design #YOUR_NOTES. The palm trees are marked with P , and the channels are marked with . . The remaining areas, marked as # , are designated paths for workers, and must remain at ground level.
+The edge of the farm has exactly one cell marked as part of the channel: . . This is where the water will enter the farm. Every minute the water spreads to all adjacent channel segments vertically and horizontally. The segments with palm trees are at the same level as the channel, and water can flow through them just like a regular channel segment.
+The task for the tournament challengers is to calculate the time needed for the water to reach all the palm trees from the moment the channel is supplied with water at the edge point.
+Example based on the following notes:
+##########
+..#......#
+#.P.####P#
+#.#...P#.#
+##########
+The water flow (
+ ~
+) starts from the left side and goes as follows:
+##########
+~.#......#
+#.P.####P#
+#.#...P#.#
+##########
+ time: 0
+##########
+~~#......#
+#.P.####P#
+#.#...P#.#
+##########
+ time: 1
+##########
+~~#......#
+#~P.####P#
+#.#...P#.#
+##########
+ time: 2
+##########
+~~#......#
+#~P.####P#
+#~#...P#.#
+##########
+ time: 3
+##########
+~~#......#
+#~P~####P#
+#~#...P#.#
+##########
+ time: 4
+##########
+~~#~.....#
+#~P~####P#
+#~#~..P#.#
+##########
+ time: 5
+##########
+~~#~~....#
+#~P~####P#
+#~#~~.P#.#
+##########
+ time: 6
+##########
+~~#~~~...#
+#~P~####P#
+#~#~~~P#.#
+##########
+ time: 7
+##########
+~~#~~~~..#
+#~P~####P#
+#~#~~~P#.#
+##########
+ time: 8
+##########
+~~#~~~~~.#
+#~P~####P#
+#~#~~~P#.#
+##########
+ time: 9
+##########
+~~#~~~~~~#
+#~P~####P#
+#~#~~~P#.#
+##########
+ time: 10
+##########
+~~#~~~~~~#
+#~P~####P#
+#~#~~~P#.#
+##########
+ time: 11
+All the palm trees receive water after 11 minutes.
+How much time is needed for the water to reach all the palm trees on the first farm?
+
+Part II
+...
+
+Part III
+...

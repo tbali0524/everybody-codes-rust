@@ -1,0 +1,31 @@
+Story 3 Quest 2
+https://everybody.codes/story/3/quests/2
+
+Quest 2: How Quack Echoes Back
+
+Part I
+Another feature of the dragonduck's unusual singing is its ability to control sound. A simple "quack!" or a whistle are not the only sounds it can make. The mechanism that controls pitch can copy the sound of a piano, a glockenspiel, or almost any other sound that the dragonduck hears.
+Before the sound leaves the beak, it resonates in a special way. It bounces off the vocal bones, which the dragonduck can adjust to get the result it wants. These structures act like a template used to build the sound.
+Veronica shows you a slightly simplified version of this mechanism so it is easier to understand. The sound template can be imagined as an infinite grid extending in all directions, with a sound source @ and vocal bones # .
+The sound source emits a sound wave that moves according to a fixed sequence of moves, repeated forever: up, right, down, left. So the sound wave tries to change direction as follows: up, right, down, left, up, right, down, left, and so on, however, it must create a continuous stream of air. If the next move in the sequence would take it to a place where the sound wave already exists, that move is skipped and the next one is tried.
+As a result, the stream of sound wraps around the source like a spiral. The first few steps of how this stream is formed are shown below. The sound source and the head of the sound wave are marked with @ , and the other sound wave segments are marked with + . Each step has also the next possible move from the sequence wrapped with [ ] .
+Step: 0         Step: 1         Step: 2         Step: 3         Step: 4
+Next: [U]       Next: U[R]      Next: UR[D]     Next: U[R]      Next: UR[D]
+The first three steps follow the sequence: up, right, down, without any obstacles. After step number 3 , the direction `left' cannot be performed, because the target cell contains the sound wave. The next instruction, `up' is also not possible, as the air stream is already there. The following direction, `right', can be performed without any issues. Similar situations, where some sequence steps must be skipped, also occur after steps 6 , 9 , and 11 .
+The air stream continues to develop until it reaches the vocal bone segment # . To test your understanding in practice, Veronica suggests an exercise: find the number of steps it takes for the air stream to reach the vocal bone # .
+Example based on the following notes:
+.......
+.......
+.......
+.#.@...
+.......
+.......
+.......
+Looking at the example steps shown in the description above, we can see that the vocal bone is located at a position reached by the air stream after 12 steps, which would be the correct answer for this example.
+After how many steps will the sound reach the vocal bone in the template?
+
+Part II
+...
+
+Part III
+...

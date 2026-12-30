@@ -1,0 +1,36 @@
+Year 2026 Quest 17
+https://everybody.codes/event/2026/quests/17
+
+Quest 17: The Lavairynth
+
+Part I
+Story section
+As the last tablets fell into place, the loudest click! yet echoed through The Library of Lost Order. A stone pedestal rose from the floor, carrying an ancient chest. Inside were scrolls with recipes for strange potions and maps to their ingredients. One recipe caught my eye. It described a potion that could break any curses and save Frodoff and the hatchling trapped inside the egg.
+Of course, the potion called for three ingredients we had never heard of. We left Frodoff with the Nerdmasters at the nearby Stacktrace Sanctuary and split up, taking one map each. We had already lost enough time.
+Legolink set off on a Mammoth Eagle in search of Magma Herb. His map led to a cave beside an active volcano. Lava flowed between the rocks below, and the mountainside glowed with cracks. Legolink was mostly worried about what the heat might do to his perfectly white elven hair. The eagle landed near the cave entrance, and Legolink went on alone.
+The Magma Herb grew on the far side of a lava field. The lava had cooled into patches of dark stone, with gaps that dropped into the abyss. Legolink sketched the lava field #YOUR_NOTES, marking solid squares with # and gaps with . . Gimlock would have had something to say about that choice of symbols.
+Legolink started on the top-left square of the map and had to reach the bottom-right square to pick the herb. Each step took him to a # square directly above, below, left or right of his current square. The crust was still hot, so he wanted to get across in as few steps as possible.
+Example based on the following notes:
+####.######
+#.#.##..#..
+##.##.##..#
+#.#.###.###
+#.###.###.#
+###.##.#.##
+The shortest route is marked in bold below:
+####.######
+#.#.##..#..
+##.##.##..#
+#.#.###.###
+#.###.###.#
+###.##.#.##
+It takes
+ 21
+steps.
+How many steps does Legolink need to reach the bottom-right square by the shortest route?
+
+Part II
+...
+
+Part III
+...

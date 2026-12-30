@@ -1,0 +1,67 @@
+Year 2026 Quest 19
+https://everybody.codes/event/2026/quests/19
+
+Quest 19: The Glasscraft
+
+Part I
+Story section
+I had taken the last of the three maps. My ingredient was something called a Pristine Crystal. I had no idea what that was, but at least the map seemed to know where to find one. It pointed towards a land I had never seen before, far beyond the mountain range. Several strange drawings and short instructions were attached to the map as well. I looked through them during the flight, but none of them made much sense to me.
+When the Mammoth Eagle finally brought me there, I found a strange structure standing alone in the landscape. One of its walls had a narrow entrance, while each of the other three contained a large empty rectangular opening. The openings looked as if they had been prepared for windows. Around the structure were piles of small square pieces of crystal in several different colours. They were all the same size, and their thickness immediately caught my attention. Each opening was deep enough to hold exactly two layers of them.
+I looked at the drawings from the map again. Suddenly, everything made sense. To create a Pristine Crystal, I first had to build three stained-glass windows in the empty openings exactly as described. According to the instructions, once all three were complete, the structure would do the rest.
+The instructions for the first stained-glass window #YOUR_NOTES contained two grids of equal size. Each grid described one layer of square crystal pieces. Each letter represented a colour: C was cyan, M was magenta, Y was yellow, and K was black. The two layers had to be placed directly on top of each other. This meant that every crystal piece in the first layer was combined with the piece at exactly the same position in the second layer.
+When sunlight passed through both pieces, their colours mixed according to these rules:
+Black mixed with any colour produced black K .
+C + M produced blue, represented by B .
+C + Y produced green, represented by G .
+M + Y produced red, represented by R .
+Two pieces of the same colour kept that colour.
+The order of the two pieces did not matter. For example, C + M and M + C both produced B .
+Once the two layers were combined, I had to count how many squares of each resulting colour appeared. According to the instructions, I then had to find the three most common colours and multiply their numbers of squares together. The result told me exactly how many white crystal cubes I had to place on a specially prepared platform inside the structure.
+Example based on the following notes:
+CCCCC
+MMMMM
+YYYYY
+KKKKK
+CCMYY
+
+CMYKC
+CMYKC
+CMYKC
+CMYKC
+CMYKC
+The first grid describes the first layer:
+CCCCC
+MMMMM
+YYYYY
+KKKKK
+CCMYY
+The second grid describes the second layer:
+CMYKC
+CMYKC
+CMYKC
+CMYKC
+CMYKC
+After placing the layers on top of each other and mixing every pair of crystal pieces, the stained-glass window looks like this:
+CBGKC
+BMRKB
+GRYKG
+KKKKK
+CBRKG
+The resulting colours appear this many times:
+K = 9
+B = 4
+G = 4
+C = 3
+R = 3
+M = 1
+Y = 1
+The three most common colours therefore appear 9 , 4 and 4 times. Multiplying these values gives 144, so I had to place exactly
+ 144
+white crystal cubes on the platform inside the structure.
+How many white crystal cubes must be placed on the platform for the first stained-glass window?
+
+Part II
+...
+
+Part III
+...

@@ -1,0 +1,40 @@
+Year 2025 Quest 12
+https://everybody.codes/event/2025/quests/12
+
+Quest 12: One Spark to Burn Them All
+
+Part I
+Story section
+After a long flight, the scout columns level out, signalling the end of the journey. You exchange friendly gestures, and the scouts fly off in all directions in search of the dragonducks. You are still high above, seeing many castles, cities, and villages. Suddenly, you spot something very strange.
+A small castle at the base of the mountains, on the kingdom's far edge, glows in a similar way to the symbols and clues that only you could see. The pulsing repeats a sequence of long and short signals: ...---... . You decide to check what it is.
+As you fly closer, you spot clearings hidden in the forest, filled with barrels containing a greenish substance. In one of the clearings, a figure dressed like a nerdmaster is experimenting with the same substance in small cups. A knight, clad in armour as black as tar, is observing the procedure. Upon lighting the substance, an explosion ensues, propelling both the nerdmaster and the knight to the ground. They get back up, and you hear the knight congratulating the scholar, saying something about bringing the whole world to its knees very soon.
+You remember seeing a similar substance after a sudden sneeze, but you believed it was just a cold and never considered that it could be explosive.
+Suddenly, your eyes widen and everything becomes clear! As dragonducks are being held captive to collect this explosive material from them, the pulsing signal is their desperate call for rescue! You must save your family, but first you decide to burn as many barrels as you can to prevent them from being used by the knight.
+You clench your beak and focus with all your might. Maybe you have more than just a brain for solving problems? You take a deep breath and... spit out a fireball! It might not be impressive, but it's definitely enough to ignite a single barrel. The fireball lands in a clearing near the knight, who immediately spots you in the sky and rushes to the castle. It's highly doubtful he has good intentions, so you need to hurry!
+There are three clearings with the barrels arranged in rows and columns at fixed distances, forming grids. You note down the layout of the barrels in the clearing closest to you #YOUR_NOTES. You mark each barrel with a number corresponding to its size. The smallest barrels are marked as 0 , and the largest as 9 .
+Your plan is very simple. You want to trigger a chain reaction by destroying just one barrel located in the top-left corner of the grid. You assume that each barrel, if ignited, can set fire to adjacent barrels on the left, right, top, and bottom that are smaller or the same size as the ignited one. The clearing is fairly small, so you can quickly verify your theory. You clench your beak again and aim your fireball at the chosen barrel.
+Example based on the following notes:
+989601
+857782
+746543
+766789
+The ignited barrel in the top-left corner destroys two neighbouring barrels, as it is larger.
+989601
+857782
+746543
+766789
+Barrels ignited in this way destroy adjacent barrels of the same or smaller size.
+989601     989601     989601     989601     989601     989601     989601          989601
+857782     857782     857782     857782     857782     857782     857782          857782
+746543     746543     746543     746543     746543     746543     746543   ...    746543
+766789     766789     766789     766789     766789     766789     766789          766789
+When the entire chain reaction comes to an end,
+ 16
+barrels have been destroyed.
+How many barrels can the entire chain reaction destroy?
+
+Part II
+...
+
+Part III
+...

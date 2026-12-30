@@ -15,7 +15,7 @@ description: Solve an Everybody Codes (EC) puzzle. Use this skill when the user 
 - If the solution file exists as an untouched template, update it in place rather than treating it as already implemented.
 - Check if the source code file for the puzzle solution already exists. If not, create it based on the empty template.
 - Read the statement carefully and plan the solution.
-- Implement the solution in Rust by writing the body of the function `pub fn solve_part{N}()`, where `{N}` is the part number. Do not change the function signature.
+- Implement the solution in Rust by writing the body of the function `pub fn solve_part{P}()`, where `{P}` is the part number. Do not change the function signature.
 - You can work on Part 1, 2 and 3 of the puzzle in separate runs or together. The Part 2 description and input are available only after Part 1 is solved and submitted. The Part 3 description and input are available only after Part 1 and 2 are solved and submitted.
 - You can create additional functions but only in the same source file. Do not create new additional source files.
 - Do not modify the CLI runner (source files in `src/ec/` folder) unless it is explicitly asked.
@@ -31,7 +31,15 @@ description: Solve an Everybody Codes (EC) puzzle. Use this skill when the user 
     - `cargo test ec{YYYY}q{DD}`
     - `cargo run --release -- {YYYY} {DD}`
     - Require all stored examples and the real input to pass with no [FAIL], and report the final answers/runtime to the user.
-- Do not submit the solution to the EC website, the user will do this manually.
+- Unless the user asks you explicitly to submit the solution to the EC site, do not submit the solution to the EC website, the user will do this manually.
+
+## Submitting the solution for a puzzle part to the EC site
+
+- Follow this section ONLY if the user asks you explicitly to submit the solution to the EC site. This section is not part of a simple "solve the puzzle" action.
+- __Get the session cookie__: Check if there is a saved session cookie in `.ec_session_cookie` in the repository root. If yes, send it with all subsequent http requests to the `Everybody codes` site with `Cookie: everybody-codes={value}` header. If not, ask the user to log in manually and save it into that file. The file contains only the cookie `{value}`.
+- Never print, echo, or store the cookie in any other file, reports, logs, etc. Never commit the cookie in the repo. (The file is already in `.gitignore`.)
+- Submit a POST request to: [https://api.everybody.codes/event/{YYYY}/quest/{D}/part/{P}/answer] with the payload: `{ "answer": "ANSWER" }`, where `{D}` is the day without padding, `{P}` is the part, and `ANSWER` is the puzzle part solution.
+- The site has rate limiting. Do not pass solutions to any puzzle twice within 60 seconds. If your answer is not accepted,  report this to the user but do not retry with another submit.
 
 ## Report
 

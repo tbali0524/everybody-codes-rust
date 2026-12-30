@@ -1,0 +1,37 @@
+Year 2025 Quest 13
+https://everybody.codes/event/2025/quests/13
+
+Quest 13: Unlocking the Mountain
+
+Part I
+Story section
+Explosions shake the air, and pillars of fire light up the sky. The barrels that haven't exploded topple over, their contents flowing down the slope like a river of lava, heading straight for the castle! Shouts echo through the courtyard. People spring into action, trying to stop the impending disaster. Soldiers bring sandbags; others dig trenches to redirect the substance - everyone is busy.
+The pulsing signal still flickers in the distance, guiding you to the entrance of a cave on the mountainside. You glide towards it. In front of the massive iron gates stands a lone guard. He seems more concerned about reading documents than actually doing any guarding.
+You land a few steps away and, without hesitation, spit a fireball that lands at his feet. The guard jumps, his face turning pale. He doesn’t even try to fight. Instead, he throws down the papers in his hands and runs away as fast as his legs will carry him.
+You pick up the papers and begin to look through them. It appears that these documents contain instructions for crafting the lock to the gate in front of you! If your suspicions are correct, the dragonducks will soon be free.
+You approach the massive door and see three enormous wheels mounted at its centre. Each one has a dial in the middle and a series of numbers written around the edge. Above each dial is a small arrow pointing to a number on the wheel. It looks like you need to set all three dials correctly to open the gate.
+The instructions for crafting the first wheel include a list of numbers #YOUR_NOTES. Initially, the wheel has only one number written at the highest point: 1 , and as many free spots as there are numbers on the list. The numbers from the list should be placed on the wheel in a clockwise and counterclockwise pattern from this point. The first number is placed at the first free spot to the right (clockwise) of 1 . The second number is placed at the first free spot to the left (counterclockwise) of 1 . The third number is placed to the right again, and so on.
+The instructions state that the first lock should open after turning the dial
+ 2025
+positions clockwise, starting from the initial number 1 .
+Example based on the following notes:
+72
+58
+47
+61
+67
+The steps for constructing the wheel based on the given list are shown below. The first number from the list is placed on the first available position clockwise from 1 . The second number from the list is placed counterclockwise from 1 . The third number is again placed clockwise, and so on, alternating directions.
+If the dial is set to the number 1 , turning it one position clockwise will point to the number 72 , and turning it two positions will point to the number 47 .
+If we turn the dial by a very large number of positions, we will pass through exactly the same spots multiple times along the way. For example, turning the dial from 1 by 6 or 12 positions will cause the pointer to return to the number 1 .
+If we turn the dial
+ 2025
+positions clockwise, the pointer will land on the number
+ 67
+.
+What number should the pointer of the first dial be set to?
+
+Part II
+...
+
+Part III
+...

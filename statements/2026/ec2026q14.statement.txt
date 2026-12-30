@@ -1,0 +1,43 @@
+Year 2026 Quest 14
+https://everybody.codes/event/2026/quests/14
+
+Quest 14: The Shardorithm
+
+Part I
+Story section
+I continued through the portals, following the path that my new powers seemed to reveal. Eventually, one of them brought me somewhere completely different. I found myself in a vast dark chamber filled with what looked like enormous windows. Dozens of them stood all around me.
+Each window showed a different planet. Some were small and pale, others enormous and covered with strange rings or clouds. That was when I realised that the previous portals were asking when I wanted to go. This one was asking where. Unfortunately, the windows themselves were in terrible condition. Their glass was shattered into many irregular pieces.
+My intuition immediately drew me towards one particular window. I had no doubt that the planet shown there was our home. There was only one small problem. The portal would not activate while its glass was broken. Before I could pass through it, I had to use a binding spell to join all the pieces together and bind the repaired glass to its frame.
+I took a closer look at the broken window. I could represent its pattern as a grid, with a unique symbol for each piece of glass (not necessarily a letter) #YOUR_NOTES. Each piece formed a single group of pixels connected along horizontal or vertical edges. A few of the pieces looked like this:
+ AA
+ AA
+AA
+ AAA
+BBB
+ BBB
+  BB
+   B
+####
+ ##
+ ##
+####
+I checked every pixel in the window, one by one. Wherever pixels from two different pieces shared a horizontal or vertical edge, I placed exactly one binding along that edge. To secure the glass to the frame, I added one binding along each pixel edge on the outside of the grid.
+Example based on the following notes:
+AAAEEEFFFF
+AADDDDDGFF
+BACDDIGGFF
+BABBIIIGGH
+BBBBIIIIHH
+For clarity, the window can be shown as follows:
+Each pixel edge of piece A that touches another piece or the window frame requires one binding, for a total of 14 bindings:
+Binding piece B in the same way requires 11 more bindings. The five edges shared by pieces A and B were already bound in the previous step.
+Binding all the pieces in the same way requires
+ 67
+bindings in total:
+How many bindings need to be made to repair the portal?
+
+Part II
+...
+
+Part III
+...

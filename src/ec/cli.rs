@@ -62,8 +62,12 @@ fn parse_args(args: &[String]) -> Result<(Option<usize>, Option<usize>), &'stati
             let year = args[1]
                 .parse::<usize>()
                 .map_err(|_| "Invalid argument: year must be integer")?;
-            if !(START_SEASON..START_SEASON + MAX_SEASONS).contains(&year) && !(1..=MAX_STORY_SEASONS).contains(&year) {
-                return Err("Invalid argument: year out of range (valid: 2024-2027 for events, 1-4 for stories)");
+            if !(START_SEASON..START_SEASON + MAX_SEASONS).contains(&year)
+                && !(1..=MAX_STORY_SEASONS).contains(&year)
+            {
+                return Err(
+                    "Invalid argument: year out of range (valid: 2024-2027 for events, 1-4 for stories)",
+                );
             }
             Ok((Some(year), None))
         }
@@ -74,11 +78,17 @@ fn parse_args(args: &[String]) -> Result<(Option<usize>, Option<usize>), &'stati
             let day = args[2]
                 .parse::<usize>()
                 .map_err(|_| "Invalid argument: day must be integer")?;
-            if !(START_SEASON..START_SEASON + MAX_SEASONS).contains(&year) && !(1..=MAX_STORY_SEASONS).contains(&year) {
-                return Err("Invalid argument: year out of range (valid: 2024-2027 for events, 1-4 for stories)");
+            if !(START_SEASON..START_SEASON + MAX_SEASONS).contains(&year)
+                && !(1..=MAX_STORY_SEASONS).contains(&year)
+            {
+                return Err(
+                    "Invalid argument: year out of range (valid: 2024-2027 for events, 1-4 for stories)",
+                );
             }
             if !(1..=MAX_DAYS).contains(&day) {
-                return Err("Invalid argument: day out of range (valid: 1-20 for events, 1-3 for stories)");
+                return Err(
+                    "Invalid argument: day out of range (valid: 1-20 for events, 1-3 for stories)",
+                );
             }
             Ok((Some(year), Some(day)))
         }
@@ -108,12 +118,16 @@ pub mod tests {
         let args = [String::from("ec"), String::from("2030")];
         assert_eq!(
             parse_args(&args),
-            Err("Invalid argument: year out of range (valid: 2024-2027 for events, 1-4 for stories)")
+            Err(
+                "Invalid argument: year out of range (valid: 2024-2027 for events, 1-4 for stories)"
+            )
         );
         let args = [String::from("ec"), String::from("10")];
         assert_eq!(
             parse_args(&args),
-            Err("Invalid argument: year out of range (valid: 2024-2027 for events, 1-4 for stories)")
+            Err(
+                "Invalid argument: year out of range (valid: 2024-2027 for events, 1-4 for stories)"
+            )
         );
         let args = [String::from("ec"), String::from("year"), String::from("2")];
         assert_eq!(
@@ -123,12 +137,16 @@ pub mod tests {
         let args = [String::from("ec"), String::from("2023"), String::from("2")];
         assert_eq!(
             parse_args(&args),
-            Err("Invalid argument: year out of range (valid: 2024-2027 for events, 1-4 for stories)")
+            Err(
+                "Invalid argument: year out of range (valid: 2024-2027 for events, 1-4 for stories)"
+            )
         );
         let args = [String::from("ec"), String::from("2030"), String::from("2")];
         assert_eq!(
             parse_args(&args),
-            Err("Invalid argument: year out of range (valid: 2024-2027 for events, 1-4 for stories)")
+            Err(
+                "Invalid argument: year out of range (valid: 2024-2027 for events, 1-4 for stories)"
+            )
         );
         let args = [
             String::from("ec"),

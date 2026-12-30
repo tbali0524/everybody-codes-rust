@@ -1,0 +1,47 @@
+Year 2025 Quest 7
+https://everybody.codes/event/2025/quests/7
+
+Quest 7: Namegraph
+
+Part I
+Story section
+A group of a dozen or so people is currently traversing a dense, dark forest. The sun barely breaks through the tangled branches, and the air is humid and reeks of rotting moss. In the centre of this group walk a few nerdmasters. They seem completely detached from reality. They pay no attention to the shadows around them or the unsettling noises. They are too busy talking about runes, graphs, and other mysterious topics.
+You walk at the back of the group, talking to Sir Mandelbrot, who volunteered to lead the escort. You observe the nerdmasters and their backpacks stuffed with books, scrolls, and strange tools that quietly jingle with each of their steps. One of them, much younger than the rest and somewhat dishevelled, occasionally glances at you with clear interest.
+Finally, the forest thins out and the whole group stops for a short break. The young nerdmaster can't hold back and approaches you with almost childlike enthusiasm.
+- Hello, dragonduck! Forgive my curiosity, but this is the first time I've seen a representative of your species in person. My name is Veronica McPathway, and I study magical creatures. I am currently working on a wonderful book entirely dedicated to dragonducks! I know that you possess extraordinary skills. Would you agree to a small test of solving problems of a slightly different kind?
+You feel the pleasant warmth of knowledge from the nerdmaster. Hundreds of things you want to ask pop into your head, but you agree to do the experiment first. Veronica promises to answer all your questions later, if, of course, she is able to.
+Veronica pulls a hefty tome from her backpack and opens it to a page showing a list of names and something below that list that looks like rules for letter connections #YOUR_NOTES. She explains that each line under the list of names represents a rule for a single letter, specifying after the > which letters can appear directly after it. Uppercase and lowercase letters matter here!
+Only one name from the list of names can be constructed using the rules. Your task is to find that name, which shouldn't be difficult, because before all the rules were even presented to you, one name from the list began to shine with a bluish glow.
+Example based on the following notes:
+Oronris,Urakris,Oroneth,Uraketh
+
+r > a,i,o
+i > p,w
+n > e,r
+o > n,m
+k > f,r
+a > k
+U > r
+e > t
+O > r
+t > h
+The only name from the sample list that can be constructed according to the rules is
+ Oroneth
+. Below is the detailed check of each pair of letters in this name:
+Or is in line with the rule O > r
+ro is in line with the rule r > a,i,o
+on is in line with the rule o > n,m
+ne is in line with the rule n > e,r
+et is in line with the rule e > t
+th is in line with the rule t > h
+The remaining names do not meet at least one of the rules:
+Oronris is not in line with the rule i > p,w . After the letter i , the letter s is not allowed.
+Urakris is not following exactly the same rule as Oronris.
+Uraketh is not in line with the rule k > f,r . After the letter k , the letter e is not allowed.
+Which name from the list can be created while following the rules?
+
+Part II
+...
+
+Part III
+...

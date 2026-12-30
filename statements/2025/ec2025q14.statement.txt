@@ -1,0 +1,63 @@
+Year 2025 Quest 14
+https://everybody.codes/event/2025/quests/14
+
+Quest 14: The Game of Light
+
+Part I
+Story section
+After setting all the dials, the stone gates slide open with a heavy, prolonged grind, revealing a dark tunnel leading inside. You take a few cautious steps forward. Your eyes slowly adjust to the darkness. The pulsing signal grows stronger, so you’re heading in the right direction. You can smell the same explosive substance whose stockpiles you previously destroyed. Better not risk lighting the way with fireballs.
+You move completely in the dark, using your wings to feel the edges of the walls. At one point, the tunnel curves several times and gradually becomes brighter. After navigating another bend, you arrive in a vast cavern. You look around and feel an intense shiver rush through your body.
+The floor is covered with square tiles, forming a square grid overall. Strange symbols pulse on them. They appear and disappear, creating unusual patterns. Around the chamber, small caves have been carved, each sealed with heavy bars, like prison cells. The glow of the symbols reveals the dragonducks imprisoned inside, and they are all completely motionless!
+You see a small lizard running across a dimmed tile on the floor. Suddenly, a magical symbol lights up on it. The lizard is immediately transported into one of the cells and becomes motionless.
+On the opposite side of the chamber, you see a glass orb pulsing with energy similar to the symbols on the floor. That’s the source of the mysterious signal that drew you here! The guard at the gate was just a decoy. This whole place is one giant trap set for the dragonducks.
+Maybe if you manage to destroy the orb, the dark spell will stop working? To do that, you must be able to predict which tiles will soon display magical symbols, so you can safely cross to the other side of the chamber.
+You observe the changing pattern on the floor for a while and notice a certain rule in how the magical symbols appear and disappear. All tiles change their state in rhythm with the pulsing of the glass orb. It looks similar to playing a game composed of rounds, where the pattern formed in the next round is very closely related to the pattern from the previous round.
+All tiles can be classified as active (containing a magical symbol) or inactive. Whether a tile becomes active in the next round depends on its current state and the state of the tiles it touches diagonally. The state of the tiles directly to the left, right, top, or bottom does not matter. You see two simple rules that determine the next state:
+If a tile is active, it will remain active in the next round if the number of active diagonal neighbours is odd. Otherwise, it becomes inactive.
+If a tile is inactive, it will become active in the next round if the number of active diagonal neighbours is even. Otherwise, it remains inactive.
+Below are a few examples of 3x3 tile patterns in which the centre tile will be active in the next round. Active tiles are marked with # , inactive ones with . . Tiles that touch the centre tile on the sides are irrelevant and omitted for clarity.
+ . #     # #     # .     . #     # .     . .
+  #       .       .       #       #       .
+ . .     # #     # .     # #     . .     . .
+Below are a few similar examples where the centre tile will be inactive in the next round.
+ . .     # #     # .     # #     # .     . .
+  #       .       #       #       #       .
+ . .     # .     # .     # #     . #     . #
+You decide to focus on a small section of the floor #YOUR_NOTES and analyse the tile pattern over
+ 10
+rounds. You want to find out what is the total number of active tiles across all 10 rounds.
+Example based on the following notes:
+.#.##.
+##..#.
+..##.#
+.#.##.
+.###..
+###.##
+Below is the view of the tiles after each of the 10 rounds. It is worth noting that the tiles on the edge have two diagonal neighbours, while the corner tiles have only one such neighbour.
+ Round 1     Round 2     Round 3     Round 4     Round 5
+  .#.#..      .###..      #.#.#.      #####.      ..###.
+  ##.##.      #.####      ###.##      ...##.      ##.###
+  #.#...      #..###      #.#.##      .#..#.      .#.#.#
+  ....##      ##...#      .#..#.      ##.##.      .#.###
+  #.####      #.#.#.      #..#.#      .####.      #...#.
+  ##..#.      ...#..      ###.#.      .###.#      .#...#
+
+ Round 6     Round 7     Round 8     Round 9     Round 10
+  ...#..      ...#..      ##..#.      ..####      ....##
+  ##..##      #.####      .....#      .####.      .#..##
+  ###.#.      ..###.      #..###      ###.##      .#.##.
+  .###.#      #..##.      ######      ######      ####.#
+  .#..#.      ##..#.      .#.#..      ..#..#      #.....
+  ###.##      #.#..#      #.#.##      ##.##.      .#####
+After the first round, 18 tiles are active, after the second: 19 , after the third: 21 , and so on.
+Summing the number of active tiles after each round gives:
+18 + 19 + 21 + 21 + 19 + 20 + 18 + 20 + 25 + 19 =
+ 200
+.
+What is the total number of active tiles across all 10 rounds?
+
+Part II
+...
+
+Part III
+...

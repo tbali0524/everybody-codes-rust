@@ -1,0 +1,204 @@
+Year 2024 Quest 20
+https://everybody.codes/event/2024/quests/20
+
+Quest 20: Gliding Finale
+
+Part I
+Story section
+You take a stroll around the city to enjoy some peace. While walking, you notice a significant gathering of people by the cliff in the distance. Curiosity piqued, you decide to check out what's happening.
+Upon arrival, you find one of the kingdom's greatest knights, Sir Greg Gliderbit, surrounded by onlookers, showcasing his latest invention. You gaze at the structure in awe. The main part resembles a half-cut barrel, where presumably the person using the machine sits. On either side very long wings are attached... Real wings! Numerous stork feathers are fastened to several lightweight branches on each wing! What a masterpiece!
+Sir Greg explains that thanks to this device, named 'Glider' after his surname, one can efficiently travel very long distances. All you need to do is learn how to find warm air streams that lift the glider upward and avoid the cold ones that push it downward. For this purpose, one simply needs to wear special goggles that show the temperature of whatever you look at.
+The tournament horns sound, and soon the entire town, the knights, and even the king himself gather at the cliff to watch the final round of the tournament and cheer for their favourites.
+Everyone has travelled a long way, acquiring valuable skills along the journey, which will certainly come in handy in the decisive round of the tournament! It turns out that the final event will be glider races!
+To better understand the new machinery, Sir Greg presents a map of the test flight. There is a single starting point S , which is the cliff you are standing on. You can start your flight in any direction from that point. Warm streams of air are marked with + , cold streams of air with - , and rocky obstacles with # . They are located at exactly the same coordinates at every altitude above sea level (where altitude equals 0), infinitely upward.
+The glider moves at a constant speed, but it flies quite fast, covering each segment of the map in one second. If there are no air streams ( . ), the glider loses 1 meter of altitude while passing through such a segment.
+If it passes through a cold air stream ( - ), it loses 2 meters of altitude instead.
+If it encounters a warm air stream ( + ), it gains 1 meter of altitude.
+The altitude at which the glider is located is always an integer value and changes by the rules above exactly at the center of the segment it is currently flying over.
+The glider can only fly straight, turn right, or turn left, meaning that you cannot immediately return to the previous segment. Below, you can see schematics showcasing how the glider can turn when flying in a specific direction:
+....↓....     .........     .........     .........
+....↓....     .........     .........     .........
+....↓....     ....↑....     ....↑....     ....↑....
+...←G→...     ...←G→...     →→→→G→...     ...←G←←←←
+....↓....     ....↑....     ....↓....     ....↓....
+.........     ....↑....     .........     .........
+.........     ....↑....     .........     .........
+Gaining altitude is extremely crucial in glider flying, so before the actual race begins, every knight has to find a route on the training map #YOUR_NOTES that allows them to reach the highest altitude possible after the first
+ 100
+seconds of flight. The initial altitude is set at
+ 1000
+meters.
+Example based on the following notes:
+#....S....#
+#.........#
+#---------#
+#.........#
+#..+.+.+..#
+#.+-.+.++.#
+#.........#
+You start from the S point and the best strategy is to go through a cold air stream to reach some hot air streams later. This is what the sample flight looks like, with the glider marked as
+ G
+.
+#....G....#
+#.........#
+#---------#
+#.........#
+#..+.+.+..#
+#.+-.+.++.#
+#.........#
+
+time: 0
+segment: S
+alt: 1000
+#....S....#
+#....G....#
+#---------#
+#.........#
+#..+.+.+..#
+#.+-.+.++.#
+#.........#
+
+time: 1
+segment: .
+alt: 999
+#....S....#
+#.........#
+#----G----#
+#.........#
+#..+.+.+..#
+#.+-.+.++.#
+#.........#
+
+time: 2
+segment: -
+alt: 997
+#....S....#
+#.........#
+#---------#
+#....G....#
+#..+.+.+..#
+#.+-.+.++.#
+#.........#
+
+time: 3
+segment: .
+alt: 996
+#....S....#
+#.........#
+#---------#
+#.........#
+#..+.G.+..#
+#.+-.+.++.#
+#.........#
+
+time: 4
+segment: +
+alt: 997
+#....S....#
+#.........#
+#---------#
+#.........#
+#..+.+.+..#
+#.+-.G.++.#
+#.........#
+
+time: 5
+segment: +
+alt: 998
+#....S....#
+#.........#
+#---------#
+#.........#
+#..+.+.+..#
+#.+-.+G++.#
+#.........#
+
+time: 6
+segment: .
+alt: 997
+#....S....#
+#.........#
+#---------#
+#.........#
+#..+.+.+..#
+#.+-.+.G+.#
+#.........#
+
+time: 7
+segment: +
+alt: 998
+#....S....#
+#.........#
+#---------#
+#.........#
+#..+.+.+..#
+#.+-.+.+G.#
+#.........#
+
+time: 8
+segment: +
+alt: 999
+#....S....#
+#.........#
+#---------#
+#.........#
+#..+.+.+G.#
+#.+-.+.++.#
+#.........#
+
+time: 9
+segment: .
+alt: 998
+#....S....#
+#.........#
+#---------#
+#.........#
+#..+.+.G..#
+#.+-.+.++.#
+#.........#
+
+time: 10
+segment: +
+alt: 999
+#....S....#
+#.........#
+#---------#
+#.........#
+#..+.+.+..#
+#.+-.+.G+.#
+#.........#
+
+time: 11
+segment: +
+alt: 1000
+#....S....#
+#.........#
+#---------#
+#.........#
+#..+.+.+..#
+#.+-.+.+G.#
+#.........#
+
+time: 12
+segment: +
+alt: 1001
+...
+#....S....#
+#.........#
+#---------#
+#.........#
+#..+.+.+..#
+#.+-.+.+G.#
+#.........#
+
+time: 100
+segment: +
+alt: 1045
+After 7 seconds of flight, you can reach an area of warm air, which is large enough to circle around, gaining 2 meters of altitude with each loop. After 100 seconds of flight, the glider will be at 1045 meters, significantly above the starting point!
+What is the highest altitude you can reach after the first 100 seconds of flight?
+
+Part II
+...
+
+Part III
+...

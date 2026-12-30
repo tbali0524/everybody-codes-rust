@@ -1,0 +1,53 @@
+Year 2025 Quest 5
+https://everybody.codes/event/2025/quests/5
+
+Quest 5: Fishbone Order
+
+Part I
+Story section
+You arrive at the garrison shortly after sunset. Upon arrival, you discover towering stone walls encircling a spacious courtyard, illuminated by the torches strategically placed around, where knights, despite the late hour, are engaged in sword fighting. Around the square, hundreds, if not thousands, of tents have been set up. The captain assigns you one of them so you can rest after the journey.
+The next day, as you stroll through the square, the captain approaches you to exchange a few words.
+- Hello, friend. Sir Mandelbrot told me what brings you to us. In a few days, we will be escorting a group of nerdmasters to the Stacktrace Sanctuary. You can join this expedition if you want.
+- That's excellent news! Thank you very much! Might there be a way for me to express my gratitude?
+- Hmmm... I've heard that you have an extraordinary talent for solving problems. We have a few matters to attend to here that require a sharp mind, but don't take this as any expectation of you. If you want to learn more details, go to the armourer. You will find him in the middle of the square, by the large chest. We received a delivery of new swords for the garrison early this morning.
+Excited, you almost run to the square, unable to wait for the next puzzle to solve. You feel that with each solved problem, you grow stronger, and it brings you immense satisfaction!
+You find the armourer copying the numbers on the sword's hilts into a book. Noticing your interest, he explains to you the meaning of the numbers. Each sword is marked with a unique identifier, followed by numbers that allow to determine its quality. The numbers are separated with commas, but it is a simplified representation of a structure called "fishbone".
+To determine the sword's quality, you need to build a fishbone from the given list and combine the digits written on the spine into a single number, starting from the highest segment.
+An example fishbone looks as follows:
+ 3-5-7
+   |
+ 1-8-10
+   |
+ 5-9
+   |
+   7-8
+The central part, connected vertically by pipe characters, is the spine. In the example above, the spine consists of 4 segments: 5, 8, 9, 7 , so its quality is simply 5897 .
+Each segment can have one (or none) number on the left side, which must be less than the value recorded on the connected spine segment, and one (or none) number on the right side, which must be greater than the value recorded on the connected spine segment. These numbers determine certain special characteristics of the sword that are only significant for very skilled knights.
+To construct a fishbone from the listed numbers, the first element from the list should be placed as the first segment of the spine. Next, we add the subsequent numbers one by one, according to the following rules:
+Check all segments of the spine, starting from the top.
+If your number is less than the one on the spine segment and the left side of the segment is free - place it on the left.
+If your number is greater than the one on the spine segment and the right side of the segment is free - place it on the right.
+If no suitable place is found at any segment, create a new spine segment from your number and place it as the last one.
+You are looking at the numbers being recorded by the armourer #YOUR_NOTES to see if you can construct a fishbone from them and determine the quality of the associated sword.
+Example based on the following notes:
+58:5,3,7,8,9,10,4,5,7,8,8
+Below are the steps for building a fishbone from the specified list, number after number. The first number (58) is the identifier of the sword, and for now, we simply skip it.
+ 5   3-5   3-5-7   3-5-7   3-5-7   3-5-7   3-5-7   3-5-7   3-5-7   3-5-7   3-5-7
+                     |       |       |       |       |       |       |       |
+                     8       8-9     8-9   4-8-9   4-8-9   4-8-9   4-8-9   4-8-9
+                                     |       |       |       |       |       |
+                                     10      10    5-10    5-10    5-10    5-10
+                                                             |       |       |
+                                                             7       7-8     7-8
+                                                                             |
+                                                                             8
+The quality of the sword in this example is equal to
+ 581078
+.
+What is the quality of the sword currently being recorded by the armourer?
+
+Part II
+...
+
+Part III
+...

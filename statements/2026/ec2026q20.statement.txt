@@ -1,0 +1,30 @@
+Year 2026 Quest 20
+https://everybody.codes/event/2026/quests/20
+
+Quest 20: The Matchmatics
+
+Part I
+Story section
+We all returned to Stacktrace Sanctuary with the three ingredients and prepared the potion exactly as the old recipe described. Once Frodoff had taken it, all we could do was wait. At first, nothing changed. He remained unconscious until a faint golden glow slowly appeared around his head. Moments later, the stone egg beside him began to shine as well.
+I recognised the power immediately. We had seen traces of it before: the ancient magic of the Golden Ducks, far beyond anything we could control ourselves. Somehow, the potion had awakened it, and it was helping Frodoff resist the curse. But I also realised that our part was over. The curse had reached the foundations of his thoughts, and the final struggle would have to take place deep within his own mind.
+As the golden glow intensified, my own magic briefly resonated with it. For a moment, I was able to look inside the mind of the brave Halfbit. I saw Frodoff standing alone in a dim maze of memories, but he was not alone for long. A small, hunched creature made of shadow crawled out of the darkness. It crouched over a heap of glowing straight segments, counting them obsessively and guarding them as if they were the greatest treasures in the world.
+I understood what Frodoff was looking at. The creature was not another servant of Glitchron. It was the Curse itself, given shape inside his mind. The glowing segments were pieces of Frodoff's own consciousness that it had already taken. The Curse knew how much the potion had weakened it. It still meant to put up a fight. It challenged Frodoff to solve its riddles and win back the pieces of his mind.
+As Frodoff drew closer, the Curse let some of the glowing segments fall. They settled into simple equations. If an equation was correct, its segments held something Frodoff truly knew. If it was false, they held only an illusion.
+The equations inside Frodoff's mind were built entirely from straight glowing segments. The digits used the standard arrangement of a seven-segment display, while the symbols + , - and = used two, one and two segments respectively:
+For the first riddle, Frodoff had to examine all the equations formed by the segments #YOUR_NOTES. He had to tell the Curse how many segments were used in the mathematically correct equations. If he gave the right total, he would win back all the segments the Curse had put before him.
+Example based on the following notes:
+5 - 4 = 9 - 8
+2 + 1 = 3 + 0
+6 + 7 = 4 + 9
+1 + 2 = 3 + 4
+The first three equations are correct, while the last one is not. Therefore, only these equations are counted:
+They use 26 , 24 and 25 segments respectively, giving a total of
+ 75
+.
+What is the total number of segments used by all correct equations?
+
+Part II
+...
+
+Part III
+...

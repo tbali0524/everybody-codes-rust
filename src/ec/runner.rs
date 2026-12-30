@@ -48,12 +48,19 @@ pub fn run_puzzles(year: Option<usize>, day: Option<usize>, parallel: bool) -> b
     let mut counter = PuzzleCounter::default();
     let mut puzzle_list = Vec::new();
     for (idx_season, season_puzzles) in PUZZLES.iter().enumerate() {
-        let season = if idx_season >= MAX_STORY_SEASONS { START_SEASON + idx_season } else { idx_season + 1};
+        let season = if idx_season >= MAX_STORY_SEASONS {
+            START_SEASON + idx_season - MAX_STORY_SEASONS
+        } else {
+            idx_season + 1
+        };
         if year.is_some() && year.unwrap() != season {
             continue;
         }
         if season_puzzles.is_none() {
-            if idx_season < PUZZLES.len() - 1 {
+            if idx_season < MAX_STORY_SEASONS {
+                counter.total += MAX_STORY_DAYS;
+                counter.not_solved += MAX_STORY_DAYS;
+            } else if idx_season < PUZZLES.len() - 1 {
                 counter.total += MAX_DAYS;
                 counter.not_solved += MAX_DAYS;
             }
@@ -146,10 +153,10 @@ pub fn run_puzzles(year: Option<usize>, day: Option<usize>, parallel: bool) -> b
             counter.manual_partial,
             ANSI_RESET,
             ANSI_LIGHT_CYAN,
-            counter.ai_solved,
+            counter.ai_assisted,
             ANSI_RESET,
             ANSI_LIGHT_CYAN,
-            counter.ai_assisted,
+            counter.ai_solved,
             ANSI_RESET,
             ANSI_YELLOW,
             counter.not_solved,
@@ -184,6 +191,9 @@ pub fn run_puzzle(puzzle: &PuzzleMetaData, solve: Solver) -> (bool, String) {
     for case in cases {
         for part in 1..=3 {
             let (passed, message) = run_part(puzzle, solve, case, part);
+            if !passed && message == "skip part" {
+                continue;
+            }
             all_passed = all_passed && passed;
             all_message += &message;
         }
@@ -221,7 +231,10 @@ pub fn run_part(
     let mut all_message = String::new();
     let input_result = read_input(puzzle, case, part);
     if let Err(e) = input_result {
-        return (false, get_case_error(case, e));
+        if part == 1 {
+            return (false, get_case_error(case, e));
+        }
+        return (false, "skip part".to_owned());
     }
     let input_s = input_result.unwrap();
     let input = input_s.lines().collect::<Vec<&str>>();

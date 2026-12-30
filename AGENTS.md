@@ -31,7 +31,7 @@ The repo has a simple CLI runner in the `main()`.
 - Use `cargo run --release -- {YYYY} {DD}` to run a specific puzzle.
 - Use `cargo run --release -- {YYYY}` to run all puzzles for a given Year.
 - Use `cargo run --release` to run all puzzles for all years.
-- Use `cargo test {YYYY}q{DD}` to run unit tests for a given puzzle.
+- Use `cargo test ec{YYYY}q{DD}` to run unit tests for a given puzzle.
 
 ## Coding style
 

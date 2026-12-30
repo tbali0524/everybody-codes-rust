@@ -1,0 +1,33 @@
+Year 2025 Quest 8
+https://everybody.codes/event/2025/quests/8
+
+Quest 8: The Art of Connection
+
+Part I
+Story section
+The rest of the journey to Stacktrace Sanctuary passes with a pleasant atmosphere of jovial exchanges with Veronica. Despite being young, the nerdmaster possesses impressive knowledge about magical creatures, particularly dragonducks. With each passing moment, her fascination with your presence seems to grow stronger.
+- Dragonducks are one of the rarest and most extraordinary creatures ever known - Veronica says passionately. - Each of you possesses a unique skill that defines who you are. But the most intriguing thing is that these skills develop you not only internally but also physically. - Veronica is pointing at you. - Let's take you as an example. Your skill is definitely solving puzzles. Look at yourself; you are already the size of an adult human, and from what I've read, young dragonducks are usually only slightly larger than normal ducks. You must be either exceptional or very hardworking!
+You ponder her words. Your entire journey so far has been filled with riddles and puzzle-like challenges. Every solved task made you feel more confident, stronger... and taller. During the next stop, Veronica shows you another book filled with numerous diagrams and notes.
+- In this book, I have gathered puzzles that were devised by dragonducks with skills similar to yours. These puzzles seem to be designed specifically for you to grow stronger! If you want, I can show you my favourite, which has even become a type of artwork practiced by many artists these days.
+The artwork referenced in the book is called string-art. To create such a work, you need a wooden board, tiny nails, and a very long piece of thread. First, you need to draw a circle on the board. Next, hammer nails around this circle at equal distances. The more nails you use, the more details you will ultimately achieve. Once you've finished hammering, number the nails in a clockwise direction, starting from 1.
+Assuming we only have 8 nails, it looks as follows:
+The process of creating a string-art image involves threading a string between nails according to a specified sequence of numbers. You should execute the entire sequence with a single thread, connecting the nails with straight lines, without breaking the thread at any point.
+The first part of the challenge allows you to verify your understanding of all the rules. Assuming you have
+ 32
+nails, construct string-art according to the given nails sequence #YOUR_NOTES and count how many times the thread passes through the exact centre of the circle.
+Example based on the following notes:
+1,5,2,6,8,4,1,7,3
+For the sake of the example, let's assume that you have only
+ 8
+nails, not
+ 32
+.
+According to the sequence, you start from nail number 1 and lead the thread to nail number 5, from there to nail number 2, number 6, and so on. Showing the process of creating this string-art step by step looks as follows:
+For the given example, the thread passes exactly through the centre of the circle 4 times, in the first, third, fifth, and eighth steps.
+How many times does the thread from the given sequence pass exactly through the centre of the circle?
+
+Part II
+...
+
+Part III
+...

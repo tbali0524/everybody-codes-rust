@@ -1,0 +1,74 @@
+Year 2025 Quest 15
+https://everybody.codes/event/2025/quests/15
+
+Quest 15: Definitely Not a Maze
+
+Part I
+Story section
+The last fragment of the orb shatters into thousands of pieces. The pulsing symbols on the tiles disappear, and with them, the prison bars fall, one after another. The same spell you managed to break appears to power everything. A wave of joy erupts! The freed dragonducks cheer, flapping their wings in the air, and the echoes of their joyous cries bounce off the cave walls. You did it!
+But the joy doesn’t last long. First, you hear a loud bang, then another, and another. The tiles beneath your feet begin to tremble, and the tunnel through which you entered the chamber collapses with a crash. Growing cracks and fissures tear apart the cave floor. Moments later, all the creatures in the cavern plunge into a deep, dark chasm. You try to spread your wings, but the air is swirling, and rock fragments are tumbling down with you.
+You hit the ground and lie stunned for a moment. Eventually, you gather the strength to get up. You light a fireball to assess the situation. Most of the dragonducks survived the fall unharmed, but some need help moving. You feel a stream of fresh air somewhere far ahead. There’s no point trying to return to the surface the way you came. You must move forward as quickly as possible to ensure that the injured receive proper care on the surface. But how will you find the shortest path?
+An older dragonduck with grey, shimmering scales approaches and places a wing on your shoulder.
+- On behalf of myself and our entire kin: thank you! You saved us from captivity in the black knight’s cells. He built this trap to extract explosive saliva from us. Surely for very dark purposes. ... ... ... What? You destroyed all of the stockpiles? That’s wonderful news! I’d love to hear how you managed it, but first, we must leave this place as quickly as possible. There may be additional tremors, and we have companions who are injured. Let me show you a little trick, in case you don’t already know it, that might be very useful here.
+After saying this, the elder dragonduck lets out a very specific whistle. The sounds bounce off the walls and reach your ears. You instinctively feel the layout of the place you’ve landed in. That makes things much easier! You nod to your new companion and decide to find the way out.
+It seems you’ve found yourself in some sort of tunnel. What you perceive through the air vibrations is not a ready to use map of this place. You sense a list of instructions that allows you to draw a very long wall #YOUR_NOTES.
+Each instruction consists of the direction in which the next part of the wall turns, relative to the previous one, and a number indicating how long that part is. The only possible directions are L , meaning the segment turns left, and R , meaning the segment turns right.
+You try to imagine the map that would be formed by the sequence of instructions: R3,R4,L3,L4,R3,R6,R9 . You mark your starting point as S , and the walls as # .
+   start             R3              R4              L3
+ S               S###            S###            S###
+                                    #               #
+                                    #               #
+                                    #               #
+                                    #               ####
+
+     L4              R3              R6              R9
+ S###  #         S###  ####      S###  ####      S###  ####
+    #  #            #  #            #  #  #         #  #  #
+    #  #            #  #            #  #  #         #  #  #
+    #  #            #  #            #  #  #         #  #  #
+    ####            ####            ####  #         ####  #
+                                          #               #
+                                          #      ##########
+You set the goal as reaching the last segment of the wall. Due to your injured companions, the path should be as short as possible.
+In the example above, the shortest possible path . to the exit point E is
+ 6
+segments long. It would be just a straight line heading south.
+ S###  ####
+ .  #  #  #
+ .  #  #  #
+ .  #  #  #
+ .  ####  #
+ .        #
+ E#########
+Example based on the following notes:
+L6,L3,L6,R3,L6,L3,L3,R6,L6,R6,L6,L6,R3,L3,L3,R3,R3,L6,L6,L3
+Based on the list of instructions, the following map can be drawn:
+    #######
+    #     #
+    #     #
+    #     #
+    #     #
+    #     #
+ ####     #######
+ #              #
+ #    ........  #
+ #### .######S  #
+    # .#        #
+    # .#        #
+ #### .#######  ####
+ #    .      #     #
+ #    .      #     #
+ #    .E     #######
+ #     #
+ #     #
+ #######
+The shortest path, marked as . , requires traversing
+ 16
+segments to reach the exit point E .
+What is the length of the shortest path to the exit point?
+
+Part II
+...
+
+Part III
+...

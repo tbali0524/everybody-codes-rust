@@ -1,0 +1,31 @@
+Story 4 Quest 3
+https://everybody.codes/story/4/quests/3
+
+Quest 3: Hitomezashi Sashiko Floorplan
+
+Part I
+Your last chance to earn a pouch of coins is a project to replace the floor tiles throughout the castle. The algorithm should be elegant, and the patterns should be original and unique, while also reflecting the Kingdom and the royal family in some way.
+A distant childhood memory suddenly comes back to you: the summer holidays you spent at your grandparents' cottage. One evening, your grandmother noticed you passing the time by converting decimal numbers into binary. She hurried to her little craft cupboard, where she kept all sorts of sewing supplies, sat down beside you, and began stitching your answers onto a plain pillowcase. A few days later, she handed you the finished pillow, decorated with a remarkably intricate pattern.
+"This is your knowledge, my dear," she said. "Right now it may seem ordinary, or even a little boring, but one day you'll discover how to use it to create truly amazing things."
+The technique your grandmother used to turn ordinary binary numbers into a two-dimensional pattern is called Hitomezashi Sashiko Stitch Pattern. Starting from binary sequences (or... anything else), it creates intricate stitched patterns by following a small set of simple rules. It seems perfectly suited to a royal floor tiling project!
+Each floor section has a given width and height , measured in tiles. For each pattern, you also have to prepare two sequences: horizontal-offsets and vertical-offsets . Together, these values form the stitch pattern plan ( your notes ).
+For each horizontal stitch line, use the next digit from horizontal-offsets . If the digit is 0 , the first stitch starts immediately. If the digit is 1 , the first stitch is shifted by one tile. After that, stitches are placed every second tile. If a sequence is shorter than the floor size, repeat it from the beginning as many times as needed.
+For each vertical stitch line, use the next digit from vertical-offsets . The rule is the same: 0 means no shift, and 1 means the stitches are shifted by one tile. You can repeat the sequence as many times as you need.
+Once all stitches are placed, they divide the floor into many regions. Occasionally, a single tile becomes isolated. A tile is considered isolated if it is surrounded by stitches on all four sides. These tiles will be the special pieces in your pattern. They will be made from polished moonstone, and each one will be engraved with the name of someone from the royal family, along with a short note about that person. However, you want to check how many isolated tiles appear in the final pattern.
+Example based on the following notes:
+width=30
+height=10
+horizontal-offsets=10011
+vertical-offsets=11011
+Start by drawing a grid with 30 tiles in width and 10 tiles in height. Write the values from horizontal-offsets along the horizontal grid lines, and the values from vertical-offsets along the vertical grid lines. If an offset sequence is shorter than the number of lines, repeat it from the beginning as many times as necessary.
+Next, draw all horizontal stitches. Each horizontal line uses the corresponding value from the assigned horizontal-offset. An offset of 0 means the first stitch starts immediately, while 1 shifts the first stitch by one tile. Continue placing stitches every second tile until reaching the edge of the grid.
+Then draw all vertical stitches using the assigned vertical-offsets. Apply exactly the same rule: 0 starts immediately, while 1 shifts the first stitch by one tile. Continue placing stitches every second tile.
+Mark every isolated tile and count them.
+This pattern contains 27 isolated tiles.
+How many isolated tiles appear in the final pattern?
+
+Part II
+...
+
+Part III
+...

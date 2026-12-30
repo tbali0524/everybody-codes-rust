@@ -1,0 +1,65 @@
+Story 1 Quest 2
+https://everybody.codes/story/1/quests/2
+
+Quest 2: Tangled Trees
+
+Part I
+Entry XXXI - The Tangled Trees Gambit
+Finally, I have achieved a significant breakthrough! After many sleepless nights (and one unfortunate incident involving tea and a fire rune), I've created a new data structure worthy of the Order's archives: the Tangled Trees.
+Imagine two trees - not growing side by side but tangled together, like they've had a long and complicated argument. We plant each pair of nodes in parallel, one in the left tree and one in the right. But - and here's the clever bit - they're not loyal. They can switch sides!
+Yes, really. A node born in the left tree might wake up one day and think, "Today, I feel like right-tree material." And off it goes. I'd say this behaviour reflects real-life loyalty, confusion, and possibly bureaucracy. Some scholars claim it breaks the whole idea of structure. I'd say: structure is overrated.
+The scribes refuse to index anything with it - they say it gives them migraines. The librarian threw a codex at me. But I remain undeterred. One day, the Order will thank me, when our archives can finally reflect the shifting, tangled nature of meaning itself. Until then, I'll continue my noble quest. And maybe invent Tangled Heaps next.
+Let's first build the trees without any swaps. The command to add new nodes always has a unique identifier for the tangled pair and two nodes: one for the left tree and one for the right.
+A node is represented by a pair of values in the format: [rank,symbol]. The rank is an integer unique to both trees and determines the tree's structure by indicating where the node should be added. The symbol can be any character and is used only for information. For example, symbols can hide a message within the tree's structure.
+Nodes are added to the trees following traditional binary tree rules, namely:
+If the tree is empty, the node becomes the root;
+Otherwise, compare the new node's rank with the rank of the current node (starting from the root);
+If the new node's rank is smaller, move left;
+If it is larger, move right;
+Repeat the process until an empty spot is found, where the node is added.
+Each tree - left and right - works independently, following the same rules. However, nodes are always added in pairs: one node goes to one tree, and the other simultaneously goes to the other tree.
+Below is a list of commands for adding several pairs of nodes ( your notes ). Based on these commands, build two binary trees - left and right. Then, in each tree, find the level with the most nodes. Read the symbols from these levels as a single message, starting with the left tree and then the right.
+Example based on the following notes:
+ADD id=1 left=[10,A] right=[30,H]
+ADD id=2 left=[15,D] right=[25,I]
+ADD id=3 left=[12,F] right=[31,J]
+ADD id=4 left=[5,B] right=[27,L]
+ADD id=5 left=[3,C] right=[28,M]
+ADD id=6 left=[20,G] right=[32,K]
+ADD id=7 left=[4,E] right=[21,N]
+Here is the process for building the trees while reading the list of commands line by line. The first pair always sets the roots of the trees.
+The rank of the next node in the left tree, 15 , is greater than the root's rank, 10 , so the new node is added to the right of the root. In the right tree, the node 25 is added to the left of the root 30 because its rank is smaller.
+The next node in the left tree has a rank of 12 , which is also greater than the root's 10 , so we follow the right branch. We reach the node with rank 15 and then move left because 12 is smaller than 15 . As there is no node at that position, the new node is added there. In the right tree, the new node 31 is added to the right of the root 30 .
+The next node in the left tree has a rank of 5 and is placed directly to the left of the root's 10 . In the right tree, the node 27 is positioned to the right of the node 25 .
+The next node in the left tree has a rank of 3 and is added to the left of the node 5 . In the right tree, the node 28 is placed to the right of the node 27 .
+The next node in the left tree has a rank of 20 and is added to the right of the node 15 . In the right tree, the node 32 is positioned to the right of the node 31 .
+The final node in the left tree has a rank of 4 and is added to the right of the node 3 . In the right tree, the node 21 is placed to the left of the node 25 .
+Finally, for each tree, identify the level with the most nodes and read the letters at that level. A level represents all the nodes that are the same number of steps away from the root. The root is on the first level, its children form the second level, and so on. In the left tree, the level with the most nodes has the symbols CFG , and in the right tree: NLK . Each of these levels contains three nodes, while the remaining levels only have one or two nodes. The final message is therefore CFGNLK .
+ADD id=1 left=[160,E] right=[175,S]
+ADD id=2 left=[140,W] right=[224,D]
+ADD id=3 left=[122,U] right=[203,F]
+ADD id=4 left=[204,N] right=[114,G]
+ADD id=5 left=[136,V] right=[256,H]
+ADD id=6 left=[147,G] right=[192,O]
+ADD id=7 left=[232,I] right=[154,K]
+ADD id=8 left=[118,E] right=[125,Y]
+ADD id=9 left=[102,A] right=[210,D]
+ADD id=10 left=[183,Q] right=[254,E]
+ADD id=11 left=[146,E] right=[148,C]
+ADD id=12 left=[173,Y] right=[299,S]
+ADD id=13 left=[190,B] right=[277,B]
+ADD id=14 left=[124,T] right=[142,N]
+ADD id=15 left=[153,R] right=[133,M]
+ADD id=16 left=[252,D] right=[276,M]
+ADD id=17 left=[258,I] right=[245,P]
+ADD id=18 left=[117,O] right=[283,!]
+ADD id=19 left=[212,O] right=[127,R]
+ADD id=20 left=[278,A] right=[169,C]
+The final message for this slightly more complex case is EVERYBODYCODES .
+Build the trees and read the message.
+
+Part II
+...
+
+Part III
+...
