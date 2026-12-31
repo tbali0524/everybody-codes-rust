@@ -2,7 +2,7 @@
 
 ![rust v1.101](https://shields.io/badge/rust-1.101-blue?logo=rust)
 ![build](https://img.shields.io/github/actions/workflow/status/tbali0524/everybody-codes-rust/qa.yml)
-![progress](https://img.shields.io/badge/progress%20⭐-21-yellow)
+![progress](https://img.shields.io/badge/progress%20⭐-39-yellow)
 ![license](https://img.shields.io/github/license/tbali0524/everybody-codes-rust)
 
 * [EC website](https://everybody.codes/)

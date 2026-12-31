@@ -62,7 +62,7 @@ Detailed steps below.
 ## Logging
 
 - After downloading a puzzle statement part, append a single line (per part downloaded) to the log file `agent_log.md`:
-    - template: `[{date-time}] downloaded statement part {P} for [Year {YYYY} Day {DD}](statements/{YYYY}/ec{YYYY}q{DD}.statement.txt)`, where `{P}` is the part number.
+    - template: `[{date-time}] downloaded statement part {P} for [Year {YYYY} Quest {D}](statements/{YYYY}/ec{YYYY}q{DD}.statement.txt)`, where `{P}` is the part number. For Story puzzles (Year 1 to 4), write `Story` instead of `Year`.
     - `{date-time}` format is `YYYY-MM-DD HH:MM`, it is the current local time.
 
 ## Note

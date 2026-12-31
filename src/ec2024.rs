@@ -7,9 +7,9 @@ pub mod ec2024q04;
 pub mod ec2024q05;
 pub mod ec2024q06;
 pub mod ec2024q07;
-// pub mod ec2024q08;
-// pub mod ec2024q09;
-// pub mod ec2024q10;
+pub mod ec2024q08;
+pub mod ec2024q09;
+pub mod ec2024q10;
 // pub mod ec2024q11;
 // pub mod ec2024q12;
 // pub mod ec2024q13;
@@ -30,9 +30,9 @@ pub const PUZZLES: crate::ec::Season = [
     Some((ec2024q05::metadata, ec2024q05::solve)),
     Some((ec2024q06::metadata, ec2024q06::solve)),
     Some((ec2024q07::metadata, ec2024q07::solve)),
-    None, // Some((ec2024q08::metadata, ec2024q08::solve)),
-    None, // Some((ec2024q09::metadata, ec2024q09::solve)),
-    None, // Some((ec2024q10::metadata, ec2024q10::solve)),
+    Some((ec2024q08::metadata, ec2024q08::solve)),
+    Some((ec2024q09::metadata, ec2024q09::solve)),
+    Some((ec2024q10::metadata, ec2024q10::solve)),
     None, // Some((ec2024q11::metadata, ec2024q11::solve)),
     None, // Some((ec2024q12::metadata, ec2024q12::solve)),
     None, // Some((ec2024q13::metadata, ec2024q13::solve)),

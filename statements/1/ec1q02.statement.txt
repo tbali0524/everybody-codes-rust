@@ -59,7 +59,88 @@ The final message for this slightly more complex case is EVERYBODYCODES .
 Build the trees and read the message.
 
 Part II
-...
+Up to this point, everything behaves like a conventional binary tree.
+My innovation is an additional SWAP command, which causes the pair of nodes with the specified identifier
+to exchange their ranks and symbols. SWAP may appear at any point between ADD commands,
+so it can disrupt the structure of the trees.
+
+Below is another list, this time including SWAPs #YOUR_NOTES.
+Build the two trees again and read the message in the same way as before.
+
+Example based on the following notes:
+ADD id=1 left=[10,A] right=[30,H]
+ADD id=2 left=[15,D] right=[25,I]
+ADD id=3 left=[12,F] right=[31,J]
+ADD id=4 left=[5,B] right=[27,L]
+ADD id=5 left=[3,C] right=[28,M]
+SWAP 1
+SWAP 5
+ADD id=6 left=[20,G] right=[32,K]
+ADD id=7 left=[4,E] right=[21,N]
+
+ADD commands work the same way as before.
+After adding five pairs, just before the SWAP commands, the trees look as follows.
+SWAP commands exchange the ranks and symbols of nodes with identifiers 1 and 5.
+Node [10,A] is swapped with [30,H], and node [3,C] is swapped with [28,M].
+Although the remaining ADD commands are exactly the same as before, the resulting trees differ because the SWAP
+operations affected the positions where the subsequent nodes are added.
+Just as before, for each tree identify the level containing the most nodes and read the symbols on that level.
+In the left tree, the level has the letters MGF, and in the right tree, it has LNK.
+The final answer for this case is the message MGFLNK.
+Build the trees and read the message.
 
 Part III
-...
+But what if the SWAP command could swap entire nodes, including the branches that grow from those nodes?
+Such a structure would perfectly reflect the hierarchy - for example, that of noble houses.
+When a house changes sides in a conflict, it often takes its lesser vassals with it.
+Yes! It makes perfect sense! The final version of the SWAP command shall work exactly like that.
+
+Here is the final list of commands #YOUR_NOTES.
+Build two binary trees, taking into account the new behaviour of the SWAP command, and read the message just as before.
+
+Ah! I nearly forgot a special case to make the structure even more perfect.
+What if multiple levels of the tree contain exactly the same number of nodes?
+Well... in that case, choose the one that is closest to the root.
+
+Example based on the following notes:
+ADD id=1 left=[10,A] right=[30,H]
+ADD id=2 left=[15,D] right=[25,I]
+ADD id=3 left=[12,F] right=[31,J]
+ADD id=4 left=[5,B] right=[27,L]
+ADD id=5 left=[3,C] right=[28,M]
+SWAP 1
+SWAP 5
+ADD id=6 left=[20,G] right=[32,K]
+ADD id=7 left=[4,E] right=[21,N]
+SWAP 2
+
+ADD commands operate the same way, so until a certain point the trees appear exactly as before.
+The first SWAP command swaps the pair of nodes with identifier 1.
+These are the roots of the trees, so in practice the entire trees switch places!
+The next SWAP command swaps the pair of nodes with identifier 5.
+These are leaf nodes, so only the leaves themselves are exchanged.
+Next, we add two more pairs of nodes in accordance with the standard binary tree rules.
+The final SWAP command swaps the pair of nodes with identifier 2.
+These nodes are in the middle of the trees, so when swapped, they bring along all their connected branches.
+For each tree, identify the level with the greatest number of nodes and read the letters located on that level.
+In the left tree, two levels each contain 2 nodes, so we choose the one closest to the root: DJ,
+and in the right tree, the level with the most nodes is MGL.
+The final answer for this case is therefore the message DJMGL.
+
+ADD id=1 left=[10,A] right=[30,H]
+ADD id=2 left=[15,D] right=[25,I]
+ADD id=3 left=[12,F] right=[31,J]
+ADD id=4 left=[5,B] right=[27,L]
+ADD id=5 left=[3,C] right=[28,M]
+SWAP 1
+SWAP 5
+ADD id=6 left=[20,G] right=[32,K]
+ADD id=7 left=[4,E] right=[21,N]
+SWAP 2
+SWAP 5
+
+One additional SWAP command at the end can change the answer to DJCGL.
+Interestingly, both nodes with identifier 5 are located in the same tree.
+Other possible SWAP scenarios are left for you to explore.
+
+Build the trees and read the message.

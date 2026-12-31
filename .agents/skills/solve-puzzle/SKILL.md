@@ -69,7 +69,7 @@ If the user asks to solve and submit all parts of a puzzle that was not yet solv
 ## Logging
 
 - After solved a puzzle part, append a single line (per part solved) to the log file `agent_log.md`:
-    - template: `[{date-time}] solved part {P} for [Year {YYYY} Quest {DD}](src/ec{YYYY}/ec{YYYY}q{DD}.rs)`, where `{P}` is the part number.
+    - template: `[{date-time}] solved part {P} for [Year {YYYY} Quest {D}](src/ec{YYYY}/ec{YYYY}q{DD}.rs)`, where `{P}` is the part number. For Story puzzles (Year 1 to 4), write `Story` instead of `Year`.
     - `{date-time}` format is `YYYY-MM-DD HH:MM`, it is the current local time.
 
 ## Note

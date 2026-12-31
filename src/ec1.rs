@@ -1,8 +1,8 @@
 //! Solutions for Story 1
 
 pub mod ec1q01;
-// pub mod ec1q02;
-// pub mod ec1q03;
+pub mod ec1q02;
+pub mod ec1q03;
 // pub mod ec1q04;
 // pub mod ec1q05;
 // pub mod ec1q06;
@@ -23,9 +23,9 @@ pub mod ec1q01;
 
 /// array of implemented solutions for the season
 pub const PUZZLES: crate::ec::Season = [
-    None, // Some((ec1q01::metadata, ec1q01::solve)),
-    None, // Some((ec1q02::metadata, ec1q02::solve)),
-    None, // Some((ec1q03::metadata, ec1q03::solve)),
+    Some((ec1q01::metadata, ec1q01::solve)),
+    Some((ec1q02::metadata, ec1q02::solve)),
+    Some((ec1q03::metadata, ec1q03::solve)),
     None, // Some((ec1q04::metadata, ec1q04::solve)),
     None, // Some((ec1q05::metadata, ec1q05::solve)),
     None, // Some((ec1q06::metadata, ec1q06::solve)),

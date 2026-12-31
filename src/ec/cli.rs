@@ -43,7 +43,8 @@ fn print_help() {
     println!(
         "\
         You can run the solution(s) for a specific puzzle, for a full season, or for all seasons.\n\
-        Usage:  ./ec {ANSI_YELLOW}[year] [day]{ANSI_RESET}
+        Usage:  ./ec {ANSI_YELLOW}[year] [day]{ANSI_RESET}\n\
+        For Story puzzles, use Year = 1, 2, etc.
         "
     );
 }

@@ -53,7 +53,98 @@ The highest result is obtained from the fourth row of calculations:  11611972920
 What is the highest number obtained from the list of parameters?
 
 Part II
-...
+The book briefly glows with a golden light, and you notice new content appearing on the previously blank pages, just after the answer you entered.
+"Hmm... It seems my function becomes rather impractical when the input values get too large. The resulting numbers grow far too long. But what if I use only the last 5 remainders instead? Let's see how that works in practice."
+For example, eni(2,7,5) = 34213, because:
+           score       remainders list (last 5 only)
+               1
+ 1 * 2 mod 5 = 2                    2
+ 2 * 2 mod 5 = 4                  4,2
+ 4 * 2 mod 5 = 3                3,4,2
+ 3 * 2 mod 5 = 1              1,3,4,2
+ 1 * 2 mod 5 = 2            2,1,3,4,2
+ 2 * 2 mod 5 = 4            4,2,1,3,4
+ 4 * 2 mod 5 = 3            3,4,2,1,3
+Similarly, eni(3,8,16) = 111931, because:
+             score       remainders list (last 5 only)
+                 1
+  1 * 3 mod 16 = 3                    3
+  3 * 3 mod 16 = 9                  9,3
+ 9 * 3 mod 16 = 11               11,9,3
+ 11 * 3 mod 16 = 1             1,11,9,3
+  1 * 3 mod 16 = 3           3,1,11,9,3
+  3 * 3 mod 16 = 9           9,3,1,11,9
+ 9 * 3 mod 16 = 11          11,9,3,1,11
+ 11 * 3 mod 16 = 1           1,11,9,3,1
+Just like before, it's worth practising with a new list of parameters (your notes). The formula stays the same.
+And again, to check the calculations, simply find the highest number produced this way.
+Example based on the following notes:
+A=4 B=4 C=6 X=3 Y=14 Z=15 M=11
+A=8 B=4 C=7 X=8 Y=14 Z=16 M=12
+A=2 B=8 C=6 X=2 Y=14 Z=15 M=13
+A=5 B=9 C=6 X=8 Y=16 Z=18 M=14
+A=5 B=9 C=7 X=6 Y=16 Z=18 M=15
+A=8 B=8 C=8 X=6 Y=19 Z=16 M=16
+Calculating the final results for the formula line by line yields:
+ eni(4,3,11) + eni(4,14,11) + eni(6,15,11) = 954 + 39541 + 109736 = 150231
+ eni(8,8,12) + eni(4,14,12) + eni(7,16,12) = 48484 + 44444 + 17171 = 110099
+ eni(2,2,13) + eni(8,14,13) + eni(6,15,13) = 42 + 1281512 + 8106111 = 9387665
+ eni(5,8,14) + eni(9,16,14) + eni(6,18,14) = 115139 + 911191 + 86868 = 1113198
+ eni(5,6,15) + eni(9,16,15) + eni(7,18,15) = 10510510 + 69696 + 471134 = 11051340
+ eni(8,6,16) + eni(8,19,16) + eni(8,16,16) = 0 + 0 + 0 = 0
+The fifth line of calculations yielded the highest value: 11051340
+Example based on the following notes:
+A=3657 B=3583 C=9716 X=903056852 Y=9283895500 Z=85920867478 M=188
+A=6061 B=4425 C=5082 X=731145782 Y=1550090416 Z=87586428967 M=107
+A=7818 B=5395 C=9975 X=122388873 Y=4093041057 Z=58606045432 M=102
+A=7681 B=9603 C=5681 X=716116871 Y=6421884967 Z=66298999264 M=196
+A=7334 B=9016 C=8524 X=297284338 Y=1565962337 Z=86750102612 M=145
+The highest value obtained from these slightly bigger numbers is 1507702060886
+What is the highest number obtained from the new list of parameters?
 
 Part III
-...
+"No... That makes no sense! In this variant, five Power Modulus calculations are enough to get the final result. I want to account for all the remainders from division along the way. What if I simply calculate the sum of all remainders obtained throughout the process? I wonder if the result will be reasonable, especially for large numbers."
+For example, eni(2,7,5) = 19, because:
+           score       final result
+ 1 * 2 mod 5 = 2                 2
+ 2 * 2 mod 5 = 4         2 + 4 = 6
+ 4 * 2 mod 5 = 3         6 + 3 = 9
+ 3 * 2 mod 5 = 1        9 + 1 = 10
+ 1 * 2 mod 5 = 2       10 + 2 = 12
+ 2 * 2 mod 5 = 4       12 + 4 = 16
+ 4 * 2 mod 5 = 3       16 + 3 = 19
+Similarly, eni(3,8,16) = 48, because:
+             score     final result
+  1 * 3 mod 16 = 3               3
+  3 * 3 mod 16 = 9      3 + 9 = 12
+ 9 * 3 mod 16 = 11    12 + 11 = 23
+ 11 * 3 mod 16 = 1     23 + 1 = 24
+  1 * 3 mod 16 = 3     24 + 3 = 27
+  3 * 3 mod 16 = 9     27 + 9 = 36
+ 9 * 3 mod 16 = 11    36 + 11 = 47
+ 11 * 3 mod 16 = 1     47 + 1 = 48
+This final list of parameters is long and spans many pages of the book (your notes), but you only care about finding the highest number using the same formula as before.
+At first glance, it feels like a very long process, but you're a Knight of the Order of the Golden Duck - challenges like this don't scare you!
+Example based on the following notes:
+A=4 B=4 C=6 X=3000 Y=14000 Z=15000 M=110
+A=8 B=4 C=7 X=8000 Y=14000 Z=16000 M=120
+A=2 B=8 C=6 X=2000 Y=14000 Z=15000 M=130
+A=5 B=9 C=6 X=8000 Y=16000 Z=18000 M=140
+A=5 B=9 C=7 X=6000 Y=16000 Z=18000 M=150
+A=8 B=8 C=8 X=6000 Y=19000 Z=16000 M=160
+Calculating the final results for the formula line by line yields:
+eni(4,3000,110) + eni(4,14000,110) + eni(6,15000,110) = 132000 + 616000 + 825000 = 1573000
+eni(8,8000,120) + eni(4,14000,120) + eni(7,16000,120) = 240000 + 559940 + 640000 = 1439940
+eni(2,2000,130) + eni(8,14000,130) + eni(6,15000,130) = 129860 + 910000 + 1040000 = 2079860
+eni(5,8000,140) + eni(9,16000,140) + eni(6,18000,140) = 466580 + 933340 + 1007930 = 2407850
+eni(5,6000,150) + eni(9,16000,150) + eni(7,18000,150) = 449880 + 1200000 + 450000 = 2099880
+eni(8,6000,160) + eni(8,19000,160) + eni(8,16000,160) = 479880 + 1519880 + 1279880 = 3279640
+The final line of calculations yielded the highest value: 3279640
+Example based on the following notes:
+A=3657 B=3583 C=9716 X=903056852 Y=9283895500 Z=85920867478 M=188
+A=6061 B=4425 C=5082 X=731145782 Y=1550090416 Z=87586428967 M=107
+A=7818 B=5395 C=9975 X=122388873 Y=4093041057 Z=58606045432 M=102
+A=7681 B=9603 C=5681 X=716116871 Y=6421884967 Z=66298999264 M=196
+A=7334 B=9016 C=8524 X=297284338 Y=1565962337 Z=86750102612 M=145
+The highest value obtained from these slightly bigger numbers is 7276515438396
+What is the highest number obtained from the last list of parameters?

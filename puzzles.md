@@ -4,14 +4,14 @@
 
 |Year           |Status                                                       |
 |---------------|:------------------------------------------------------------|
-|[2024](#2024)  |![-](https://img.shields.io/badge/stars%20⭐-21-yellow)      |
+|[2024](#2024)  |![-](https://img.shields.io/badge/stars%20⭐-30-yellow)      |
 |[2025](#2025)  |![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
 |[2026](#2026)  |![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
-|[Story 1](#Story 1)|![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
-|[Story 2](#Story 2)|![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
-|[Story 3](#Story 3)|![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
-|[Story 4](#Story 4)|![-](https://img.shields.io/badge/stars%20⭐-0-red)          |
-|__Total__      |![total](https://img.shields.io/badge/stars%20⭐-21-yellow)  |
+|[Story 1](#Story 1)|![-](https://img.shields.io/badge/stars%20⭐-9-green)    |
+|[Story 2](#Story 2)|![-](https://img.shields.io/badge/stars%20⭐-0-red)      |
+|[Story 3](#Story 3)|![-](https://img.shields.io/badge/stars%20⭐-0-red)      |
+|[Story 4](#Story 4)|![-](https://img.shields.io/badge/stars%20⭐-0-red)      |
+|__Total__      |![total](https://img.shields.io/badge/stars%20⭐-39-yellow)  |
 
 ## Legend
 
@@ -37,9 +37,9 @@ The Kingdom of Algorithmia
 |ai s |2024|  5|Pseudo-Random Clap Dance                  |             |
 |ai s |2024|  6|The Tree of Titans                        |             |
 |ai s |2024|  7|Not Fast but Furious                      |             |
-|  -  |2024|  8|A Shrine for Nullpointer                  |             |
-|  -  |2024|  9|Sparkling Bugs                            |             |
-|  -  |2024| 10|Shrine Needs to Shine                     |             |
+|ai s |2024|  8|A Shrine for Nullpointer                  |             |
+|ai s |2024|  9|Sparkling Bugs                            |             |
+|ai s |2024| 10|Shrine Needs to Shine                     |             |
 |  -  |2024| 11|Biological Warfare                        |             |
 |  -  |2024| 12|Desert Shower                             |             |
 |  -  |2024| 13|Never Gonna Let You Down                  |             |
@@ -111,9 +111,9 @@ Echoes of Enigmatus
 
 |Done?|Year|Day| Title                                    | Topics      |
 |:---:|----|--:|:-----------------------------------------|:------------|
-|  -  |   1|  1|EniCode                                   |             |
-|  -  |   1|  2|Tangled Trees                             |             |
-|  -  |   1|  3|The Conical Snail Clock                   |             |
+|ai s |   1|  1|EniCode                                   |             |
+|ai s |   1|  2|Tangled Trees                             |             |
+|ai s |   1|  3|The Conical Snail Clock                   |             |
 
 ### Story 2
 

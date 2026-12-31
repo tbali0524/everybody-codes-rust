@@ -115,8 +115,13 @@ pub fn run_puzzles(year: Option<usize>, day: Option<usize>, parallel: bool) -> b
             counter.failed += 1;
         }
         let season = puzzle_list[idx].0.year;
+        let msg_season = if season <= MAX_STORY_SEASONS {
+            format!("Story {season}")
+        } else {
+            format!("Event {season}")
+        };
         if season != prev_season {
-            println!("======= {season} ===================================================");
+            println!("====== {msg_season} ============================================");
         }
         prev_season = season;
         print!("{message}");
@@ -211,7 +216,7 @@ pub fn run_puzzle(puzzle: &PuzzleMetaData, solve: Solver) -> (bool, String) {
         ("", "")
     };
     let message = format!(
-        "=== EC {} Day {:2} {} [time: {}{:5} ms{}] : {}\n{}\n",
+        "=== EC {} Quest {:2} {} [time: {}{:5} ms{}] : {}\n{}\n",
         puzzle.year,
         puzzle.day,
         msg_ai,

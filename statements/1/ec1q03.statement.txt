@@ -63,7 +63,65 @@ When we use the formula x + (100 * y) for each snail, the sum is therefore:
 What is the sum of all snails' positions after 100 days?
 
 Part II
+In practice, there is always at most one snail per disc.
+Suitors who receive the clock must return to the castle on the day when all the snails are exactly at the golden line marked along the side of the discs.
+In the grid version, this means the day when all snails are in the first row.
+
+An example of such a moment might look like this:
+..@.@@.@..@
+..........
+.........
+........
+.......
+......
+.....
+....
 ...
+..
+.
+
+By choosing the right starting layouts, princesses can decide what kind of trial to impose on a suitor.
+They might choose a configuration that won't achieve the golden alignment for several centuries if the answer is unmistakably "no."
+In this manner, they prevent the outright rejection of any suitor, thereby promoting peace.
+
+Designing these layouts requires considerable skill, so the Knights of the Order take care of that part.
+One such layout is shown below #YOUR_NOTES.
+Can you predict after how many days all the snails will align on the golden line for the first time?
+
+Example based on the following notes:
+x=12 y=2
+x=8 y=4
+x=7 y=1
+x=1 y=5
+x=1 y=3
+
+For this layout, all snails will align on the golden line after just 14 days.
+
+Day 0             Day 1             Day 2                       Day 14
+......@......     ............@     ..@..........               ..@.@.@...@.@
+...........@      .@..........      .........@..       ...      ............
+@..........       ........@..       ..@........                 ...........
+.......@..        .@........        ..........                  ..........
+@........         .........         .........                   .........
+........          ........          .@......                    ........
+.......           @......           .......                     .......
+......            ......            ......                      ......
+.....             .....             .....                       .....
+....              ....              ....                        ....
+...               ...               ...                         ...
+..                ..                ..                          ..
+.                 .                 @                           .
+
+x=3 y=1
+x=3 y=9
+x=1 y=5
+x=4 y=10
+x=5 y=3
+
+From the suitor's point of view, the second example looks very similar to the previous one,
+but this time the suitor would have to wait 13659 days for all snails to align on the golden line.
+
+After how many days will all the snails align on the golden line for the first time?
 
 Part III
 ...
