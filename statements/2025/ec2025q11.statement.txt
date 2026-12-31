@@ -89,7 +89,86 @@ What is the flock checksum after
 rounds?
 
 Part II
-...
+
+To ensure everything is understood, let’s review another example from the scout duck manual.
+For the given initial setup #YOUR_NOTES, find the number of rounds after which the flock is balanced.
+
+Example based on the following notes:
+
+
+9
+1
+1
+4
+9
+6
+
+For the Part I example, the flock is balanced after just
+ 11 
+rounds.
+
+
+805
+706
+179
+48
+158
+150
+232
+885
+598
+524
+423
+
+For a slightly more complex example, the columns equalise after
+ 1579 
+rounds.
+
+The simulation for some of the rounds looks as follows:
+
+
+ Round                   Birds in columns
+    0       805 706 179  48 158 150 232 885 598 524 423
+    1       804 706 179  49 157 151 232 884 598 524 424
+   10       795 706 179  58 154 154 232 875 598 524 433
+   20       785 706 179  68 154 154 232 865 598 524 443
+   30       775 706 179  78 154 154 232 855 598 524 453
+   40       765 706 179  88 154 154 232 845 598 524 463
+   50       755 706 179  98 154 154 232 835 598 524 473
+   60       745 706 179 108 154 154 232 825 598 524 483
+   70       735 706 179 118 154 154 232 815 598 524 493
+   80       725 706 179 128 154 154 232 805 598 524 503
+   90       715 706 179 138 154 154 232 795 598 524 513
+  100       706 705 179 148 154 154 232 785 598 524 523
+  200       656 655 183 184 184 184 232 685 598 573 574
+  300       606 605 208 209 209 209 232 607 607 608 608
+  400       556 555 233 233 233 234 234 607 607 608 608
+  500       506 505 253 253 253 254 254 607 607 608 608
+  600       456 455 273 273 273 274 274 607 607 608 608
+  700       406 405 293 293 293 294 294 607 607 608 608
+  800       356 355 313 313 313 314 314 607 607 608 608
+  900       331 331 331 331 331 331 331 598 598 598 597
+ 1000       345 345 345 345 345 346 346 573 573 573 572
+ 1100       359 359 359 360 360 360 360 548 548 548 547
+ 1200       373 374 374 374 374 374 374 523 523 523 522
+ 1300       388 388 388 388 388 388 389 498 498 498 497
+ 1400       402 402 402 402 403 403 403 473 473 473 472
+ 1500       416 416 417 417 417 417 417 448 448 448 447
+ 1579       428 428 428 428 428 428 428 428 428 428 428
+
+After how many rounds is the flock balanced across all columns?
 
 Part III
-...
+
+You’ve managed to join the scouts and are flying with them, following all the rules.
+Along the way, you learn that the whole switching procedure isn't just for entertainment.
+Visibility during high-altitude flights can be limited, and it's easy to accidentally miss the travel destination.
+
+The initial setup isn’t random at all, as the Grand Bytefather had told you.
+Everything is arranged so that the journey lasts exactly as long as it takes to balance the number of birds in all columns.
+Thanks to this, no matter the visibility or altitude, the flock knows when it reaches its destination.
+
+You look around the flock to count the current number of birds in each column #YOUR_NOTES.
+Luckily, you've practised simulating the whole process in Part II, so you can easily calculate the number of rounds left for the flock to be perfectly balanced.
+
+After how many rounds is the flock balanced across all columns?

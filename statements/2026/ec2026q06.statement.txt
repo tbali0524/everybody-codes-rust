@@ -34,7 +34,221 @@ different ingredients used to make NULL .
 How many different ingredients were used directly or indirectly to make NULL ?
 
 Part II
-...
+
+We carefully examined every ingredient used to make
+ NULL 
+,
+but found nothing suspicious.
+None appeared to contain even the smallest trace of dark magic.
+
+We decided to investigate the records from the opposite direction.
+This time, we examined a larger selection of the documents #YOUR_NOTES.
+Instead of checking what had been used to make
+ NULL 
+,
+we wanted to find out which other products had been made using it.
+If the contamination had already spread through the local supply chain,
+this would show us how serious the problem had become.
+
+Example based on the following notes:
+
+BRDS:FLWR,SLTT,YSTS
+FLWR:SLTT,YSTS
+SLTT:YSTS,MLKK,BTTR
+NULL:BRDS,FLWR,SLTT
+YSTS:BRDS,FLWR
+MLKK:SPCS,NULL
+HNYN:BRDS,FLWR,SLTT,YSTS
+
+The product identified as
+ MLKK 
+used
+ NULL 
+directly.
+
+The product
+ SLTT 
+used
+ MLKK 
+,
+so it used
+ NULL 
+indirectly.
+Following the records further showed that
+
+ BRDS 
+,
+ FLWR 
+,
+ YSTS 
+
+and
+ HNYN 
+also used
+ NULL 
+indirectly.
+
+The products that used
+ NULL 
+directly or indirectly were:
+
+ MLKK 
+,
+ SLTT 
+,
+ BRDS 
+,
+
+ FLWR 
+,
+ YSTS 
+and
+ HNYN 
+.
+
+There were therefore
+ 6 
+different products that used
+ NULL 
+.
+
+How many different products used
+ NULL 
+directly or indirectly?
 
 Part III
-...
+
+We still found nothing suspicious.
+The only unusual thing was that
+ NULL 
+seemed to be almost everywhere.
+However, the egg did not react to every product containing it,
+so
+ NULL 
+alone could not have been the cause of the contamination.
+
+Legolink asked why we were treating every occurrence of
+ NULL 
+as if it represented the same ingredient.
+To him, the differences were obvious.
+Some identifiers used the Old Elvish form of the letter
+ L 
+instead of
+ L 
+,
+while others used the Old Elvish form of the letter
+ U 
+instead of
+ U 
+.
+
+None of us could see any difference.
+Legolink sighed and labelled each occurrence for us as one of three different versions:
+
+ NULLv1 
+,
+ NULLv2 
+and
+ NULLv3 
+.
+
+We immediately noticed that the suspicious bread contained two different versions of
+ NULL 
+.
+Perhaps each version was harmless on its own, but combining different versions caused the dangerous effect.
+
+Using all the documents we had received #YOUR_NOTES, we decided to
+find every product that used at least two different versions of
+
+ NULL 
+, either directly or indirectly.
+
+Example based on the following notes:
+
+MEAL:BRDS,CAKE,DOUG
+BRDS:DOUG,FLWR
+CAKE:DOUG,FLWR,NULLv2,NULLv3
+DOUG:FLWR,YSTS,SLTT,NULLv1
+FLWR:BRDS,DOUG
+YSTS:SPCS
+SOUP:BRDS,CAKE,DOUG,FLWR
+
+The product
+ DOUG 
+used
+ NULLv1 
+directly.
+Following the records further showed that
+
+ BRDS 
+,
+ CAKE 
+,
+ FLWR 
+,
+
+ MEAL 
+and
+ SOUP 
+
+also used
+ NULLv1 
+indirectly.
+
+The product
+ CAKE 
+used both
+ NULLv2 
+
+and
+ NULLv3 
+directly.
+The products
+ MEAL 
+and
+ SOUP 
+
+used both of these versions indirectly through
+ CAKE 
+.
+
+In addition,
+ CAKE 
+used
+ NULLv1 
+
+indirectly through
+ DOUG 
+.
+This meant that
+ CAKE 
+,
+ MEAL 
+and
+ SOUP 
+
+each used at least two different versions of
+ NULL 
+.
+
+The products
+ DOUG 
+,
+ BRDS 
+and
+ FLWR 
+
+used only
+ NULLv1 
+, so they were safe.
+
+There were therefore
+ 3 
+different products
+that used at least two different versions of
+ NULL 
+.
+
+How many different products used at least two different versions of
+ NULL 
+, directly or indirectly?

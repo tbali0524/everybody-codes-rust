@@ -33,7 +33,95 @@ In total, 7 fluffbolts are needed to pop all the balloons.
 How many fluffbolts need to be shot to pop all the balloons?
 
 Part II
-...
+
+During grand festivals, balloons are arranged at perfectly equal intervals in the shape of a circle.
+Fluffbolts are fired in such a way that they fly perfectly through the center of this circle.
+If the fluffbolt pops the first balloon and continues flying, it can pop the balloon directly opposite it, but only if the number of balloons before the shot was even.
+Otherwise, it flies between the two balloons directly opposite without popping them.
+After each shot, the balloons are rearranged in perfectly equal intervals in a circular shape.
+
+The task still involves providing the number of fluffbolts needed to destroy all the balloons,
+however, the number of balloons is quite large, so instead of developing a full scheme,
+only a fragment is provided #YOUR_NOTES, which needs to be repeated
+ 100 
+times.
+The circle should be constructed from this resulting list of balloons.
+
+The last thing to explain is at which balloon the next fluffbolt should be shot.
+If we number each balloon on the list in sequential order, 1, 2, 3 and so on,
+then the next fluffbolt is always shot at the balloon with the lowest number.
+
+Example based on the following notes:
+
+GGBR
+
+For the sake of simplicity, let's analyse this short example, repeated only
+ 5 
+times instead of
+ 100 
+times.
+Therefore, the list of balloons to pop looks like this (with blanks between the balloons for ease of reading):
+
+ G G B R G G B R G G B R G G B R G G B R 
+
+Now let's construct the circle and simulate the shots. The circle is constructed in the clockwise direction, with the balloon with the lowest number always at the top:
+
+We can also represent this with a list of balloons after each shot:
+
+
+ Shot    Fluffbolt    Ballons After Shot
+    -                G G B R G G B R G G B R G G B R G G B R
+    1         R      G B R G G B R G G B R G G B R G G B R
+    2         G      B R G G B R G G B R G G B R G G B R
+    3         B      R G G B R G G B G G B R G G B R
+    4         R      G G B R G G B G B R G G B R
+    5         G      G B R G G B B R G G B R
+    6         B      B R G G B B R G G B R
+    7         R      R G G B B R G G B R
+    8         G      G G B B R G G B R
+    9         B      G B B R G G B R
+   10         R      B B R G G B R
+   11         G      B R G G B R
+   12         B      R G B R
+   13         R      G R
+   14         G
+
+After
+ 14 
+shots, all the balloons are popped.
+
+BBRGGRRGBBRGGBRGBBRRBRRRBGGRRRBGBGG
+
+The second example is a bit longer.
+
+If we repeat it
+ 10 
+times, we will need
+ 304 
+shots to pop all the balloons.
+
+If we repeat it
+ 50 
+times, we will need
+ 1464 
+shots to pop all the balloons.
+
+If we repeat it
+ 100 
+times, we will need
+ 2955 
+shots to pop all the balloons.
+
+How many fluffbolts need to be shot to pop all the balloons?
 
 Part III
-...
+
+The balloon game should work very well, even for events like a royal wedding, where half the world gathers in one place (of course, with children).
+The only thing I need to do is replicate the chosen sequence #YOUR_NOTES more times.
+
+I think repeating it
+ 100000 
+times should be enough,
+but it would be good to know how many fluffbolts need to be prepared for such an event, just in case.
+
+How many fluffbolts need to be shot to pop all the balloons?

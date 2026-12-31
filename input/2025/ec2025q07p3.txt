@@ -1,0 +1,35 @@
+Ny,Nyl,Nyth,Nyss,Nyrix,Hav,Gorath,Rah,Cynder,Ilmar,Draith,Aer,Shael,Nar,Agnar,Qyra,Vorax,Har,Bryth,Jar
+
+A > e,g
+a > r,t,l,v,i,e,z,s,q,u,j,g,x
+J > a
+H > a
+e > l,r,v
+y > v,t
+v > o,z,s,q,u,i,j,v,g
+N > y,a
+j > o
+R > a
+B > r
+x > z,s,q,u,i,j,v,g
+u > o,r
+I > l
+D > r
+G > o
+h > z,s,q,u,i,j,v,g
+l > o,z,s,q,u,i,j,v,g
+d > e
+q > u
+i > l,x,s,t
+o > r,v
+n > d,a
+r > g,i,a,z,s,q,u,j,v
+V > o
+C > y
+z > y,r
+g > o,v
+m > a
+S > h
+Q > y
+s > e,s,z,q,u,i,j,v,g
+t > h

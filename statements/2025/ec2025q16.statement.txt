@@ -73,7 +73,76 @@ How many blocks are needed to build a wall with a length of
 columns according to the spell?
 
 Part II
-...
+
+Of course, this isn’t the challenge I mentioned - it’s just a verification step to ensure the method of building the wall is properly understood.
+To be even more certain, this time let’s try the reverse process.
+
+I’ll give you a list of numbers again, but this time it represents the beginning of a wall #YOUR_NOTES.
+Each element of the list corresponds to the number of blocks in consecutive columns.
+Your task is to identify the spell that generated this wall fragment.
+As your final answer, calculate the product of all numbers from the spell that created the wall.
+
+Example based on the following notes:
+
+
+1,2,2,2,2,3,1,2,3,3,1,3,1,2,3,2,1,4,1,3,2,2,1,3,2,2
+
+This example represents the beginning of the wall from Part I (as a number of blocks in each column).
+You know that the spell that created this fragment was:
+ 1,2,3,5,9 
+
+Multiplying all the elements of the spell together gives the final answer:
+
+1 * 2 * 3 * 5 * 9 =
+ 270 
+.
+
+Find the spell that generated the wall fragment and calculate the product of all numbers from the spell.
 
 Part III
-...
+
+Excellent! We now know you fully understand the wall-building rules, so it's time for the actual challenge.
+
+Look at the beginning of the wall we're standing in front of.
+I can assure you that this fragment is long enough to include at least one block corresponding to each number in the spell that created it.
+
+Your goal is to find out how long the wall is (how many columns it has), knowing the builders had
+ 202520252025000 
+blocks.
+Only full columns can be built, so some blocks may be left unused by the spell.
+
+You count the number of blocks in each column you see in front of you #YOUR_NOTES, and think of ways to calculate the wall length.
+
+Example based on the following notes:
+
+
+1,2,2,2,2,3,1,2,3,3,1,3,1,2,3,2,1,4,1,3,2,2,1,3,2,2
+
+The example here is the same as in Part II, so the spell is also the same:
+ 1,2,3,5,9 
+.
+
+Here are a few examples showing how long a wall can be built with different numbers of available blocks:
+
+
+          blocks     the length of the wall
+               1                          1
+              10                          5
+             100                         47
+            1000                        467
+           10000                       4664
+          100000                      46633
+         1000000                     466322
+        10000000                    4663213
+       100000000                   46632125
+      1000000000                  466321244
+     10000000000                 4663212435
+    100000000000                46632124353
+   1000000000000               466321243524
+  10000000000000              4663212435233
+ 100000000000000             46632124352332
+ 202520252025000             94439495762954 
+
+How long is the wall (in columns) if the spell had
+ 202520252025000 
+blocks to use?

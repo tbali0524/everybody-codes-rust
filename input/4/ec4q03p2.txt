@@ -1,0 +1,4 @@
+width=512
+height=512
+horizontal-offsets=00000111111
+vertical-offsets=1000011110001

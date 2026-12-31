@@ -37,7 +37,100 @@ Multiplying these two numbers gives the degree of similarity: 23 * 18 =
 Find the child's scale and calculate its degree of similarity.
 
 Part II
-...
+
+Thaddeus confirms your answer, so it seems you understand the rules of DNA inheritance.
+The next section of the study involves organising the list of one hundred dragonduck scales #YOUR_NOTES.
+Thaddeus is still uncertain about their potential linkage.
+He is sure, however, that DNA ensures each child matches only one pair of parents.
+
+To help the nerdmaster with his research, find all the connections between the children and parents on the given list and calculate the sum of all the degrees of similarity found.
+
+Example based on the following notes:
+
+
+1:GCAGGCGAGTATGATACCCGGCTAGCCACCCC
+2:TCTCGCGAGGATATTACTGGGCCAGACCCCCC
+3:GGTGGAACATTCGAAAGTTGCATAGGGTGGTG
+4:GCTCGCGAGTATATTACCGAACCAGCCCCTCA
+5:GCAGCTTAGTATGACCGCCAAATCGCGACTCA
+6:AGTGGAACCTTGGATAGTCTCATATAGCGGCA
+7:GGCGTAATAATCGGATGCTGCAGAGGCTGCTG
+
+On the sample list, you can find three children along with their parents.
+
+The scale marked with the number 3 can be matched with the scales of parents 6 and 7, with a degree of similarity equal to
+21 * 22 =
+ 462 
+.
+
+Scales marked with numbers 1 and 4 can be matched to the scales of parents 2 and 5,with similarity scores of
+21 * 19 =
+ 399 
+, and 24 * 16 =
+ 384 
+.
+
+Based on this, you can even develop a family trees for these dragonducks:
+
+The sum of all similarity degrees is equal to: 462 + 399 + 384 =
+ 1245 
+.
+
+What is the sum of the degrees of similarity of all the children found on the list?
 
 Part III
-...
+
+Nerdmaster can't contain his joy at how quickly you are able to find all the connections.
+It will save him many days of tedious searching.
+The final stage of research that Thaddeus planned is an even longer list of scales.
+
+Analyse all the connections between the dragonducks in this list and construct their family trees.
+A single family includes all dragonducks linked by any chain of connections.
+As a result, a single egg may unite two great houses into a single family.
+Since dragonducks live for centuries, children may have parents from entirely different generations.
+Moreover, even siblings can lay eggs, so there are no limits to how the family lines may intertwine.
+
+Once you've discovered all the links, you need to find the biggest family and calculate the sum of all the dragonducks' scale numbers from that family.
+
+Example based on the following notes:
+
+
+1:GCAGGCGAGTATGATACCCGGCTAGCCACCCC
+2:TCTCGCGAGGATATTACTGGGCCAGACCCCCC
+3:GGTGGAACATTCGAAAGTTGCATAGGGTGGTG
+4:GCTCGCGAGTATATTACCGAACCAGCCCCTCA
+5:GCAGCTTAGTATGACCGCCAAATCGCGACTCA
+6:AGTGGAACCTTGGATAGTCTCATATAGCGGCA
+7:GGCGTAATAATCGGATGCTGCAGAGGCTGCTG
+
+For the same example as in Part II, we get two families:
+
+The first family consists of
+ 3 
+members, parents 6 and 7, and their child number 3.
+
+The second family consists of
+ 4 
+members, parents 2 and 5, and their children numbered 1 and 4.
+
+The second family has more members and the sum of their scale numbers is:
+
+1 + 2 + 4 + 5 =
+ 12 
+.
+
+
+1:GCAGGCGAGTATGATACCCGGCTAGCCACCCC
+2:TCTCGCGAGGATATTACTGGGCCAGACCCCCC
+3:GGTGGAACATTCGAAAGTTGCATAGGGTGGTG
+4:GCTCGCGAGTATATTACCGAACCAGCCCCTCA
+5:GCAGCTTAGTATGACCGCCAAATCGCGACTCA
+6:AGTGGAACCTTGGATAGTCTCATATAGCGGCA
+7:GGCGTAATAATCGGATGCTGCAGAGGCTGCTG
+8:GGCGTAAAGTATGGATGCTGGCTAGGCACCCG
+
+The second example is almost identical, but the child marked with scale 8 connected all dragonducks from this list to one family with a total scale sum of
+ 36 
+.
+
+Find the largest family and calculate the sum of the scale numbers of all members in this family.

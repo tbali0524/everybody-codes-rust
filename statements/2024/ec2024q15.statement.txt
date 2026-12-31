@@ -37,7 +37,30 @@ Therefore, the total distance is: 13 + 13 = 26 steps, which is also the shortest
 What is the minimum number of steps required to collect the herb and then return to the starting point?
 
 Part II
-...
+The second round is very similar to the first one.
+The only changes are the map itself and the presence of a lake, marked with the symbol ~,
+that you cannot enter because your armour would get rusty, significantly slowing your movement.
+Additionally, the number of herb types you need to collect has increased, but it is still required to collect only one plant of each kind.
+Example based on the following notes:
+##########.##########
+#...................#
+#.###.##.###.##.#.#.#
+#..A#.#..~~~....#A#.#
+#.#...#.~~~~~...#.#.#
+#.#.#.#.~~~~~.#.#.#.#
+#...#.#.B~~~B.#.#...#
+#...#....BBB..#....##
+#C............#....C#
+#####################
+In the example map above, there are three different types of herbs: A, B, and C.
+The shortest path to collect at least one plant of each kind takes 38 steps:
+- 12 steps to reach the A on the left side,
+- 7 more steps to move to the C in the left corner,
+- 9 more steps to move to the first B from the left,
+- and 10 more steps to return to the entry point.
+What is the minimum number of steps required to collect at least one plant of each type of herb on your map and then return to the starting point?
 
 Part III
-...
+The final round of the competition seems to be the same as it was in the previous two rounds.
+All the rules remain unchanged. The map is slightly larger, the number of herbs to collect has increased again, but some areas seem familiar, so it should go smoothly... right?
+What is the minimum number of steps required to collect at least one plant of each type of herb on your map and then return to the starting point?

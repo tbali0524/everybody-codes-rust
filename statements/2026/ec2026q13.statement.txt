@@ -56,7 +56,90 @@ Notice that hands 1 and 3 end in the same position, and this does count as a mee
 What value should be set on the portal's calibration dial?
 
 Part II
-...
+
+The portal opened, but instead of taking me out of the abyss, it led me into another dark chamber
+filled with even more portals.
+My new powers immediately told me which one to choose next, so I followed that intuition
+deeper into the maze.
+Portal after portal, chamber after chamber, the path seemed to go on forever.
+No wonder the Abyss of Unmarked Recursion was so difficult to escape.
+I could have sworn that I passed some of the same places more than once,
+but I assumed that was simply part of the recursive trap built into this place.
+
+Every portal on my route used the same clock mechanism as before,
+and each had to be calibrated before I could continue.
+Fortunately, the rules had not changed:
+the calibration value was still the number of signals the clock would send
+from its current state until all three hands stopped.
+
+I copied the markings from every portal I had to pass #YOUR_NOTES.
+Each clock was described in exactly the same format as before,
+with an empty line separating one clock from the next.
+
+There were quite a few portals this time, and some of their hands would keep moving much longer.
+I needed to determine the calibration value for every clock on my route.
+
+Example based on the following notes:
+
+hands 6:8:12
+direction CW:CCW:CW
+current 2:4:8
+move 9:7:4
+
+hands 6:8:12
+direction CW:CCW:CW
+current 1:2:2
+move 10:12:15
+
+hands 6:8:12
+direction CW:CCW:CW
+current 1:2:2
+move 10:12:20
+
+These are three portal clocks from Part I.
+
+Their calibration values are
+ 5 
+,
+ 7 
+and
+ 9 
+.
+
+The sum is therefore:
+
+5 + 7 + 9 =
+ 21 
+
+For easier debugging of this rather complicated task,
+one more example is available  here.
+
+The  results file contains the calibration value for each clock,
+as well as their total sum.
+
+What is the sum of the calibration values for all the portal clocks?
 
 Part III
-...
+
+Eventually, the clocks became much more difficult to calibrate.
+Some of their hands were set to keep moving for an enormous number of seconds.
+Strangely, that only made me more confident.
+If the traps were becoming harder, I had to be heading in the right direction!
+
+Fortunately, nothing about the clocks themselves had changed.
+Each portal still used exactly the same mechanism, and its calibration value was still
+the number of signals the clock would send from its current state until all three hands stopped.
+
+I copied the markings from all the remaining portal clocks #YOUR_NOTES.
+Once again, I needed to determine the calibration value for every clock on my route.
+By then, I had enough working examples to find a faster way to do the counting.
+
+Example based on the following notes:
+
+For easier debugging of this rather complicated task,
+the example is available  here.
+
+The  results file contains the calibration value for each clock,
+as well as their total sum.
+
+What is the sum of the calibration values for all the portal clocks?

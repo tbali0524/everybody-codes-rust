@@ -1,6 +1,4 @@
 //! [ec](https://everybody.codes/event/2025/quests/1)
-//!
-//! @todo: solve
 
 use crate::ec::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
@@ -8,16 +6,14 @@ pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
         year: 2025,
         day: 1,
-        title: "...",
-        solution: ("0", "0", "0"),
-        example_solutions: vec![("0", "0", "0")],
-        solve_method: SolveMethod::NotSolved,
+        title: "Whispers in the Shell",
+        solution: ("Brivzyph", "Brylnor", "Zaradir"),
+        example_solutions: vec![("Fyrryn", "Elarzris", "Drakzyph")],
+        solve_method: SolveMethod::AISolved,
     }
 }
 
 pub fn solve(input: PuzzleInput, part: usize) -> PuzzleResult {
-    // ---------- Check and Parse input
-    // ---------- Part 1+2+3
     match part {
         1 => solve_part1(input),
         2 => solve_part2(input),
@@ -26,19 +22,73 @@ pub fn solve(input: PuzzleInput, part: usize) -> PuzzleResult {
     }
 }
 
-fn solve_part1(_input: PuzzleInput) -> PuzzleResult {
-    let ans = 0;
-    Ok(ans.to_string())
+fn solve_part1(input: PuzzleInput) -> PuzzleResult {
+    if input.len() < 3 || input[1].trim() != "" {
+        return Err("invalid input".into());
+    }
+    let names: Vec<&str> = input[0].split(',').collect();
+    if names.is_empty() || names.iter().any(|s| s.is_empty()) {
+        return Err("invalid names".into());
+    }
+    let mut pos = 0usize;
+    for instr in input[2].split(',') {
+        let dir = instr.chars().next().ok_or("empty instruction")?;
+        let steps: usize = instr[1..].parse().map_err(|_| "invalid step count")?;
+        match dir {
+            'R' => {
+                pos = (pos + steps).min(names.len() - 1);
+            }
+            'L' => {
+                pos = pos.saturating_sub(steps);
+            }
+            _ => return Err("invalid direction".into()),
+        }
+    }
+    Ok(names[pos].to_string())
 }
 
-fn solve_part2(_input: PuzzleInput) -> PuzzleResult {
-    let ans = 0;
-    Ok(ans.to_string())
+fn solve_part2(input: PuzzleInput) -> PuzzleResult {
+    if input.len() < 3 || input[1].trim() != "" {
+        return Err("invalid input".into());
+    }
+    let names: Vec<&str> = input[0].split(',').collect();
+    if names.is_empty() || names.iter().any(|s| s.is_empty()) {
+        return Err("invalid names".into());
+    }
+    let n = names.len() as i64;
+    let mut pos = 0i64;
+    for instr in input[2].split(',') {
+        let dir = instr.chars().next().ok_or("empty instruction")?;
+        let steps: i64 = instr[1..].parse().map_err(|_| "invalid step count")?;
+        match dir {
+            'R' => pos = (pos + steps).rem_euclid(n),
+            'L' => pos = (pos - steps).rem_euclid(n),
+            _ => return Err("invalid direction".into()),
+        }
+    }
+    Ok(names[pos as usize].to_string())
 }
 
-fn solve_part3(_input: PuzzleInput) -> PuzzleResult {
-    let ans = 0;
-    Ok(ans.to_string())
+fn solve_part3(input: PuzzleInput) -> PuzzleResult {
+    if input.len() < 3 || input[1].trim() != "" {
+        return Err("invalid input".into());
+    }
+    let mut names: Vec<&str> = input[0].split(',').collect();
+    if names.is_empty() || names.iter().any(|s| s.is_empty()) {
+        return Err("invalid names".into());
+    }
+    let n = names.len() as i64;
+    for instr in input[2].split(',') {
+        let dir = instr.chars().next().ok_or("empty instruction")?;
+        let steps: i64 = instr[1..].parse().map_err(|_| "invalid step count")?;
+        let target = match dir {
+            'R' => steps.rem_euclid(n),
+            'L' => (-steps).rem_euclid(n),
+            _ => return Err("invalid direction".into()),
+        };
+        names.swap(0, target as usize);
+    }
+    Ok(names[0].to_string())
 }
 
 // ------------------------------------------------------------
@@ -48,7 +98,6 @@ mod tests {
     use crate::ec::runner::tests::*;
 
     #[test]
-    #[ignore]
     fn example1() {
         test_case(metadata, solve, 1);
     }
@@ -60,8 +109,7 @@ mod tests {
     }
 
     #[test]
-    #[ignore]
     fn invalid() {
-        test_invalid_msg(&["a"], solve, "...");
+        test_invalid_msg(&["a"], solve, "invalid input");
     }
 }

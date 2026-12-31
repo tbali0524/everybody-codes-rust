@@ -37,7 +37,102 @@ bindings in total:
 How many bindings need to be made to repair the portal?
 
 Part II
-...
+
+I stepped through the portal and found myself in another chamber filled with similar portals.
+The earlier windows had shown entire planets. Here, each window seemed to lead to a specific place in the world.
+I quickly found the one showing Nulldor. I was finally getting close.
+
+This portal was much larger than the last, and its glass had shattered into far more pieces #YOUR_NOTES.
+Binding every edge, as I had done before, would have used far too much magic.
+After studying the working portals, I realised that each piece only needed to connect to the frame, either directly or through other pieces.
+I could choose which connections to make, with one important constraint.
+Whenever I joined two pieces, I had to close the crack along the entire seam by placing one binding along every pixel edge they shared.
+The same rule applied when I attached a piece to the frame. I had to place one binding along every pixel edge where the piece touched the frame.
+
+I had to decide which pieces to join and which to attach to the frame so that the whole window held together with as few bindings as possible.
+
+Examples based on the following notes:
+
+AAAEEEFFFF
+AADDDDDGFF
+BACDDIGGFF
+BABBIIIGGH
+BBBBIIIIHH
+
+The green lines show how to connect every piece to the frame with the minimum of
+ 12 
+bindings:
+
+IIIIIILOHHHHHHHHGGGGGQSRRRRKKK
+IIIIIILOOHHHHHHGGXGGGQSRRRRKKK
+PPPPILLLOOOODDHBGGGGGQSSRRRKKK
+PPZPLLLLFFOODDBBBBGGQQQSSRKKKK
+PPPPLLLLFFFONDDDBBMGGQQSSKKJJJ
+PPPCCCCCCFFONNDDMMMGQQQSSSKJJJ
+PCCCCCCCCFFNNDDDDMAAQQQSSSKKJJ
+PPCCECCCFFNNNNDADMAATQTTSSSJJJ
+PPEEEEECCFFNNAAAMMATTTTTSTSSSJ
+PPEEEEEEEFFNNNAAAAAATTTTTTSSJJ
+
+For this larger window, the minimum is
+ 63 
+bindings.
+The illustration below shows several groups of connected pieces, each attached to the frame through a single piece.
+
+What is the minimum number of bindings needed to connect every piece of glass to the frame, either directly or through other pieces?
 
 Part III
-...
+
+I stepped through the next portal and found myself in yet another chamber.
+I was starting to wonder how many of these rooms there were when one of the windows caught my eye.
+I could see the rest of my team on the other side!
+Frodoff lay unconscious, but everyone else seemed to be all right.
+I recognised the place. They were inside Nulldor's sulphur mines.
+We had made it. I just had to get through one last portal.
+The glass in this portal was shattered too #YOUR_NOTES.
+Every piece still had to connect to the frame, either directly or through other pieces.
+
+To my relief, I found two charges of a powerful binding spell beside the portal.
+I could use each charge on a piece of my choice, and it would place one binding along every pixel edge that piece shared with a neighbour or the frame.
+
+For any connection I made myself, I still had to bind the entire seam, whether I was joining two pieces or attaching a piece to the frame.
+I had to choose where to use the charges so I could finish the repair with as few additional bindings as possible.
+
+Examples based on the following notes:
+
+AAAEEEFFFF
+AADDDDDGFF
+BACDDIGGFF
+BABBIIIGGH
+BBBBIIIIHH
+
+Using the charges on pieces
+ A 
+and
+ G 
+connects every piece to the frame.
+The repair therefore requires
+ 0 
+additional bindings.
+
+IIIIIILOHHHHHHHHGGGGGQSRRRRKKK
+IIIIIILOOHHHHHHGGXGGGQSRRRRKKK
+PPPPILLLOOOODDHBGGGGGQSSRRRKKK
+PPZPLLLLFFOODDBBBBGGQQQSSRKKKK
+PPPPLLLLFFFONDDDBBMGGQQSSKKJJJ
+PPPCCCCCCFFONNDDMMMGQQQSSSKJJJ
+PCCCCCCCCFFNNDDDDMAAQQQSSSKKJJ
+PPCCECCCFFNNNNDADMAATQTTSSSJJJ
+PPEEEEECCFFNNAAAMMATTTTTSTSSSJ
+PPEEEEEEEFFNNNAAAAAATTTTTTSSJJ
+
+For this larger window, the minimum is
+ 21 
+additional bindings.
+The illustration shows how to achieve that minimum by using the charges on pieces
+ P 
+and
+ S 
+.
+
+What is the minimum number of additional bindings needed to connect every piece of glass to the frame if you can choose which two pieces receive the charges?

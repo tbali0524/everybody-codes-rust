@@ -47,7 +47,155 @@ The quality of the sword in this example is equal to
 What is the quality of the sword currently being recorded by the armourer?
 
 Part II
-...
+
+You provide the correct quality value immediately after the armourer finishes writing down the last digit on the list, which leaves him stunned.
+You explain that you came to help him with his work on the captain's orders.
+The armourer is delighted and states that, with your skills, the task will definitely go much faster.
+
+You receive a list of swords designated for the best squires as a reward for their service #YOUR_NOTES.
+The armourer must check how much their qualities differ by finding the best and the weakest sword and calculating the difference between them.
+
+You glance at the list and see how the written numbers arrange themselves into fishbones, which begin to glow with a faint light visible only to you.
+
+Example based on the following notes:
+
+1:2,4,1,1,8,2,7,9,8,6
+2:7,9,9,3,8,3,8,8,6,8
+3:4,7,6,9,1,8,3,7,2,2
+4:6,4,2,1,7,4,5,5,5,8
+5:2,9,3,8,3,9,5,2,1,4
+6:2,4,9,6,7,4,1,7,6,8
+7:2,3,7,6,2,2,4,1,4,2
+8:5,1,5,6,8,3,1,8,3,9
+9:5,7,7,3,7,2,3,8,6,7
+10:4,1,9,3,8,5,4,3,5,5
+
+The qualities of the swords, assigned to their identifiers, are as follows:
+
+1:  21296
+2:  79388
+3:  46822
+4:  62555
+5:   2335
+6:   2977
+7:  27222
+8:   5513
+9:   5776
+10: 43535 
+
+The weakest sword in this example has a quality rating of
+ 2335 
+, and the best one,
+ 79388 
+.
+The difference between these qualities equals 79388 - 2335 =
+ 77053 
+.
+
+What is the quality difference between the best and the weakest sword on the given list?
 
 Part III
-...
+
+Without delay, you provide the result and point out the best and weakest sword to the armourer so he can verify it himself.
+It looks like you are correct, so the knight hands you another, slightly longer list of swords #YOUR_NOTES.
+
+This is a list of all the swords intended for knights.
+The swords should be sorted from the best to the weakest, but unfortunately, they got mixed up during transport.
+However, a checksum of the sorted swords is included in the package, so after restoring the correct order, it will be possible to verify if nothing got lost.
+
+The rules determining which of the two swords is better are as follows:
+
+If two swords have different qualities, a higher quality score means a better sword.
+
+If the quality of both swords is the same, the numbers resulting from the subsequent levels of the fishbone should be compared, starting from the top.
+A higher score on the first level, which differs between swords, indicates a better sword.
+
+If the above conditions are not met, the sword with the higher identifier is considered better.
+
+Example sword,
+ 1:5,3,7,8,1,10,9,5,7,8 
+, has 4 levels, one for each segment of the spine.
+The number at each level is obtained by concatenating all the digits at that level from left to right.
+
+            level     number
+ 3-5-7        1          357
+   |
+ 1-8-10       2         1810
+   |
+ 5-9          3           59
+   |
+   7-8        4           78
+
+Second example sword:
+
+ 2:5,3,7,8,1,10,9,4,7,9 
+
+has the same quality (5897), so to determine which one is better, you need to find the first differing level starting from the top.
+
+            level     number
+ 3-5-7        1          357
+   |
+ 1-8-10       2         1810
+   |
+ 4-9          3           49
+   |
+   7-9        4           79
+
+The numbers on the first two levels are the same in both swords.
+At the third level, the second sword achieved a score of 49, while the first achieved 59, so the first sword is better than the second.
+
+Sort all the swords from the best to the weakest and provide the resulting checksum.
+To calculate the checksum, you need to multiply the sword identifiers by their position on the sorted list, starting from 1, and sum the resulting values.
+
+Example based on the following notes:
+
+1:7,1,9,1,6,9,8,3,7,2
+2:6,1,9,2,9,8,8,4,3,1
+3:7,1,9,1,6,9,8,3,8,3
+4:6,1,9,2,8,8,8,4,3,1
+5:7,1,9,1,6,9,8,3,7,3
+6:6,1,9,2,8,8,8,4,3,5
+7:3,7,2,2,7,4,4,6,3,1
+8:3,7,2,2,7,4,4,6,3,7
+9:3,7,2,2,7,4,1,6,3,7
+
+The constructed fishbones for this sample list look as follows:
+
+ id: 1   id: 2   id: 3   id: 4   id: 5   id: 6   id: 7   id: 8   id: 9 
+
+ 1-7-9   1-6-9   1-7-9   1-6-9   1-7-9   1-6-9   2-3-7   2-3-7   2-3-7
+   |       |       |       |       |       |       |       |       |
+   1-6   1-2-9     1-6   1-2-8     1-6     2-8   1-2-7     2-7   1-2-7
+   |       |       |       |       |       |       |       |       |
+ 8-9     4-8     8-9     4-8     8-9     4-8     3-4-6   3-4-6   3-4-6
+   |       |       |       |       |       |       |       |       |
+ 2-3-7   3-8       3-8   3-8       3-7   3-8       4       4-7     7
+                   |               |       |
+                   3               3       5
+
+After sorting the list according to the rules presented by the armourer, you get the following order:
+
+ id: 3   id: 5   id: 6   id: 1   id: 2   id: 4   id: 9   id: 7   id: 8 
+
+ 1-7-9   1-7-9   1-6-9   1-7-9   1-6-9   1-6-9   2-3-7   2-3-7   2-3-7
+   |       |       |       |       |       |       |       |       |
+   1-6     1-6     2-8     1-6   1-2-9   1-2-8   1-2-7   1-2-7     2-7
+   |       |       |       |       |       |       |       |       |
+ 8-9     8-9     4-8     8-9     4-8     4-8     3-4-6   3-4-6   3-4-6
+   |       |       |       |       |       |       |       |       |
+   3-8     3-7   3-8     2-3-7   3-8     3-8       7       4       4-7
+   |       |       |
+   3       3       5
+
+Thereafter, we can calculate the checksum by multiplying the identifiers by their position on the list:
+1 * 3 + 2 * 5 + 3 * 6 + 4 * 1 + 5 * 2 + 6 * 4 + 7 * 9 + 8 * 7 + 9 * 8 =
+ 260 
+
+1:7,1,9,1,6,9,8,3,7,2
+2:7,1,9,1,6,9,8,3,7,2
+
+In this short example, the two swords are identical, so you have to compare their identifiers.
+A higher identifier is considered better, so the checksum is: 1 * 2 + 2 * 1 =
+ 4 
+
+Sort the swords from the best to the weakest. What is the checksum of the sorted list?

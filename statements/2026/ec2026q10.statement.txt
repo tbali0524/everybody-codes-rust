@@ -207,7 +207,185 @@ The total number of collisions was:
 How many collisions occurred during the 10 rounds?
 
 Part II
-...
+
+Eventually, the Nullghosts in the first chamber faded away completely,
+and we were able to move on.
+Unfortunately, another group guarded the next chamber.
+
+Legolink studied them for a moment.
+Thanks to his exceptionally sharp elven eyesight, he could estimate how many collisions each Nullghost could withstand before disappearing.
+His estimate was surprisingly precise:
+each of them would disappear after exactly
+ 10000 
+collisions.
+
+All the movement and collision rules from Part I remained exactly the same.
+Every Nullghost started with zero collisions.
+Each collision with a wall, and each collision with another Nullghost,
+brought that particular Nullghost one step closer to disappearing.
+When several Nullghosts shared a space, each of them lost exactly one from its own remaining collision allowance,
+regardless of how many others were there; the collision was not counted once for every pair.
+
+A Nullghost disappeared immediately after its 10000th collision.
+This was important when it collided with a wall:
+if that wall collision made it disappear, it was already gone when collisions between Nullghosts
+were checked at the end of the round.
+
+We mapped this new chamber #YOUR_NOTES and discovered that a large pillar stood in its centre.
+Fortunately, colliding with the pillar worked exactly like colliding with any other wall.
+We needed to determine the round in which the last Nullghost disappeared.
+
+Example based on the following notes:
+
+###########
+#####.#####
+###.....###
+##.......##
+##.>>....v#
+##...v...##
+##.......##
+###.....###
+#####.#####
+###########
+
+This example uses the same chamber as in the Part I example, without the pillar in its centre.
+
+To keep this example reasonably short, suppose these Nullghosts could survive only
+
+ 10 
+collisions instead of
+ 10000 
+.
+All other rules remained unchanged.
+
+The first Nullghost disappeared in round
+ 15 
+.
+Two more disappeared together in round
+ 23 
+,
+while the others survived for different lengths of time:
+
+Round:                  15   23   24   27   29   48   53
+Nullghosts remaining:    7    5    4    3    2    1    0
+
+A complete round-by-round record of their movement can be found
+in this log.
+It includes the position, direction and remaining number of collisions
+for every Nullghost after each round.
+
+The final Nullghost survived until round
+ 53 
+.
+
+With the actual limit of
+ 10000 
+collisions, the number of Nullghosts remaining changes as follows:
+
+Round:                10010  10012  10025  10045  33299  33349  49977  50000
+Nullghosts remaining:     7      6      5      4      3      2      1      0
+
+The last Nullghost disappears in round
+ 50000 
+.
+
+In which round did the last Nullghost disappear?
 
 Part III
-...
+
+We continued deeper into the caves and soon reached another chamber.
+Unfortunately, it was guarded as well.
+
+These Nullghosts looked very different from the ones we had seen before.
+They were much brighter, sharper and far more solid.
+Even without Legolink's eyesight, it was obvious that waiting for them to disappear would take considerably longer.
+
+Legolink watched them carefully and estimated how many collisions they could survive.
+After a while, he gave us a rather discouraging number:
+each Nullghost would disappear only after exactly
+ 1000000000000 
+collisions.
+
+Still, we already knew how these creatures behaved.
+All the movement, wall collision and Nullghost collision rules from Part II remained exactly the same.
+Only their resistance to collisions had changed.
+
+We mapped the chamber #YOUR_NOTES and began analysing it in the same way as before.
+
+Example based on the following notes:
+
+#######################
+###########.###########
+#######.^>.^..v^>>^^.>v..^.####
+###.................###
+###.................###
+##.......##
+##...v....>....v.v.#
+##.......#####.......##
+##........###........##
+##...................##
+##...................##
+###.................###
+###.................###
+####...............####
+#####.............#####
+#######....v....#######
+###########.###########
+#######################
+
+There are
+ 36 
+Nullghosts in this chamber.
+Each of them can survive exactly
+ 1000000000000 
+collisions.
+
+Following the same rules as in Part II, the number of Nullghosts remaining changes as follows:
+
+Round                Nullghosts 
+666666666760                 35
+666666666796                 34
+999999999994                 33
+1000000000000                29
+1000000000033                28
+1000000000052                27
+1000000000059                26
+1000000000060                25
+1000000000063                24
+1000000000065                23
+1000000000067                22
+1000000000070                20
+1000000000076                19
+1000000000085                17
+1000000000090                16
+1000000000096                15
+1000000000098                14
+1000000000129                13
+1000000000236                11
+1444444444455                10
+1444444444564                 9
+1571428573720                 8
+1716049383661                 7
+1740740741644                 6
+1740740741811                 5
+1833333335427                 4
+2208137718009                 3
+5381126880052                 2
+11286225837575                1
+13314695352588                0
+
+Sometimes several Nullghosts disappeared during the same round.
+For example, four of them disappeared in round
+ 1000000000000 
+,
+reducing their number from
+ 33 
+to
+ 29 
+.
+
+The last Nullghost finally disappeared in round
+ 13314695352588 
+.
+
+In which round did the last Nullghost disappear?

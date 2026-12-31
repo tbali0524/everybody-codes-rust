@@ -2,7 +2,7 @@
 
 ![rust v1.101](https://shields.io/badge/rust-1.101-blue?logo=rust)
 ![build](https://img.shields.io/github/actions/workflow/status/tbali0524/everybody-codes-rust/qa.yml)
-![progress](https://img.shields.io/badge/progress%20⭐-39-yellow)
+![progress](https://img.shields.io/badge/progress%20⭐-216-green)
 ![license](https://img.shields.io/github/license/tbali0524/everybody-codes-rust)
 
 * [EC website](https://everybody.codes/)
@@ -10,7 +10,7 @@
 * [Results and running times](results.md)
 * [This repo on GitHub](https://github.com/tbali0524/everybody-codes-rust)
 
-This repo contains EC solutions in Rust (manual and AI-generated), and a simple CLI runner.
+This repo contains EC solutions in Rust (some manual, most AI-generated), and a simple CLI runner.
 
 ## Usage
 

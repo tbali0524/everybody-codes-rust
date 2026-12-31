@@ -41,7 +41,151 @@ Uraketh is not in line with the rule k > f,r . After the letter k , the letter e
 Which name from the list can be created while following the rules?
 
 Part II
-...
+
+Veronica notes the word "instant" on the side of the page and flips the sheet, revealing the next part of the experiment.
+The rules are the same as in the first part, with just one difference, that there is more than one name that meets the given criteria, and you have to find them all.
+
+Each name on the list has an index number: 1, 2, 3, etc.
+As an answer, you must provide the sum of all indices of names that meet the rules.
+
+Example based on the following notes:
+
+
+Xanverax,Khargyth,Nexzeth,Helther,Braerex,Tirgryph,Kharverax
+
+r > v,e,a,g,y
+a > e,v,x,r
+e > r,x,v,t
+h > a,e,v
+g > r,y
+y > p,t
+i > v,r
+K > h
+v > e
+B > r
+t > h
+N > e
+p > h
+H > e
+l > t
+z > e
+X > a
+n > v
+x > z
+T > i
+
+Below is an indexed list of names, along with information on whether each name meets the rules or not.
+
+Xanverax - does not meet the rules. Contains an illegal sequence
+ an 
+.
+
+Khargyth - meets the rules.
+
+Nexzeth - meets the rules.
+
+Helther - does not meet the rules. Contains an illegal sequence
+ el 
+.
+
+Braerex - meets the rules.
+
+Tirgryph - meets the rules.
+
+Kharverax - meets the rules.
+
+After summing all indices of the names that meet the rules, you get:
+2 + 3 + 5 + 6 + 7 =
+ 23 
+
+Find all the names that comply with the rules and calculate the sum of their indices.
 
 Part III
-...
+
+Veronica once again enthusiastically writes down the word "instant" and turns the page.
+This time, instead of a list of names, you see a list of name prefixes and a list of new rules #YOUR_NOTES.
+Your task is to find all possible unique names that begin with these prefixes and follow the rules.
+
+Each name must have at least 7 and at most 11 letters.
+
+Someone announces that the break is about to end, so Veronica suggests finishing the experiment later, but seeing the result of this puzzle in your mind, you smile and say that it's not necessary.
+Then you write down a quite big number on the task card and the word 'instant :)' next to your result.
+
+Example based on the following notes:
+
+
+Xaryt
+
+X > a,o
+a > r,t
+r > y,e,a
+h > a,e,v
+t > h
+v > e
+y > p,t
+
+For this example prefix and rules, there are
+ 25 
+unique names that can be created:
+
+
+Xarytha
+Xarythe
+Xarythv
+Xarythar
+Xarythat
+Xarythve
+Xarythary
+Xarythare
+Xarythara
+Xarythath
+Xarytharyp
+Xarytharyt
+Xarytharar
+Xarytharat
+Xarythatha
+Xarythathe
+Xarythathv
+Xarytharyth
+Xarytharary
+Xarytharare
+Xarytharara
+Xarytharath
+Xarythathar
+Xarythathat
+Xarythathve
+
+
+Khara,Xaryt,Noxer,Kharax
+
+r > v,e,a,g,y
+a > e,v,x,r,g
+e > r,x,v,t
+h > a,e,v
+g > r,y
+y > p,t
+i > v,r
+K > h
+v > e
+B > r
+t > h
+N > e
+p > h
+H > e
+l > t
+z > e
+X > a
+n > v
+x > z
+T > i
+
+For this slightly bigger example, there are
+ 1154 
+unique names that can be created.
+Note that
+ Noxer 
+prefix is not compatible with the rule
+ N > e 
+so this prefix is skipped.
+
+How many unique names can be created based on the given prefixes and rules?

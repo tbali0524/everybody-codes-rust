@@ -35,7 +35,120 @@ Green has the highest value in scales 2456 and 6710 , so the answer for this exa
 What is the sum of the identifiers of the scales where green is the dominant colour?
 
 Part II
-...
+
+In no time, you find the required scales, which brings a familiar smile of admiration to Veronica’s face.
+Without any delay, you begin the next part of the analysis.
+
+Besides colour, each scale also has a level of shine.
+It is encoded in the same way as the colour components, but using the letters
+ Ss 
+.
+The new list for analysis includes the shine component as the last attribute, placed just after the blue component.
+Veronica asks you to find the scales of individuals with the highest level of shine,
+and among them choose the darkest one (the one with the lowest total sum of colour components).
+
+Example based on the following notes:
+
+2456:rrrrrr ggGgGG bbbbBB sSsSsS
+7689:rrRrrr ggGggg bbbBBB ssSSss
+3145:rrRrRr gggGgg bbbbBB sSsSsS
+6710:rrrRRr ggGGGg bbBBbB ssSSss
+
+After converting the components, we get the following values:
+
+
+2456:   rrrrrr:  0   ggGgGG: 11   bbbbBB:  3   sSsSsS: 21 
+7689:   rrRrrr:  8   ggGggg:  8   bbbBBB:  7   ssSSss: 12
+3145:   rrRrRr: 10   gggGgg:  4   bbbbBB:  3   sSsSsS: 21
+6710:   rrrRRr:  6   ggGGGg: 14   bbBBbB: 13   ssSSss: 12
+
+The scales with identifiers
+ 2456 
+and
+ 3145 
+have the highest shine.
+
+The scale
+ 2456 
+has a colour sum of 0 + 11 + 3 = 14, while
+ 3145 
+has a colour sum of 10 + 4 + 3 = 17.
+
+The darkest scale among the most shiny ones is therefore
+ 2456 
+.
+
+What is the identifier of the darkest scale among the most shiny ones?
 
 Part III
-...
+
+After finding the required scale, only the final and most time-consuming part of the analysis remains.
+
+For the next stage of the research, you must find the largest group of similar scales, based on colour and shine.
+For this reason, the entire collection of scales must be grouped by their dominant colour and their shine.
+This will create six possible groups of scales:
+red matte, red shiny, green matte, green shiny, blue matte, and blue shiny.
+
+A scale is considered matte if its shine value is
+ 30 
+or lower, and shiny if this value is
+ 33 
+or higher.
+
+For the remaining values, it is difficult to decide whether the scale is shiny or not, so such scales should be ignored during grouping.
+Similarly, if it is not possible to determine a dominant colour (one that has a higher value than the others),
+that scale should also be ignored.
+
+Find the largest group and give the sum of the identifiers of all scales in that group.
+
+Example based on the following notes:
+
+15437:rRrrRR gGGGGG BBBBBB sSSSSS
+94682:RrRrrR gGGggG bBBBBB ssSSSs
+56513:RRRrrr ggGGgG bbbBbb ssSsSS
+76346:rRRrrR GGgggg bbbBBB ssssSs
+87569:rrRRrR gGGGGg BbbbbB SssSss
+44191:rrrrrr gGgGGG bBBbbB sSssSS
+49176:rRRrRr GggggG BbBbbb sSSssS
+85071:RRrrrr GgGGgg BBbbbb SSsSss
+44303:rRRrrR gGggGg bBbBBB SsSSSs
+94978:rrRrRR ggGggG BBbBBb SSSSSS
+26325:rrRRrr gGGGgg BBbBbb SssssS
+43463:rrrrRR gGgGgg bBBbBB sSssSs
+15059:RRrrrR GGgggG bbBBbb sSSsSS
+85004:RRRrrR GgGgGG bbbBBB sSssss
+56121:RRrRrr gGgGgg BbbbBB sSsSSs
+80219:rRRrRR GGGggg BBbbbb SssSSs
+
+After converting the values and assigning groups, we get the following result:
+
+
+15437:   red: 19   green: 31   blue: 63   shine: 31   group: ---
+94682:   red: 41   green: 25   blue: 31   shine: 14   group: red-matte
+56513:   red: 56   green: 13   blue:  4   shine: 11   group: red-matte
+76346:   red: 25   green: 48   blue:  7   shine:  2   group: green-matte
+87569:   red: 13   green: 30   blue: 33   shine: 36   group: blue-shiny
+44191:   red:  0   green: 23   blue: 25   shine: 19   group: blue-matte
+49176:   red: 26   green: 33   blue: 40   shine: 25   group: blue-matte
+85071:   red: 48   green: 44   blue: 48   shine: 52   group: ---
+44303:   red: 25   green: 18   blue: 23   shine: 46   group: red-shiny
+94978:   red: 11   green:  9   blue: 54   shine: 63   group: blue-shiny
+26325:   red: 12   green: 28   blue: 52   shine: 33   group: blue-shiny
+43463:   red:  3   green: 20   blue: 27   shine: 18   group: blue-matte
+15059:   red: 49   green: 49   blue: 12   shine: 27   group: ---
+85004:   red: 57   green: 43   blue:  7   shine: 16   group: red-matte
+56121:   red: 52   green: 20   blue: 35   shine: 22   group: red-matte
+80219:   red: 27   green: 56   blue: 48   shine: 38   group: green-shiny 
+
+The largest group in this example is
+ red-matte 
+,
+and the sum of the identifiers in this group is
+94682 + 56513 + 85004 + 56121 =
+ 292320 
+.
+
+Note that three scales have been ignored (they have not been assigned to any group).
+For the first of them, the sheen is ambiguous, and for the remaining two it is not possible to determine the dominant colour.
+
+What is the sum of the identifiers of the scales in the largest group?

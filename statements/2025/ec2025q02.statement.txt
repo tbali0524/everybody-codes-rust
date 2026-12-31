@@ -65,7 +65,255 @@ What number will you get at the end of the process?
 The answer is a "complex" number, written in square brackets as [X,Y] without any spaces.
 
 Part II
-...
+
+The blacksmith is astonished by how effortlessly you calculate the correct result in your head,
+without the need for notes or working anything out on paper.
+His kind smile shifts into one of admiration for your remarkable talent.
+
+The knight’s request is to engrave a specific symbol onto his breastplate.
+The more precise the engraving, the greater the payment for the work,
+so it is worth experimenting with the engraving plan before beginning.
+However, the symbol is not given directly but as a series of calculations involving "complex" numbers.
+We interpret the X and Y values of these numbers as the coordinates of the points that will form the symbol on the breastplate.
+
+The engraving should cover a square grid on the breastplate.
+The order includes a specific "complex" number
+
+ A 
+
+#YOUR_NOTES,
+which defines the coordinates of the first point (the top-left corner) of the grid.
+To determine the coordinates of the final point (the bottom-right corner),
+you simply add
+ [1000,1000] 
+to
+
+ A 
+.
+The remaining points depend on how finely the blacksmith decides to divide the grid,
+but they have to be at equal distances from each other both horizontally and vertically.
+
+Each point on the breastplate may or may not be engraved.
+To determine whether a point should be engraved, follow this rules:
+
+Initialise the check result as
+
+ [0,0] 
+.
+Then perform
+ 100 
+cycles of the following steps:
+
+Multiply the result by itself.
+
+Divide the result by
+
+ [100000,100000] 
+.
+
+Add the coordinates of the point under examination.
+
+If at the end of any of the 100 cycles the X or Y coordinate of the result exceeds
+
+ 1000000 
+or falls below
+
+ -1000000 
+,
+that point will not be engraved.
+If we complete all 100 cycles without exceeding this range, we should engrave the point.
+
+The blacksmith must decide how many points he can calculate and engrave while still completing the knight’s order in time.
+His plan is to divide the area into a 101x101 grid, meaning he needs to check 10201 points.
+However, he has not yet finished all the calculations and is unsure whether the symbol will be distinct enough.
+
+Numbers begin to swirl in your mind, and within moments, you see the planned symbol glowing faintly on the breastplate - just like the markings on your egg.
+You pick up a small piece of charcoal from the forge and sketch the 101x101 grid onto the breastplate, marking the cells where engraving will be needed.
+
+Example based on the following notes:
+
+A=[35300,-64910]
+
+The first step is to calculate the coordinates of the opposite corner:
+
+A + [1000,1000] = [36300,-63910]
+
+The area is then divided into a 101x101 grid of equally distanced points.
+
+The coordinates of the first five points in the first row are:
+
+ [35300,-64910], [35310,-64910], [35320,-64910], [35330,-64910], [35340,-64910] 
+
+The coordinates of the last five points in the last row are:
+
+ [36260,-63910], [36270,-63910], [36280,-63910], [36290,-63910], [36300,-63910] 
+
+Each point is then verified to determine if it should be engraved or not.
+
+Below you can find a few examples of points
+ P 
+that should be engraved, along with their results
+ R 
+after completing all 100 calculation cycles:
+
+
+P=[35630,-64880]   R=[-2520,-5355]
+P=[35630,-64870]   R=[5021,6454]
+P=[35640,-64860]   R=[-3291,-684]
+P=[36230,-64270]   R=[-7266,3234]
+P=[36250,-64270]   R=[162903,-679762]
+
+A few examples of points
+ P 
+that are NOT be engraved, with their results
+ R 
+and the cycles
+ C 
+in which the limit
+ ±1000000 
+was exceeded:
+
+
+P=[35460, -64910]   R=[1265017, 932533]       C=27
+P=[35470, -64910]   R=[-1724836, 19302]       C=28
+P=[35480, -64910]   R=[-575306, 8705296]      C=30
+P=[35680, -64850]   R=[-7919169, 5303832]     C=95
+P=[35630, -64830]   R=[-6387697, -1621945]    C=100
+
+For this example, the total number of engraved points is
+ 4076 
+and the whole engraving is shown below.
+The first and the last points are additionally marked with arrows.
+
+
+[35300,-64910]
+
+↓
+
+·····································································································
+·····································································································
+·····································································································
+·································x···································································
+·································x···································································
+··································x··································································
+··································xxx··x············xx···············································
+································xxxxxxx······························································
+··································xxxxxxx··········x·················································
+······························x·xxxxxxxx·····x·······················································
+································xxxxxxxxx····x·····x·················································
+·································xxxxxxxxxxxxx···xxxxx···············································
+·······························x·xxxxxxxxxxxxxxxxxxx·················································
+·································xxxxxxxxxxxxxxxxxxxx················································
+··································xxxxxxxxxxxxxxxxxx·················································
+································xxxxxxxxxxxxxxxxxxxx·················································
+·······························xxxxxxxxxxxxxxxxxxxxxx··x·x···········································
+······························xxxxxxxxxxxxxxxxxxxxxxxxxx·············································
+·······························xxxxxxxxxxxxxxxxxxxxxxxxx·············································
+······························xxxxxxxxxxxxxxxxxxxxxxxxxx·············································
+·····················x······xxxxxxxxxxxxxxxxxxxxxxxxxxx··············································
+·························xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·xx···········································
+··························xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·············································
+·························xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·············································
+···························xxxxxxxxxxxxxxxxxxxxxxxxxxxxx·············································
+·····························xxxxxxxxxxxxxxxxxxxxxxxxxx····x·········································
+·····························xxxxxxxxxxxxxxxxxxxxxxxxxx··············································
+······························xxxxxxxxxxxxxxxxxxxxxxxxx·····················x························
+···························x·xxxxxxxxxxxxxxxxxxxxxxxxxx···········x·········x························
+··························x·xxxxxxxxxxxxxxxxxxxxxxxxxx·······xxx··xxx······xxx·······················
+·····························xxxxxxxxxxxxxxxxxxxxxxxx······xxxxx··xx·····x·xxx·······················
+································xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx···xxxxx·x······················
+·····························xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·xxxxx························
+······························x·xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·······················
+·································xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·····x··················
+···································xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·······················x
+·······································xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·xx····················
+·······································xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·················x··
+·······································xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx········xx··········
+······································xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx···xxxxx··x·······
+····································xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx··xxxxxxx·····x···
+··································xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx··xxxxxxxxxxxxx···
+································x·xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx···x·
+································xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·····
+·······························xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·x·····
+···························xx···xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·······
+···························xxxx·xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·······
+···························xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·····
+···························xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·xx······
+·····························xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·xx·········
+·····························xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·············
+····························xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx············
+························x···xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx···········
+······················x·xxx·xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx···········
+····················x·x·xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx············
+·····················xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·x········
+····················xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·········
+·····················x·xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·x·········
+····················x··xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx···········
+·······················xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx···········
+···························xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx···········
+··························xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx········
+···························xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx········
+························xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx········
+·······················xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·xx····
+························xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx······
+···························xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·xx····x·····
+····················x·····xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·····x·······
+··························xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·············
+···························xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·············
+···························xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx···············
+····························xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·············
+······················x·xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx··············
+······················xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·xxxxx···········
+··················x·xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx··x··············
+··················xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx··················
+··················x·xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·xx··················
+····················xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·xxxxx·x······················
+····················xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx····x·x·······················
+····················xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx······························
+··················xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx······························
+··················xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx······························
+··················xxxxxxxxxxxxx··xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx······························
+··········xx··x··xxxxxxxxxxxxxx··xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·······························
+···············xx·x·x··xxxxxxx····xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·······························
+················x····x···xx·x·····xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·x·······························
+················x········x···x·······xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx································
+························x·x··········xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·x································
+················x·······x···········xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx···································
+····································xxx··xxxxxxxxxxxxxxxxxxxxxxxxx···································
+·····································xx··x·xxxxxxxxxxxxxxxxxxxx·xxx··································
+············································xxxxxxxxxxxxxxxxx····x···································
+···········································xxxxxxx·xxxxx·xxxx········································
+······························x············xxxxxxx···xx··xxxxx·······································
+··········································xxxxxxxx·······x·xxx·······································
+··········································xxxxxxxx········xxxx·······································
+·············································xxx·x···················································
+··············································xx·····················································
+··············································x······················································
+···········································xx··x·····················································
+··············································x······················································
+
+                                                                                                    ↑
+
+                                                                                       [36300,-63910]
+
+How many points will be engraved according to the blacksmith’s plan?
 
 Part III
-...
+
+The symbol is too faint to be clearly visible, but you offer the blacksmith a solution.
+You can quickly calculate a far more detailed 1001x1001 grid and map it onto the breastplate.
+The smaller points will actually be easier to engrave, and with the time saved on calculations,
+the plan should work.
+
+Just to be certain, the blacksmith asks you to determine exactly how many points will need engraving so he can assess whether he is capable of completing such a task.
+
+Example based on the following notes:
+
+A=[35300,-64910]
+
+After increasing the precision of the symbol to a 1001x1001 grid,
+the total number of engraved points for the same example as in Part II is
+ 406954 
+.
+
+What is the number of points you plan to engrave?

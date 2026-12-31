@@ -25,7 +25,68 @@ This pattern contains 27 isolated tiles.
 How many isolated tiles appear in the final pattern?
 
 Part II
-...
+
+The pattern already looks quite impressive, but it still needs a little more character to secure the prize.
+It turns out that every region in any stitch pattern can be coloured using just two colours,
+so that no two neighbouring regions share the same colour.
+
+Apply this colouring process to the new stitch pattern plan #YOUR_NOTES.
+The isolated tiles will naturally split into two colour groups as well, which is even better!
+The smaller group can still be reserved for engravings honouring the royal family,
+while the larger one can celebrate members of the royal court, friends, distant relatives, knights, and other distinguished figures.
+
+Once again, focus only on the isolated tiles - this time, only on the larger of the two colour groups.
+
+Example based on the following notes:
+
+width=30
+height=10
+horizontal-offsets=10011
+vertical-offsets=11011
+
+For the example from the previous part, the completed stitch pattern looks like this:
+
+Colouring the regions so that neighbouring regions always have different colours produces:
+
+Finally, identify the isolated tiles in each colour:
+
+In this example, one group of isolated tiles contains
+ 15 
+tiles, while the other contains
+ 12 
+.
+The answer is simply the size of the larger group:
+ 15 
+.
+
+width=40
+height=12
+horizontal-offsets=11100
+vertical-offsets=001101
+
+In this example, both groups of isolated tiles contain
+ 7 
+tiles, and the pattern looks like this:
+
+width=100
+height=70
+horizontal-offsets=111101111101101111000100100110
+vertical-offsets=110100001110111011101000001111
+
+In this example, the larger group of isolated tiles contains
+ 269 
+tiles, and the pattern looks like this:
+
+How many tiles are there in the larger group of isolated tiles?
 
 Part III
-...
+
+The result looks truly spectacular, so all that's left is to submit your design and wait for the reward!
+Hmm... just to be on the safe side, you decide to check everything once more on a much larger floor section.
+
+Your task is still to find the size of the larger group of isolated tiles.
+There isn't an example for a floor of this size, but that shouldn't be a problem.
+The rules and the required answer are identical to Part II,
+so you already have both working examples and a complete method for verifying an algorithm designed for much larger stitch pattern plan #YOUR_NOTES.
+
+How many tiles are there in the larger group of isolated tiles?

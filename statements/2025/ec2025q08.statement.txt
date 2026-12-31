@@ -27,7 +27,94 @@ For the given example, the thread passes exactly through the centre of the circl
 How many times does the thread from the given sequence pass exactly through the centre of the circle?
 
 Part II
-...
+
+Very large string-art projects require additional stabilisation.
+If we cross the threads, we tie a knot.
+Even if several threads cross at exactly the same point, we need to tie a separate knot with each of them individually.
+
+The next page presents a sequence for
+ 256 
+nails #YOUR_NOTES.
+Construct the string-art and count how many knots need to be tied to complete the whole thing.
+
+Example based on the following notes:
+
+
+1,5,2,6,8,4,1,7,3,5,7,8,2
+
+Assuming a simplified example with
+ 8 
+nails, the places where one or more knots will be tied look as follows:
+
+The first two steps of the sequence do not require tying any knots.
+
+The third step requires tying
+ 1 
+knot right in the centre of the circle.
+
+The fourth step does not require any knots.
+
+The fifth step requires tying
+ 3 
+knots: two in the centre of the circle, and one between the thread connecting nails 2 and 5.
+
+The sixth and seventh steps each require tying
+ 2 
+knots.
+
+The eighth step requires as many as
+ 6 
+knots: three in the centre, two on the right, and one on the left.
+
+The ninth and tenth steps each require
+ 2 
+knots.
+
+The eleventh step does not require any knots.
+
+The last, twelfth step requires
+ 3 
+knots.
+
+The number of knots needed to create the entire string-art above equals:
+
+1 + 3 + 2 + 2 + 6 + 2 + 2 + 3 =
+ 21 
+.
+
+How many knots need to be tied to create the given string-art?
 
 Part III
-...
+
+The art of string-art has also been adapted to create symbols with magical properties.
+With their help, for example, a special pattern can be marked on knights' shields, which, when stimulated in the right way, generates a shockwave.
+
+The knight can activate the spell at any moment by cutting through the symbol with a sword.
+He must do it in such a way that the cut passes through two nails on the circle.
+The more threads cut, the greater the effect of the spell.
+
+The next string-art has again
+ 256 
+nails.
+Find the best strike to activate the symbol and count the number of threads that the sword cuts through at this activation.
+
+Example based on the following notes:
+
+
+1,5,2,6,8,4,1,7,3,6
+
+A few samples of possible cuts are shown below.
+
+Striking the symbol between nails 8 and 5 would cut
+ 4 
+threads,
+and striking between nails 6 and 1 would cut only
+ 2 
+threads.
+
+Striking the symbol between nails 3 and 7 would cut
+ 7 
+threads,
+and this is the best way to activate the symbol. Note that the thread between nails 3 and 7 is also cut.
+
+How many threads can be cut at most with a single sword strike between any two nails?

@@ -59,7 +59,181 @@ The brightness energy of the last plant is
 What is the brightness energy of the last plant?
 
 Part II
-...
+
+What you observe is slightly different from your calculations.
+
+You notice that some branches have a slight red glow.
+Perhaps these types of connections do not amplify, but rather weaken the plant's energy?
+You decide to record such branches with a negative thickness value.
+
+Taking it into account, you decide to check another group of plants.
+This time however, instead of activating all the free branches, you prepare a list of test cases in addition to the schema #YOUR_NOTES.
+Each test case is a sequence of zeroes and ones, where a
+ 0 
+means that the corresponding free branch should not be activated and a
+ 1 
+means that it should be activated.
+First number applies to the free branch of the first plant, second number applies to the second plant, and so on.
+
+Your goal is to calculate the total energy of the last plant for all test cases.
+
+Example based on the following notes:
+
+
+Plant 1 with thickness 1:
+- free branch with thickness 1
+
+Plant 2 with thickness 1:
+- free branch with thickness 1
+
+Plant 3 with thickness 1:
+- free branch with thickness 1
+
+Plant 4 with thickness 10:
+- branch to Plant 1 with thickness -25
+- branch to Plant 2 with thickness 17
+- branch to Plant 3 with thickness 12
+
+Plant 5 with thickness 14:
+- branch to Plant 1 with thickness 14
+- branch to Plant 2 with thickness -26
+- branch to Plant 3 with thickness 15
+
+Plant 6 with thickness 150:
+- branch to Plant 4 with thickness 5
+- branch to Plant 5 with thickness 6
+
+
+1 0 1
+0 0 1
+0 1 1
+
+In the first test case,
+ 1 0 1 
+, the energies of individual plants and their branches are as follows:
+
+
+ Plant   Branches with the source           Incoming Energy   Thickness   Plant Energy 
+                     Plant Energy
+     1                          1                         1           1              1
+     2                          0                         0           1              0
+     3                          1                         1           1              1
+     4       -25(1), 17(0), 12(1)            -25 + 12 = -13          10              0
+     5       14(1), -26(0), 15(1)              14 + 15 = 29          14             29
+     6                5(0), 6(29)                       174         150            174
+
+In the second test case,
+ 0 0 1 
+, the energies of individual plants and their branches are as follows:
+
+
+ Plant   Branches with the source           Incoming Energy   Thickness   Plant Energy 
+                     Plant Energy
+     1                          0                         0           1              0
+     2                          0                         0           1              0
+     3                          1                         1           1              1
+     4       -25(0), 17(0), 12(1)                        12          10             12
+     5       14(0), -26(0), 15(1)                        15          14             15
+     6               5(12), 6(15)             60 + 90 = 150         150            150
+
+In the final test case,
+ 0 1 1 
+, the energy that plant 6 receives from its branches is too low compared to its thickness, so effectively it equals 0 and the plant does not emit any glow.
+
+
+ Plant   Branches with the source           Incoming Energy   Thickness   Plant Energy 
+                     Plant Energy
+     1                          0                         0           1              0
+     2                          1                         1           1              1
+     3                          1                         1           1              1
+     4       -25(0), 17(1), 12(1)              17 + 12 = 29          10             29
+     5       14(0), -26(1), 15(1)            -26 + 15 = -11          14              0
+     6                5(29), 6(0)                       145         150              0
+
+Summing the three energies obtained at the last plant allows calculating the final result as
+
+174 + 150 + 0 =
+ 324 
+.
+
+What is the sum of the brightness energies of the last plant for all the test cases?
 
 Part III
-...
+
+Now your observations align perfectly with the calculations!
+You now understand how the plants work.
+
+Meanwhile, the dragonducks you freed from the Black Knight arrive in the garden.
+One of them notices a very interesting group of plants and calls the others over.
+The arrangement of the free branches there looks like a mask for the dragonduck's!
+
+You analyse the structure of these plants, and before you can say a word, you see the dragonducks playing a game.
+Each of them places their head against the free branches to see how many surrounding plants light up.
+You observe everything closely, noting down how the free branches responded to each dragonduck’s head #YOUR_NOTES.
+The setup clearly searches for certain specific traits.
+
+You decide to find the maximum energy achievable in the system's final plant.
+You then compare this ideal score with the results obtained by the dragonducks to see how much they differ from "perfection".
+You only consider those dragonducks who managed to activate the final plant in the system at all.
+
+Example based on the following notes:
+
+
+Plant 1 with thickness 1:
+- free branch with thickness 1
+
+Plant 2 with thickness 1:
+- free branch with thickness 1
+
+Plant 3 with thickness 1:
+- free branch with thickness 1
+
+Plant 4 with thickness 1:
+- free branch with thickness 1
+
+Plant 5 with thickness 8:
+- branch to Plant 1 with thickness -8
+- branch to Plant 2 with thickness 11
+- branch to Plant 3 with thickness 13
+- branch to Plant 4 with thickness -7
+
+Plant 6 with thickness 7:
+- branch to Plant 1 with thickness 14
+- branch to Plant 2 with thickness -9
+- branch to Plant 3 with thickness 12
+- branch to Plant 4 with thickness 9
+
+Plant 7 with thickness 23:
+- branch to Plant 5 with thickness 17
+- branch to Plant 6 with thickness 18
+
+
+0 1 0 0
+0 1 0 1
+0 1 1 1
+1 1 0 1
+
+The maximum energy in the final plant of this setup is
+ 630 
+and it can be achieved in the following case:
+ 1 0 1 1 
+.
+
+With the maximum result known, it's now possible to compare it with the results obtained by the dragonducks.
+
+
+ dragonduck     Plant 7 Energy     Below max
+    0 1 0 0                187           443
+    0 1 0 1                  0             -  ignored 
+    0 1 1 1                505           125
+    1 1 0 1                252           378
+
+The total energy difference is therefore:
+
+443 + 125 + 378 =
+ 946 
+.
+
+Find the maximum energy achievable in the final plant of this setup.
+What is the total difference in energy obtained by the dragonducks in the final plant compared to that maximum?
+Include only those dragonducks who managed to activate the final plant at all.

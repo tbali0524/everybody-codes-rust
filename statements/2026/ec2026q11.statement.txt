@@ -55,7 +55,191 @@ The portal resonance is the difference between these two values:
 What is the portal resonance of the portal ring?
 
 Part II
-...
+
+After calibrating the first mechanism, the portal ring carried us up to the next level.
+There, another circular chamber held another portal ring.
+
+Gimlock inspected it with growing interest.
+This ring was more advanced than the previous one.
+Each portal was connected to the three nearest portals on either side.
+
+A few additional portal connections were still present.
+Gimlock then found something even more useful:
+two tuning crystals that could be used to create one additional portal connection.
+
+The two crystals could be placed at any two portals.
+Once tuned to each other, they would create a new two-way connection between those portals.
+
+If we placed the crystals wisely, the portal strain of the whole ring could be reduced even further.
+Our goal was to choose their positions to
+make the portal resonance as large as possible.
+
+Example based on the following notes:
+
+portals: 10
+
+5 10
+2 7
+
+There are
+ 10 
+portals arranged in a ring.
+In this ring, each portal is directly connected to the three nearest portals on either side.
+
+Starting from portal
+ 1 
+, the fewest teleportations needed to reach each other portal are:
+
+Destination portal:   2   3   4   5   6   7   8   9  10
+Teleportations:       1   1   1   2   2   2   1   1   1
+
+These distances add up to
+ 12 
+.
+Because this ring is perfectly symmetrical, the same total is obtained from every starting portal.
+
+From portal:         1   2   3   4   5   6   7   8   9  10
+Route sum:          12  12  12  12  12  12  12  12  12  12
+
+The initial portal strain is therefore:
+
+12 * 10 =
+ 120 
+
+The listed connections are then included:
+
+5 <-> 10
+2 <-> 7
+
+The two tuning crystals can now be placed at any two portals,
+creating one additional two-way connection.
+There are several equally good choices.
+One optimal placement connects:
+
+1 <-> 5
+
+The diagram below shows this final configuration.
+The two listed connections are present,
+and the two tuning crystals create an additional connection between portals
+
+ 1 
+and
+ 5 
+.
+
+Starting from portal
+ 1 
+, the fewest teleportations needed to reach each other portal are now:
+
+Destination portal:   2   3   4   5   6   7   8   9  10
+Teleportations:       1   1   1   1   2   2   1   1   1
+
+The total from portal
+ 1 
+is therefore reduced to
+ 11 
+.
+The full set of route sums in this final configuration is:
+
+From portal:         1   2   3   4   5   6   7   8   9  10
+Route sum:          11  11  12  12  10  12  11  12  12  11
+
+The final portal strain is:
+
+11 + 11 + 12 + 12 + 10 + 12 + 11 + 12 + 12 + 11 =
+ 114 
+
+The largest possible portal resonance is therefore:
+
+120 - 114 =
+ 6 
+
+What is the largest portal resonance that can be achieved using the two tuning crystals?
 
 Part III
-...
+
+The two tuning crystals had worked exactly as Gimlock expected, and the second portal ring carried us another level higher.
+The next chamber held one final ring and, beside it, a set of 8 tuning crystals.
+The mechanism was similar to the previous one, but this time all eight crystals had to be used.
+
+This portal ring followed the same rules as in Part II.
+Each portal was normally connected to the three nearest portals on either side,
+and the additional connections listed in the notes #YOUR_NOTES were already active.
+
+Eight tuning crystals held far more power than the two we had used before.
+Gimlock warned us that placing them unevenly could overload the portal ring,
+so the crystals had to be spread at perfectly equal intervals around the entire ring.
+In other words, the same number of portal positions had to separate each crystal from the next.
+The first crystal could be placed at any portal, but its position fixed the locations of all the others.
+
+Once the crystals were in place, they had to be connected in pairs.
+Each crystal had to be paired with exactly one other crystal,
+and each pair created one new two-way portal connection.
+The eight crystals therefore created exactly 4 additional portal connections.
+
+Both the placement of the crystals around the ring and the way they were paired could affect the final portal strain.
+Our goal was to choose both to make the portal resonance as large as possible.
+
+Example based on the following notes:
+
+portals: 32
+
+1 10
+20 30
+15 29
+13 10
+
+There are
+ 32 
+portals in the ring.
+Using only the normal connections, its portal strain is:
+ 3072 
+
+The four additional connections listed in the notes will be part of the final configuration.
+The eight tuning crystals must also be placed at perfectly equal intervals around the ring.
+The first crystal does not have to be placed at portal 1.
+One optimal placement is:
+
+2   6   10   14   18   22   26   30
+
+These eight crystals must then be divided into four pairs.
+One optimal pairing is:
+
+2  <-> 18
+6  <-> 22
+10 <-> 26
+14 <-> 30
+
+Each pair creates one new two-way portal connection.
+With the four listed connections and these four new connections included,
+the portal strain becomes:
+ 2218 
+
+The largest possible portal resonance is therefore:
+
+3072 - 2218 =
+ 854 
+
+portals: 64
+
+1 40
+3 35
+5 42
+7 50
+
+There are
+ 64 
+portals in the ring.
+Using only the normal connections, its portal strain is:
+ 23232 
+
+With the four listed connections and the four new optimal connections included,
+the portal strain becomes:
+ 13598 
+
+The largest possible portal resonance is therefore:
+
+23232 - 13598 =
+ 9634 
+
+What is the largest portal resonance that can be achieved using the eight tuning crystals?

@@ -61,7 +61,101 @@ units of material.
 How many units of material does Gimlock need to cast the key for the first lock?
 
 Part II
-...
+
+The first key fitted perfectly. Gimlock turned it and heard the lock click open.
+He connected his machine to the second lock, and it printed out the measurements for the next mould #YOUR_NOTES.
+
+Every stack in the first key was one square wide. For the second key, some stacks were wider, so the machine included a width on each line.
+In a line like
+ x=X y=Y width=W 
+, the stack started at column
+ X 
+and covered
+ W 
+columns, counting that first column.
+The stack rose
+ Y 
+squares from the bottom across its full width.
+
+For example,
+ x=4 y=3 width=2 
+marked the bottom three squares of columns
+ 4 
+and
+ 5 
+:
+
+....##.
+....##.
+....##.
+0123456
+
+Once the stacks were in place, the machine filled the gaps in each row as before.
+Gimlock still needed one unit of material for each square in the finished mould.
+
+Example based on the following notes:
+
+x=0 y=5 width=1
+x=1 y=4 width=3
+x=5 y=3 width=2
+x=7 y=9 width=1
+x=8 y=8 width=1
+x=9 y=9 width=3
+x=12 y=3 width=1
+x=16 y=7 width=1
+x=19 y=3 width=5
+x=25 y=5 width=1
+x=29 y=1 width=2
+x=31 y=6 width=1
+
+The machine starts with the stacks from the data:
+
+.......#.###....................
+.......#####....................
+.......#####....#...............
+.......#####....#..............#
+#......#####....#........#.....#
+####...#####....#........#.....#
+####.########...#..#####.#.....#
+####.########...#..#####.#.....#
+####.########...#..#####.#...###
+01234567891111111111222222222233
+          0123456789012345678901
+
+The machine then fills the gaps in the same way as before:
+
+.......#=###....................
+.......#####....................
+.......#####====#...............
+.......#####====#==============#
+#======#####====#========#=====#
+####===#####====#========#=====#
+####=########===#==#####=#=====#
+####=########===#==#####=#=====#
+####=########===#==#####=#===###
+01234567891111111111222222222233
+          0123456789012345678901
+
+The finished mould includes all squares marked
+ # 
+or
+ = 
+. At one unit per square, the key needs
+ 205 
+units of material.
+
+How many units of material does Gimlock need to cast the key for the second lock?
 
 Part III
-...
+
+The second key opened another lock.
+Only one remained.
+Gimlock connected his machine to the final lock and waited for it to prepare the last mould.
+When the measurements came out #YOUR_NOTES, he recognised the familiar columns of numbers.
+The machine laid out rectangles and filled the gaps in each row just as it had for the second key.
+
+Then he saw how long the list was. The final key was larger than either of the first two,
+and drawing it cell by cell just to work out how much material to pour would keep him at the door for far too long.
+Thankfully, he had a clever method to calculate this, without drawing and checking each cell individually.
+
+How many units of material does Gimlock need to cast the key for the third lock?

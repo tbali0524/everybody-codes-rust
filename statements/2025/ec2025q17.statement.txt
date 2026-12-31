@@ -86,7 +86,456 @@ The sum of all those cells is
 What is the sum of the cells completely destroyed by the volcano with a radius of 10 ?
 
 Part II
-...
+
+Your predictions are accurate.
+The volcano near the village starts to smoke more, but you decide to take a chance and check out one more volcano to be sure of what you're going to face.
+
+You fly over to another volcano, which has only just started to release lava.
+This time, you decide to analyse the destruction caused by the lava step by step, with each increase in the radius, until the lava reaches one of the edges of the observed area.
+You try to identify the step which causes the greatest destruction.
+For verification, you calculate the sum of the cells destroyed during this step, multiplied by the radius at that step.
+
+Example based on the following notes:
+
+
+4547488458944
+9786999467759
+6969499575989
+7775645848998
+6659696497857
+5569777444746
+968586@767979
+6476956899989
+5659745697598
+6874989897744
+6479994574886
+6694118785585
+9568991647449
+
+Below are the steps of your analysis.
+For each step, the lava radius length is marked as
+ R: 
+,
+along with the sum of destruction caused by that step
+ Lava: 
+.
+For better clarity, cells destroyed by lava in previous steps are marked as
+ . 
+.
+
+
+ R:1   Lava:26          R:2   Lava:49          R:3  Lava:109 
+
+ 4547488458944          4547488458944          4547488458944
+ 9786999467759          9786999467759          9786999467759
+ 6969499575989          6969499575989          6969499575989
+ 7775645848998          7775645848998          7775645848998
+ 6659696497857          6659696497857          665969.497857
+ 5569777444746          556977.444746          55697...44746
+ 968586@767979          96858.@.67979          9685..@..7979
+ 6476956899989          647695.899989          64769...99989
+ 5659745697598          5659745697598          565974.697598
+ 6874989897744          6874989897744          6874989897744
+ 6479994574886          6479994574886          6479994574886
+ 6694118785585          6694118785585          6694118785585
+ 9568991647449          9568991647449          9568991647449
+ 
+ 
+ R:4  Lava:146          R:5  Lava:218          R:6  Lava:199
+
+ 4547488458944          4547488458944          4547488458944
+ 9786999467759          9786999467759          978699.467759
+ 6969499575989          696949.575989          696.......989
+ 777564.848998          7775.....8998          77.........98
+ 6659.....7857          665.......857          66.........57
+ 5569.....4746          556.......746          55.........46
+ 968...@...979          96....@....79          9.....@.....9
+ 6476.....9989          647.......989          64.........89
+ 5659.....7598          565.......598          56.........98
+ 687498.897744          6874.....7744          68.........44
+ 6479994574886          647999.574886          647.......886
+ 6694118785585          6694118785585          669411.785585
+ 9568991647449          9568991647449          9568991647449
+
+The greatest destruction, with a value of
+ 218 
+, was caused by the lava when the radius increased to
+ 5 
+,
+therefore the final value is:
+
+5 * 218 =
+ 1090 
+.
+
+Find the step in which the destruction is the greatest.
+What is the result of multiplying that sum of destruction by the lava radius at that step?
 
 Part III
-...
+
+Story section
+
+You return to the Guardian's Hearth and see the first droplets of lava shooting from the volcano at the nearby mountain peak.
+Without wasting any time, you fly straight to Ascalgar.
+
+- Those plants you mentioned... the ones that can control time - how exactly do they work?
+
+- The Recurlia? We’ve never tested it in practice, but according to knowledge passed down through generations,
+the stems of these plants must be intertwined to form a closed loop.
+The loop traps everything within it in time until it breaks.
+They’re very distinctive plants with long, green, spiralled stems like springs.
+They grow practically everywhere around our volcano. Wait, you’re not thinking of...?!
+
+At that moment, the volcano erupts, and lava begins to flow down its slopes.
+You instantly take flight. Fortunately, you’ve seen this herb while studying the behaviour of other volcanoes,
+so you know where to find it and in what quantities.
+
+You immediately draft a map of the area surrounding the volcano #YOUR_NOTES.
+Just like before, you mark the volcano as
+ @ 
+, and other cells with the digits
+ 1 
+to
+ 9 
+.
+Each digit indicates the number of seconds required to tangle the Recurlia in the corresponding cell.
+
+You must create a Recurlia loop around the volcano as quickly as possible.
+The loop can take any shape, but it must remain continuous until it is closed.
+If lava destroys any part of the loop before it is completely closed, the entire plan will be for nothing.
+
+From your previous observations you know that lava increases its radius every
+ 30 
+seconds by
+ 1 
+.
+There is no time to lose.
+You begin building the loop immediately, from your current location marked with
+ S 
+and that is the point where you must close the loop as well.
+Starting the loop and closing it at point
+ S 
+takes no additional time.
+The stems must be placed in a set direction, and you must pay the time cost for each cell every time you pass through it.
+Find the fastest way to create a loop around the volcano to save as much land as possible.
+
+Example based on the following notes:
+
+
+2645233S5466644
+634566343252465
+353336645243246
+233343552544555
+225243326235365
+536334634462246
+666344656233244
+6426432@2366453
+364346442652235
+253652463426433
+426666225623563
+555462553462364
+346225464436334
+643362324542432
+463332353552464
+
+After
+ 30 
+seconds, the volcano will reach a radius of
+ 1 
+.
+Unfortunately, you are not able to complete a full loop before that time.
+After
+ 29 
+seconds, you can only get close to the volcano, as shown on the map below.
+Before you manage to circle around it and return to point
+ S 
+, the lava will destroy the segments you prepared earlier.
+
+
+ 2645233S5466644 
+ 634566343252465
+ 353336645243246
+ 233343552544555
+ 225243326235365
+ 536334634462246
+ 666344656233244
+ 6426432@2366453
+ 364346442652235
+ 253652463426433
+ 426666225623563
+ 555462553462364
+ 346225464436334
+ 643362324542432
+ 463332353552464
+
+After
+ 60 
+seconds, the volcano will reach a radius of
+ 2 
+.
+Below that time, you would have managed to complete about half of the loop, as in the example below showing the situation after
+ 55 
+seconds.
+
+
+ 2645233S5466644 
+ 634566343252465
+ 353336645243246
+ 233343552544555
+ 225243326235365
+ 536334634462246
+ 6663446.6233244
+ 642643.@.366453
+ 3643464.2652235
+ 253652463426433
+ 426666225623563
+ 555462553462364
+ 346225464436334
+ 643362324542432
+ 463332353552464
+
+After
+ 90 
+seconds, the volcano will reach a radius of
+ 3 
+.
+Before that time, you would already be on your way back to point
+ S 
+, as shown below.
+
+
+ 2645233S5466644 
+ 634566343252465
+ 353336645243246
+ 233343552544555
+ 225243326235365
+ 5363346.4462246
+ 666344...233244
+ 64264..@..66453
+ 364346...652235
+ 2536524.3426433
+ 426666225623563
+ 555462553462364
+ 346225464436334
+ 643362324542432
+ 463332353552464
+
+After
+ 120 
+seconds, the volcano will reach a radius of
+ 4 
+.
+You still won't be able to complete the entire loop below this time.
+
+
+ 2645233S5466644 
+ 634566343252465
+ 353336645243246
+ 233343552544555
+ 2252433.6235365
+ 53633.....62246
+ 66634.....33244
+ 6426...@...6453
+ 36434.....52235
+ 25365.....26433
+ 4266662.5623563
+ 555462553462364
+ 346225464436334
+ 643362324542432
+ 463332353552464
+
+After
+ 150 
+seconds, the volcano will reach a radius of
+ 5 
+.
+Constructing the loop below this time is possible and will take
+ 148 
+seconds in the best case.
+
+
+ 2645233S5466644 
+ 634566343252465
+ 353336645243246
+ 2333435.2544555
+ 22524.....35365
+ 5363.......2246
+ 6663.......3244
+ 642....@....453
+ 3643.......2235
+ 2536.......6433
+ 42666.....23563
+ 5554625.3462364
+ 346225464436334
+ 643362324542432
+ 463332353552464
+
+This is the fastest way to create a loop around the volcano for this scenario.
+You need
+ 148 
+seconds for this, and the volcano will be stopped with a radius of
+ 4 
+.
+
+To get the final result, multiply these two values:
+
+148 * 4 =
+ 592 
+.
+
+
+545233443422255434324
+5222533434S2322342222
+523444354223232542432
+553522225435232255242
+232343243532432452524
+245245322252324442542
+252533232225244224355
+523533554454232553332
+522332223232242523223
+524523432425432244432
+3532242243@4323422334
+542524223994422443222
+252343244322522222332
+253355425454255523242
+344324325233443552555
+423523225325255345522
+244333345244325322335
+242244352245522323422
+443332352222535334325
+323532222353523253542
+553545434425235223552
+
+
+ 545233443422255434324 
+ 5222533434S2322342222
+ 523444354223232542432
+ 553522225435232255242
+ 232343243532432452524
+ 245245322252324442542
+ 252533232225244224355
+ 5235335544.4232553332
+ 52233222.....42523223
+ 52452343.....32244432
+ 3532242...@...3422334
+ 54252422.....22443222
+ 25234324.....22222332
+ 2533554254.4255523242
+ 344324325233443552555
+ 423523225325255345522
+ 244333345244325322335
+ 242244352245522323422
+ 443332352222535334325
+ 323532222353523253542
+ 553545434425235223552
+or
+545233443422255434324
+5222533434S2322342222
+523444354223232542432
+553522225435232255242
+232343243532432452524
+245245322252324442542
+252533232225244224355
+5235335544.4232553332
+52233222.....42523223
+52452343.....32244432
+3532242...@...3422334
+54252422.....22443222
+25234324.....22222332
+2533554254.4255523242
+344324325233443552555
+423523225325255345522
+244333345244325322335
+242244352245522323422
+443332352222535334325
+323532222353523253542
+553545434425235223552
+
+In a slightly larger example, the loop can be built in
+ 110 
+seconds and stops the volcano at a radius of
+ 3 
+,
+which results in a final outcome of
+ 330 
+.
+It's worth noting that 3 segments below point
+ S 
+are used twice, therefore their time cost is also counted twice.
+
+
+5441525241225111112253553251553
+133522122534119S911411222155114
+3445445533355599933443455544333
+3345333555434334535435433335533
+5353333345335554434535533555354
+3533533435355443543433453355553
+3553353435335554334453355435433
+5435355533533355533535335345335
+4353545353545354555534334453353
+4454543553533544443353355553453
+5334554534533355333355543533454
+4433333345445354553533554555533
+5554454343455334355445533453453
+4435554534445553335434455334353
+3533435453433535345355533545555
+534433533533535@353533355553345
+4453545555435334544453344455554
+4353333535535354535353353535355
+4345444453554554535355345343354
+3534544535533355333333445433555
+3535333335335334333534553543535
+5433355333553344355555344553435
+5355535355535334555435534555344
+3355433335553553535334544544333
+3554333535553335343555345553535
+3554433545353554334554345343343
+5533353435533535333355343333555
+5355555353355553535354333535355
+4344534353535455333455353335333
+5444333535533453535335454535553
+3534343355355355553543545553345
+
+
+ 5441525241225111112253553251553 
+ 133522122534119S911411222155114
+ 3445445533355599933443455544333
+ 3345333555434334535435433335533
+ 5353333345335554434535533555354
+ 353353343535544.543433453355553
+ 35533534353.........53355435433
+ 543535553.............335345335
+ 43535453...............34453353
+ 4454543.................5553453
+ 5334554.................3533454
+ 443333...................555533
+ 555445...................453453
+ 443555...................334353
+ 353343...................545555
+ 53443..........@..........53345
+ 445354...................455554
+ 435333...................535355
+ 434544...................343354
+ 353454...................433555
+ 3535333.................3543535
+ 5433355.................4553435
+ 53555353...............34555344
+ 335543333.............544544333
+ 35543335355.........55345553535
+ 355443354535355.334554345343343
+ 5533353435533535333355343333555
+ 5355555353355553535354333535355
+ 4344534353535455333455353335333
+ 5444333535533453535335454535553
+ 3534343355355355553543545553345
+
+In the last example, constructing the loop around the volcano is possible in
+ 318 
+seconds and stops the volcano at a radius of
+ 10 
+.
+The final result is thus
+ 3180 
+.
+
+Find the fastest way to create a Recurlia loop around the volcano. To get your final result, multiply the number of seconds required to create the loop by the radius of the volcano at the moment you close the loop.

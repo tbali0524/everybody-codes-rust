@@ -48,7 +48,231 @@ The spells are shown below. For better readability, dots marking empty cells hav
 What is the smallest number of spells needed to reflect all the magma blocks?
 
 Part II
-...
+
+Stackrog realised that his perfectly rectangular magma stacks were making my job far too easy.
+With an angry roar, he changed his strategy #YOUR_NOTES.
+Some of the incoming stacks still formed rectangles, but others now twisted in the air into
+L-shaped formations.
+Their arms could have different lengths and thicknesses, and the shapes could face in any direction.
+
+Fortunately, my reflection spell still worked exactly as before.
+Each cast could reflect one continuous horizontal or vertical line of magma blocks,
+and it still could not cross an empty space.
+
+Stackrog clearly hoped that the less convenient shapes would drain my energy faster.
+I had to adapt and once again reflect every magma block using as few spells as possible.
+
+Example based on the following notes:
+
+........#.
+.##.......
+.##..####.
+.#...#....
+.....#....
+.####.....
+
+This attack contains four separate magma stacks.
+
+The single magma block at the top requires
+ 1 
+spell.
+
+The L-shaped stack on the left can be reflected using
+ 2 
+vertical spells:
+one through its three-block column and one through its two-block column.
+
+The larger L-shaped stack on the right can also be reflected using
+ 2 
+spells:
+one horizontal spell along its long arm and one vertical spell along the other arm.
+
+Finally, the horizontal stack at the bottom requires
+ 1 
+spell.
+
+The smallest total number of spells is therefore:
+
+1 + 2 + 2 + 1 =
+ 6 
+
+...............................
+.####....#####..#######........
+.####....#####..#######........
+.####....#####..#######........
+.........#####.......##........
+.........########....##........
+.........########....##........
+...............................
+.######....#.....#.....###.....
+...........#...........###.....
+...........#......########.....
+...........#......########.....
+...........#......########.....
+..................########.....
+...............................
+
+This attack contains several different kinds of magma stacks:
+rectangles, L-shaped formations with different arm thicknesses and orientations,
+straight lines, and a single magma block.
+
+The 4 by 3 rectangle in the upper-left corner requires
+
+ 3 
+spells.
+
+The thick L-shaped stack beside it has a bounding box of 8 by 6.
+Covering its five-column vertical arm first would require 7 spells in total,
+but reflecting it row by row requires only
+ 6 
+.
+
+The L-shaped stack in the upper-right corner requires
+ 5 
+spells.
+
+The horizontal line, the vertical line, and the single magma block each require
+
+ 1 
+spell.
+
+Finally, the large L-shaped stack in the lower-right corner can be reflected with
+
+ 6 
+horizontal spells.
+Covering its three-column vertical arm first and then the remaining part of its lower arm
+would instead require 7.
+
+The smallest total number of spells is therefore:
+
+3 + 6 + 5 + 1 + 1 + 1 + 6 =
+ 23 
+
+What is the smallest number of spells needed to reflect all the magma blocks?
 
 Part III
-...
+
+Stackrog was getting frustrated.
+Rectangles had not worked, and neither had his twisted L-shaped formations.
+So he changed his attacks once again #YOUR_NOTES.
+Some magma stacks now formed rectangles with a rectangular section missing from the stack.
+The gaps could appear in different places and have different sizes, while the outer shape remained rectangular.
+
+My reflection spell had not changed.
+Each cast still travelled through one continuous horizontal or vertical line of neighbouring magma blocks,
+and it still stopped as soon as it reached an empty space.
+This made the new stacks more troublesome.
+A gap could split a row or a column into separate parts, so choosing the right direction for each spell mattered even more.
+
+The fight had already lasted far too long, and I could feel my energy fading.
+Once again, I had to reflect every magma block using as few spells as possible.
+
+Example based on the following notes:
+
+........#.
+.##.......
+.##..####.
+.#...#..#.
+.....####.
+.###......
+
+This attack contains four separate magma stacks.
+
+The single magma block at the top requires
+ 1 
+spell.
+
+The L-shaped stack on the left requires
+ 2 
+spells.
+
+The stack on the right forms a 4 by 3 rectangle
+with a rectangular gap in its centre.
+It can be reflected using
+ 4 
+spells.
+
+Finally, the horizontal stack at the bottom requires
+ 1 
+spell.
+
+The smallest total number of spells is therefore:
+
+1 + 2 + 4 + 1 =
+ 8 
+
+..............................
+.##########....##.....#######.
+.##########.##.##..#..#######.
+.####..####.##.##.....#.#####.
+.##########.##.#####..#.#####.
+.##########.##........#######.
+..............................
+.##########..################.
+.##########..#..............#.
+.#######..#..#..............#.
+.#######..#..################.
+.##########..################.
+..............................
+
+This attack contains seven separate magma stacks, including rectangles,
+an L-shaped formation and several rectangles with gaps inside them.
+
+The large stack in the upper-left corner forms a 10 by 5 rectangle
+with a 2 by 1 gap inside it.
+It requires
+ 6 
+spells.
+
+The L-shaped stack near the top requires
+ 3 
+spells,
+the nearby 2 by 4 rectangle requires
+ 2 
+,
+and the single magma block requires
+ 1 
+.
+
+The 7 by 5 stack in the upper-right corner contains a 1 by 2 gap
+and requires
+ 6 
+spells.
+
+The lower-left 10 by 5 stack contains a 2 by 2 gap
+and also requires
+ 6 
+spells.
+
+Finally, the wide stack in the lower-right corner is a 16 by 5 rectangle
+with a large rectangular gap inside it.
+Despite its size, it can be reflected using only
+ 5 
+spells.
+
+The smallest total number of spells is therefore:
+
+6 + 3 + 2 + 1 + 6 + 6 + 5 =
+ 29 
+
+..............................
+.############################.
+.##.......................###.
+.##..################.###.###.
+.##..######.........#.###.###.
+.##..################.###.###.
+.##...................###.###.
+.##..####################.###.
+.##..####################.###.
+.##.......................###.
+.############################.
+..............................
+
+A rectangular stack with a gap can contain other, separate magma stacks inside that gap.
+These stacks still have to be considered independently when choosing the spells.
+
+For this attack, the smallest possible number of spells is
+ 16 
+.
+
+What is the smallest number of spells needed to reflect all the magma blocks?

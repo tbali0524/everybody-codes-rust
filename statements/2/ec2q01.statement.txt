@@ -61,7 +61,178 @@ Total: 5 + 4 + 0 + 2 + 3 + 4 + 1 + 6 + 1 = 26
 What is the total number of coins won by all the tokens?
 
 Part II
-...
+
+This is, of course, just a warm-up. The next task that each employee will have to solve is a slightly larger machine diagram, with 13 slots, and a few more tokens to insert #YOUR_NOTES.
+This time, however, it's not about placing tokens into designated slots. Each token should be tossed in such a way that allows to win as many coins as possible.
+
+Example based on the following notes:
+
+*.*.*.*.*.*.*.*.*.*.*.*.*
+.*.*.*.*.*.*.*.*.*.*.*.*.
+..*.*.*.*...*.*...*.*.*..
+.*...*.*.*.*.*.*.....*.*.
+*.*...*.*.*.*.*.*...*.*.*
+.*.*.*.*.*.*.*.*.......*.
+*.*.*.*.*.*.*.*.*.*...*..
+.*.*.*.*.*.*.*.*.....*.*.
+*.*...*.*.*.*.*.*.*.*....
+.*.*.*.*.*.*.*.*.*.*.*.*.
+*.*.*.*.*.*.*.*.*.*.*.*.*
+.*.*.*.*.*.*.*.*.*...*.*.
+*.*.*.*.*.*.*.*.*...*.*.*
+.*.*.*.*.*.*.*.*.....*.*.
+*.*.*.*.*.*.*.*...*...*.*
+.*.*.*.*.*.*.*.*.*.*.*.*.
+*.*.*...*.*.*.*.*.*.*.*.*
+.*...*.*.*.*...*.*.*...*.
+*.*.*.*.*.*.*.*.*.*.*.*.*
+.*.*.*.*.*.*.*.*.*.*.*.*.
+
+RRRLLRRRLLRLRRLLLRLR
+RRRRRRRRRRLRRRRRLLRR
+LLLLLLLLRLRRLLRRLRLL
+RRRLLRRRLLRLLRLLLRRL
+RLRLLLRRLRRRLRRLRRRL
+LLLLLLLLRLLRRLLRLLLL
+LRLLRRLRLLLLLLLRLRRL
+LRLLRRLLLRRRRRLRRLRR
+LRLLRRLRLLRLRRLLLRLL
+RLLRRRRLRLRLRLRLLRRL
+
+Here is the checklist to verify the correctness of the employee's solution:
+
+
+               Token   Toss Slot   Final Slot   Coins
+RRRLLRRRLLRLRRLLLRLR          11           12      13
+RRRRRRRRRRLRRRRRLLRR           5           12      19
+LLLLLLLLRLRRLLRRLRLL          11            8       5
+RRRLLRRRLLRLLRLLLRRL          11           12      13
+RLRLLLRRLRRRLRRLRRRL          12           13      14
+LLLLLLLLRLLRRLLRLLLL          13            9       5
+LRLLRRLRLLLLLLLRLRRL          11           10       9
+LRLLRRLLLRRRRRLRRLRR          13           13      13
+LRLLRRLRLLRLRRLLLRLL          13           12      11
+RLLRRRRLRLRLRLRLLRRL          11           12      13
+
+Total: 13 + 19 + 5 + 13 + 14 + 5 + 9 + 13 + 11 + 13 = 115
+
+What is the highest number of coins that can be won with all the tokens?
 
 Part III
-...
+
+There is very little left to understand the actual gameplay.
+The actual machine has 20 slots, and in a single game, you receive 6 tokens to use #YOUR_NOTES.
+Tokens can be placed in any slots, in any order, but there is one important rule: each token must be placed in a different slot.
+
+I know all too well how the Order's control works.
+They are always interested in the smallest and largest number of coins that can be won in a single game, and calculating these values is the final task that the employees operating these machines must solve.
+
+Example based on the following notes:
+
+*.*.*.*.*.*.*.*.*
+.*.*.*.*.*.*.*.*.
+*.*.*...*.*...*..
+.*.*.*.*.*...*.*.
+*.*.....*...*.*.*
+.*.*.*.*.*.*.*.*.
+*...*...*.*.*.*.*
+.*.*.*.*.*.*.*.*.
+*.*.*...*.*.*.*.*
+.*...*...*.*.*.*.
+*.*.*.*.*.*.*.*.*
+.*.*.*.*.*.*.*.*.
+
+RRRLRLRRRRRL
+LLLLRLRRRRRR
+RLLLLLRLRLRL
+LRLLLRRRLRLR
+LLRLLRLLLRRL
+LRLRLLLRRRRL
+
+Here is the checklist to verify the correctness of the employee's solution:
+
+
+Minimum score: 13
+Maximum score: 43
+
+Therefore, the final answer is
+13 43
+.
+
+*.*.*.*.*.*.*.*.*.*.*.*.*
+.*.*.*.*.*.*.*.*.*.*.*.*.
+..*.*.*.*...*.*...*.*.*..
+.*...*.*.*.*.*.*.....*.*.
+*.*...*.*.*.*.*.*...*.*.*
+.*.*.*.*.*.*.*.*.......*.
+*.*.*.*.*.*.*.*.*.*...*..
+.*.*.*.*.*.*.*.*.....*.*.
+*.*...*.*.*.*.*.*.*.*....
+.*.*.*.*.*.*.*.*.*.*.*.*.
+*.*.*.*.*.*.*.*.*.*.*.*.*
+.*.*.*.*.*.*.*.*.*...*.*.
+*.*.*.*.*.*.*.*.*...*.*.*
+.*.*.*.*.*.*.*.*.....*.*.
+*.*.*.*.*.*.*.*...*...*.*
+.*.*.*.*.*.*.*.*.*.*.*.*.
+*.*.*...*.*.*.*.*.*.*.*.*
+.*...*.*.*.*...*.*.*...*.
+*.*.*.*.*.*.*.*.*.*.*.*.*
+.*.*.*.*.*.*.*.*.*.*.*.*.
+
+RRRLLRRRLLRLRRLLLRLR
+RRRRRRRRRRLRRRRRLLRR
+LLLLLLLLRLRRLLRRLRLL
+RRRLLRRRLLRLLRLLLRRL
+RLRLLLRRLRRRLRRLRRRL
+LLLLLLLLRLLRRLLRLLLL
+
+Here is the checklist to verify the correctness of the employee's solution for the second example:
+
+
+Minimum score: 25
+Maximum score: 66
+
+Therefore, the final answer is
+25 66
+.
+
+*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*
+.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.
+..*.*.*.*.*.*.........*.*.*.*.....*.*.*
+.*.*...*.*.*.*.*.*.*.*.*.*.*...*.*.*.*.
+*.*.*.*...*.*.*.*.*.....*.*.*.*...*.*..
+.*...*.*...*.*.*.*.*.*.*.....*.*.*.*.*.
+*.*.*.*.*.....*.*.*.*.*.*.*.*.*.*.*.*.*
+.*.*.*.*.*.*...*.*.*.*.....*.*.*.*...*.
+*.*...*.*.*.*.*.*.*.*...*.*.*...*.*.*.*
+.*...*.*.*.*.*.*.*.*...*.*.*.*.*.*.*.*.
+*.*.*.*.*.*...*.....*.*...*...*.*.*.*.*
+.*...*.*.*.*.*...*.*.*.*.*...*.*...*.*.
+*.*.*.*.*...*.*.*.*.*.*.*.*...*.*.*.*.*
+.*.*.*.*.*.*.*.*...*.*.*.*.*.*.*.*.*.*.
+....*.*.*.*...*.*.*.*.*.*.*...*.*.*...*
+.*.*.*...*.*.*.*.*...*.*.*.*.*.*.*.*...
+*.*.*.*.*.*.*.....*...*...*.*.*.*.*.*.*
+.*.*...*.....*.*.*.*.*.*.*...*.*.*.*.*.
+*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*
+.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.
+
+RRRRLLRRLLLLLLLRLLRL
+RRRRRRRLRRLRRLRRRLRR
+RRRLLRRRRRLRRRRRLRRR
+LLLLRRLLRRLLLLLRRLLL
+LRRRRLRRLRLLRLLRRLRR
+RRRRRRRRLRRRRLLRRRLR
+
+Here is the checklist to verify the correctness of the employee's solution for the last example:
+
+
+Minimum score: 39
+Maximum score: 122
+
+Therefore, the final answer is
+39 122
+.
+
+What are the smallest and largest numbers of coins that can be won in a single game? Provide the answer as two space-separated numbers, with the smallest number of coins first.

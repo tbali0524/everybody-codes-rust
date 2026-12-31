@@ -59,9 +59,9 @@ pub struct PuzzleMetaData<'a> {
 /// Array of seasons containing the arrays of the implemented puzzles.
 pub const PUZZLES: [Option<Season>; MAX_STORY_SEASONS + MAX_SEASONS] = [
     Some(crate::ec1::PUZZLES),
-    None,
-    None,
-    None,
+    Some(crate::ec2::PUZZLES),
+    Some(crate::ec3::PUZZLES),
+    Some(crate::ec4::PUZZLES),
     Some(crate::ec2024::PUZZLES),
     Some(crate::ec2025::PUZZLES),
     Some(crate::ec2026::PUZZLES),

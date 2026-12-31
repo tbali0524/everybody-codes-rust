@@ -62,7 +62,111 @@ In the example above the hidden message is WIN.
 What is the message hidden in the example you are analysing?
 
 Part II
-...
+
+ Of course, that was only an example showing the basic idea. The real messages had additional, misleading symbols which made the decoding process much more difficult. Additionally, processing the message according to the key only once was deemed insufficient, as it could be easily decoded by enemies.
+
+ Standard messages assumed that the operations for the whole message needed to be repeated
+ 100
+ times. Each time you start from the top left rotation point and from the beginning of the message key sequence.
+
+ You find another riddle in the book #YOUR_NOTES, where the hidden message is the number of potions used by Sir Enigmatus Encriptus during the battle with the HTML (Hulking Tapestry Mighty Leviathan).
+
+ Example based on the following notes:
+
+RRLL
+
+A.VI..>...T
+.CC...<...O
+.....EIB.R.
+.DHB...YF..
+.....F..G..
+D.H........
+
+ For each round, process the rotation points in row-major order: from left to right, then from top to bottom. The only points that do not rotate are those located on the edges.
+
+ Result after 1 round of operations:
+
+.C...E.....
+..IB...YFB.
+.A..V...>TO
+.CH....I...
+.D.....FR..
+D.<.H..G...
+
+ Results after 2, 3, 4, and 5 rounds:
+
+..C.V..F>.B
+A....B.I..Y
+.....E.F...
+.I<D.......
+.D...HG.T..
+C...H.OR...
+
+A....EB....
+...D..F..FI
+....C.G..BY
+V..D..O....
+.C..>HRH...
+I...<..T...
+
+....C.....F
+...D.D.....
+.A...ERHB.I
+...C...G...
+VI...<THB..
+..F>..Y.O..
+
+.....ED.B..
+A..C.D.G.H.
+......TH.F.
+C.FI..YR...
+..>V...<...
+......IB.O.
+
+ Results after 97, 98, 99, and 100 rounds:
+
+....IECBV..
+..>......YF
+.A.....I.O.
+C.R.B.<.F..
+D..D.......
+..T.G...HH.
+
+..........Y
+A...B.B.FI.
+...D.E..C.F
+I>T........
+C..DVG..OH.
+....R...<H.
+
+A..B.E.FC.I
+...........
+...D.....Y.
+....D...H..
+I..C.R.G.H.
+>.BVT.FO.<.
+
+...........
+..B.D.F.H..
+.A.C.E.G.I.
+..B.D.F.H..
+.>VICTORY<.
+...........
+
+ In the example above, the hidden message is VICTORY.
+
+Decode your message. What is the number of potions used by Sir Enigmatus Encriptus during the battle with the HTML?
 
 Part III
-...
+
+ The guard notices how adept you are with the arcane code and asks if you would like to try your hand at the official test. Every knight of the Order must pass it, so why not take this opportunity?
+
+ The test involves deciphering another message written by Sir Enigmatus Encriptus from when he was on a reconnaissance mission and had to count the number of knights on Little Ending Island preparing legions for a huge invasion!
+
+ The Order agreed to use
+ 1048576000
+ rounds of operations instead of the regular 100 for such important messages!
+
+ There is no way to do this by hand in a reasonable time; however, you have decoded the previous message, so you have something to experiment with.
+
+Decode your message. What was the number of knights on Little Ending Island?

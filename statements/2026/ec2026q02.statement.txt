@@ -22,7 +22,76 @@ The final checksum was therefore: 35124 + 43521 + 43512 =
 What was the final checksum of the research notes?
 
 Part II
-...
+
+Gimlock's second notebook #YOUR_NOTES looked almost identical to the first one,
+except that each group was missing the result of exactly one comparison.
+Apparently, forging a brand-new axe for every test had taken rather longer than expected.
+We suggested reusing an axe, but Gimlock called that "scientifically irresponsible."
+
+He asked us to help him complete the missing measurements,
+but before either of us could answer,
+Frodoff's eyes suddenly turned golden.
+He studied the notes for a few moments, then smiled.
+
+"Why bother making the last comparison?" he asked.
+"If alloy
+ 1 
+was harder than alloy
+ 2 
+,
+and alloy
+ 2 
+was harder than alloy
+ 3 
+,
+then alloy
+ 1 
+had to be harder than alloy
+ 3 
+as well."
+
+Gimlock and I exchanged a glance.
+Following Frodoff's reasoning, we deduced the missing comparison in every group,
+arranged the alloys from the hardest to the softest,
+and calculated the checksum exactly as before.
+We had been rather lucky. A missing comparison cannot always be deduced from the others, but Frodoff's method was enough to solve every group in these notes.
+
+Example based on the following notes:
+
+2<5 3>1 1>2 1<5 4<1 3>2 4<2 3>5 4<5
+2>1 3>2 1<5 4>5 2<5 3>1 4>3 2<4 5<3
+5>1 5>2 4>1 3>2 3<4 1>2 3>5 1<3 4>5
+
+This is the same example as in Part I, with exactly one comparison removed from each group.
+The missing comparison can still be deduced, so the alloy order, the resulting numbers, and the final checksum are identical.
+
+The final checksum is therefore again
+ 122157 
+.
+
+What was the final checksum of the second set of research notes?
 
 Part III
-...
+
+Gimlock disappeared into his workshop and eventually emerged with one last bundle of notes #YOUR_NOTES,
+rescued from beneath several years' worth of perfectly organised dwarven paperwork.
+These were from a very early stage of his research, and this time every group was missing many comparison results.
+
+With so many measurements missing, the deduction was no longer as obvious as before.
+Frodoff showed us that the remaining results, combined with the same reasoning, were enough to reconstruct the complete ordering of every alloy group
+from the hardest to the softest, and calculated the checksum exactly as before.
+
+Example based on the following notes:
+
+3>1 1>2 1<5 4<2 3>5
+2>1 2<5 3>1 4>3 2<4 5<3
+5>1 3<4 1>2 3>5
+
+This is the same example as in the previous parts, with some comparisons removed from each group.
+The remaining results are enough to determine the alloy order, so the resulting numbers and the final checksum are identical.
+
+The final checksum is therefore again
+ 122157 
+.
+
+What was the final checksum of the last set of research notes?

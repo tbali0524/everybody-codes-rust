@@ -31,7 +31,202 @@ The last step is to calculate the checksum:
 What is the checksum of the tree constructed from the list of nodes?
 
 Part II
-...
+
+The real process of building the tree may create two types of bonds: strong and weak.
+A strong bond is one where both the colour and the shape match.
+All bonds in Part I were therefore strong bonds.
+A weak bond is created when only the colour matches or only the shape matches
+between the plug and the socket.
+A node connects to the first socket encountered during the clockwise traversal
+that forms either a strong bond or a weak bond with its plug.
+
+Veronica suggests practising this change using a slightly longer list of nodes.
+The list is guaranteed to connect all nodes into a single tree again.
+Your task is still to build the tree and provide the checksum in exactly the same way as before.
+
+Example based on the following notes:
+
+
+id=1, plug=RED TRIANGLE, leftSocket=RED TRIANGLE, rightSocket=RED TRIANGLE, data=?
+id=2, plug=GREEN TRIANGLE, leftSocket=BLUE CIRCLE, rightSocket=GREEN CIRCLE, data=?
+id=3, plug=BLUE PENTAGON, leftSocket=BLUE CIRCLE, rightSocket=GREEN CIRCLE, data=?
+id=4, plug=RED TRIANGLE, leftSocket=BLUE PENTAGON, rightSocket=GREEN PENTAGON, data=?
+id=5, plug=RED PENTAGON, leftSocket=GREEN CIRCLE, rightSocket=GREEN CIRCLE, data=?
+
+Below are the individual steps of building the tree.
+
+Node
+ 1 
+is first on the list, so it becomes the root of the tree.
+
+Node
+ 2 
+creates a weak bond with the left socket of node
+ 1 
+, based on the shape.
+
+Node
+ 3 
+creates a weak bond with the left socket of node
+ 2 
+, based on the colour.
+
+Node
+ 4 
+creates a strong bond with the right socket of node
+ 1 
+.
+
+Node
+ 5 
+creates a weak bond with the left socket of node
+ 4 
+, based on the shape.
+
+After reading the ids of all nodes in the correct order, we obtain the following list:
+ 3, 2, 1, 5, 4 
+.
+The checksum is calculated the same way as in Part I:
+
+1 * 3 + 2 * 2 + 3 * 1 + 4 * 5 + 5 * 4 =
+ 50 
+
+What is the checksum of the tree constructed from the list of nodes?
 
 Part III
-...
+
+You’ve now mastered all the rules for connecting nodes into trees!
+The real process differs from what you’ve practised in just one small detail:
+strong bonds can break weak bonds.
+
+If a node circling the tree encounters a socket with which it can form a strong bond,
+and that socket is currently occupied by another node via a weak bond, the weak bond is broken and replaced by a strong bond with the new node.
+The detached node continues circling the tree to find a new place to connect.
+It resumes its search from the next position on the clockwise traversal, immediately after the newly formed strong bond.
+
+The list is guaranteed to connect all nodes into a single tree.
+Your task is again to build the tree and provide the checksum in exactly the same way as before.
+
+Example based on the following notes:
+
+
+id=1, plug=RED TRIANGLE, leftSocket=RED TRIANGLE, rightSocket=RED TRIANGLE, data=?
+id=2, plug=GREEN TRIANGLE, leftSocket=BLUE CIRCLE, rightSocket=GREEN CIRCLE, data=?
+id=3, plug=BLUE PENTAGON, leftSocket=BLUE CIRCLE, rightSocket=GREEN CIRCLE, data=?
+id=4, plug=RED TRIANGLE, leftSocket=BLUE PENTAGON, rightSocket=GREEN PENTAGON, data=?
+id=5, plug=RED PENTAGON, leftSocket=GREEN CIRCLE, rightSocket=GREEN CIRCLE, data=?
+
+Below are the individual steps of building the tree.
+
+Node
+ 1 
+is first on the list, so it becomes the root of the tree.
+
+Node
+ 2 
+creates a weak bond with the left socket of Node
+ 1 
+, based on the shape.
+
+Node
+ 3 
+creates a weak bond with the left socket of Node
+ 2 
+, based on the colour.
+
+Node
+ 4 
+creates a strong bond with the left socket of node
+ 1 
+.
+Node
+ 2 
+is detached and circles the tree in search of a new place to connect,
+starting from the position from which it was displaced.
+It finds a matching socket at the right socket of node
+ 1 
+,
+creating a weak bond based on the shape.
+
+Node
+ 5 
+creates a weak bond with the left socket of node
+ 4 
+, based on the shape.
+
+After reading the ids of all nodes in the correct order, we obtain the following list:
+ 5, 4, 1, 3, 2 
+.
+The checksum is calculated the same way as in previous parts:
+
+1 * 5 + 2 * 4 + 3 * 1 + 4 * 3 + 5 * 2 =
+ 38 
+
+
+id=1, plug=RED TRIANGLE, leftSocket=BLUE TRIANGLE, rightSocket=GREEN TRIANGLE, data=?
+id=2, plug=GREEN TRIANGLE, leftSocket=BLUE CIRCLE, rightSocket=GREEN CIRCLE, data=?
+id=3, plug=BLUE PENTAGON, leftSocket=BLUE CIRCLE, rightSocket=GREEN CIRCLE, data=?
+id=4, plug=RED TRIANGLE, leftSocket=BLUE PENTAGON, rightSocket=GREEN PENTAGON, data=?
+id=5, plug=BLUE TRIANGLE, leftSocket=GREEN CIRCLE, rightSocket=RED CIRCLE, data=?
+id=6, plug=BLUE TRIANGLE, leftSocket=GREEN CIRCLE, rightSocket=RED CIRCLE, data=?
+
+The second example is a little more interesting, as it triggers a small chain reaction; something that is very likely to happen in the real analysis!
+Below are the individual steps of building the tree.
+
+Node
+ 1 
+is first on the list, so it becomes the root of the tree.
+
+Node
+ 2 
+creates a weak bond with the left socket of node
+ 1 
+, based on the shape.
+
+Node
+ 3 
+creates a weak bond with the left socket of node
+ 2 
+, based on the colour.
+
+Node
+ 4 
+creates a weak bond with the right socket of node
+ 1 
+, based on the shape.
+
+Node
+ 5 
+creates a strong bond with the left socket of node
+ 1 
+.
+Node
+ 2 
+is detached and creates a strong bond with the right socket of node
+ 1 
+.
+As a result, node
+ 4 
+is detached and creates a weak bond with the right socket of node
+ 5 
+.
+Note that node
+ 4 
+circles the tree starting from the point where it was detached,
+and must pass by the root node as well in order to find its target position.
+
+Node
+ 6 
+creates a weak bond with the left socket of node
+ 4 
+, based on the colour.
+
+After reading the ids of all nodes in the correct order, we obtain the following list:
+ 5, 6, 4, 1, 3, 2 
+.
+The checksum is calculated the same way as in previous parts:
+
+1 * 5 + 2 * 6 + 3 * 4 + 4 * 1 + 5 * 3 + 6 * 2 =
+ 60 
+
+What is the checksum of the tree constructed from the list of nodes?

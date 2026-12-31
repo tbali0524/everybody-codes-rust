@@ -30,7 +30,66 @@ steps.
 How many steps does Legolink need to reach the bottom-right square by the shortest route?
 
 Part II
-...
+
+Legolink needed more Magma Herb for the potion. His map showed another cave nearby.
+With his white hair still intact, he decided he could manage one more volcanic cave.
+
+Legolink drew another map #YOUR_NOTES using the same symbols.
+The crust formed a single patch, and its exposed edges made one continuous loop.
+Only the edges had cooled enough to run along.
+
+An exposed edge was a side of a
+ # 
+square that bordered a
+ . 
+or the space beyond the map.
+Each such side was
+ 1 
+unit long.
+If two
+ # 
+squares touched only at a corner, he had to turn along the edge of the square he was already following.
+
+Legolink set off from the outer corner of the top-left square.
+The crust crumbled behind him, so he could use each edge only once.
+He had to follow the loop to the herb at the outer corner of the bottom-right square,
+then keep going until he was back at the start.
+
+Example based on the following notes:
+
+####.######
+#.#.##..#..
+##.##.##..#
+#.#.###.###
+#.###.###.#
+###.##.#.##
+
+The green line shows the full loop, which is
+ 94 
+units long.
+
+What is the total distance Legolink must travel to collect the Magma Herb and return to the starting point?
 
 Part III
-...
+
+Legolink went to one last cave for the rest of the Magma Herb.
+He sketched the lava field #YOUR_NOTES. Its exposed edges formed one continuous loop, just as in the previous cave.
+
+This time, Legolink spotted daylight coming through a tunnel beside the herb.
+He could leave through it as soon as he reached the bottom-right corner.
+From the top-left corner, he could follow the loop in either direction and take whichever route was shorter.
+
+Example based on the following notes:
+
+####.######
+#.#.##..#..
+##.##.##..#
+#.#.###.###
+#.###.###.#
+###.##.#.##
+
+The green route is
+ 31 
+units long. Going the other way would take 63 units.
+
+What is the shortest distance Legolink must travel along the exposed edges to reach the bottom-right corner?

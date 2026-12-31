@@ -40,7 +40,29 @@ There are many other ways to connect the stars into a single structure; however,
 What is the size of the constellation created from all the stars on your part of the sky?
 
 Part II
-...
+
+ The second round of the task is exactly the same. The only changes are the size of the sky you need to analyse and the number of stars to connect into a single constellation. However, your method is very well prepared for slightly larger notes!
+
+What is the size of the constellation created from all the stars on your part of the sky?
 
 Part III
-...
+
+ There is also a special type of constellation called a brilliant constellation. They function similarly to regular constellations, but the distance between connected stars must be less than 6. If two stars or groups of stars are further apart, they are considered as separate brilliant constellations.
+
+ The final round involves finding brilliant constellations on the given fragment of the sky. Identify the three largest brilliant constellations and multiply their sizes to get the final answer.
+
+ Example based on the following notes:
+
+.......................................
+..*.......*...*.....*...*......**.**...
+....*.................*.......*..*..*..
+..*.........*.......*...*.....*.....*..
+......................*........*...*...
+..*.*.....*...*.....*...*........*.....
+.......................................
+
+There are 4 brilliant constellations with sizes (from the left): 14, 21, 24, and 31.
+
+Multiplying the three largest sizes gives 31 * 24 * 21 = 15624.
+
+Find the three largest brilliant constellations on your new part of the sky. What is the result of multiplying their sizes?

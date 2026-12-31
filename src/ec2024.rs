@@ -10,16 +10,16 @@ pub mod ec2024q07;
 pub mod ec2024q08;
 pub mod ec2024q09;
 pub mod ec2024q10;
-// pub mod ec2024q11;
-// pub mod ec2024q12;
-// pub mod ec2024q13;
-// pub mod ec2024q14;
-// pub mod ec2024q15;
-// pub mod ec2024q16;
-// pub mod ec2024q17;
-// pub mod ec2024q18;
-// pub mod ec2024q19;
-// pub mod ec2024q20;
+pub mod ec2024q11;
+pub mod ec2024q12;
+pub mod ec2024q13;
+pub mod ec2024q14;
+pub mod ec2024q15;
+pub mod ec2024q16;
+pub mod ec2024q17;
+pub mod ec2024q18;
+pub mod ec2024q19;
+pub mod ec2024q20;
 
 /// array of implemented solutions for the season
 pub const PUZZLES: crate::ec::Season = [
@@ -33,14 +33,14 @@ pub const PUZZLES: crate::ec::Season = [
     Some((ec2024q08::metadata, ec2024q08::solve)),
     Some((ec2024q09::metadata, ec2024q09::solve)),
     Some((ec2024q10::metadata, ec2024q10::solve)),
-    None, // Some((ec2024q11::metadata, ec2024q11::solve)),
-    None, // Some((ec2024q12::metadata, ec2024q12::solve)),
-    None, // Some((ec2024q13::metadata, ec2024q13::solve)),
-    None, // Some((ec2024q14::metadata, ec2024q14::solve)),
-    None, // Some((ec2024q15::metadata, ec2024q15::solve)),
-    None, // Some((ec2024q16::metadata, ec2024q16::solve)),
-    None, // Some((ec2024q17::metadata, ec2024q17::solve)),
-    None, // Some((ec2024q18::metadata, ec2024q18::solve)),
-    None, // Some((ec2024q19::metadata, ec2024q19::solve)),
-    None, // Some((ec2024q20::metadata, ec2024q20::solve)),
+    Some((ec2024q11::metadata, ec2024q11::solve)),
+    Some((ec2024q12::metadata, ec2024q12::solve)),
+    Some((ec2024q13::metadata, ec2024q13::solve)),
+    Some((ec2024q14::metadata, ec2024q14::solve)),
+    Some((ec2024q15::metadata, ec2024q15::solve)),
+    Some((ec2024q16::metadata, ec2024q16::solve)),
+    Some((ec2024q17::metadata, ec2024q17::solve)),
+    Some((ec2024q18::metadata, ec2024q18::solve)),
+    Some((ec2024q19::metadata, ec2024q19::solve)),
+    Some((ec2024q20::metadata, ec2024q20::solve)),
 ];

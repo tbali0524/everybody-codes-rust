@@ -70,7 +70,137 @@ The required sum is:
 What was the sum of the growth times for all plants?
 
 Part II
-...
+
+After watching the first experiments, we decided that total plant size was not the best way to keep its growth under control.
+A long branch could contain many elements without making the plant much harder to handle.
+What really worried us was the number of directions in which it could keep growing.
+
+So we changed our approach.
+Instead of limiting the total number of elements, we limited the number of leaves.
+A leaf was the growing tip at the end of a branch.
+After the first second, the plant had one leaf, and every new branch created during a split added one more.
+
+The growth rules remained exactly the same.
+Every branch extended by one element per second, and branches split when they reached their
+
+ growth 
+value.
+This time, however, the
+ limit 
+value described the maximum number of leaves.
+
+The experiment stopped at the end of the first second when the number of leaves
+reached or exceeded the limit.
+
+Using the new plant definitions #YOUR_NOTES, I needed to determine how many seconds each plant grew
+before reaching its leaf limit, and add all those times together.
+
+Example based on the following notes:
+
+id=1, growth=3, limit=10
+id=2, growth=5, limit=20
+id=3, growth=7, limit=30
+
+For plant
+ 1 
+, the shape develops in exactly the same way as before:
+
+                                                            \ / \ / \ / \ /
+                                                             +   +   +   +
+                                                              \ /     \ /
+                                                               +       +
+                                             \   / \   /        \ / \ /
+                                              \ /   \ /          +   +
+                                               +     +            \ /
+                                                \   /              +
+                                  \ / \ /        \ /                \ / \ /
+                                   +   +          +                  +   +
+                         \   /      \ /            \   /              \ /
+                          \ /        +              \ /                +
+                  \ /      +         \ /             +                 |/
+             |     +       |          +              |                 +
+   .    |    |     |       |          |              |                 |
+
+   0    1    2     3       4          5              6                 7
+
+This time, only the leaves at the ends of the branches matter.
+The number of leaves after each second is:
+
+Second:  1   2   3   4   5   6   7
+Leaves:  1   1   2   2   5   5  14
+
+The limit of
+ 10 
+leaves is first reached or exceeded after
+ 7 
+seconds,
+when the plant has
+ 14 
+leaves.
+
+Applying the same rules to plant
+ 2 
+gives:
+
+Second:  1   2   3   4   5   6   7   8   9  10  11  12  13  14
+Leaves:  1   1   1   1   2   2   2   4   5   5   9  13  14  22
+
+Its limit of
+ 20 
+leaves is first reached or exceeded after
+ 14 
+seconds.
+
+For plant
+ 3 
+, the leaf count develops as follows:
+
+Second:  1   2   3   4   5   6   7   8   9  10  11  12  13  14  15  16  17  18  19  20  21
+Leaves:  1   1   1   1   1   1   2   2   2   2   4   4   5   5   9   9  13  13  22  22  34
+
+Its limit of
+ 30 
+leaves is first reached or exceeded after
+ 21 
+seconds.
+
+The growth times are therefore:
+
+Plant 1:  7 seconds
+Plant 2: 14 seconds
+Plant 3: 21 seconds
+
+The required sum is:
+
+7 + 14 + 21 =
+ 42 
+
+What was the sum of the growth times for all plants?
 
 Part III
-...
+
+Our new way of controlling the plants seemed to work.
+Watching the number of leaves gave us a much better idea of when the growth became dangerous.
+More importantly, none of the experiments had escaped the laboratory yet.
+
+There was only one thing left to check before we trusted the weapon inside Nulldor.
+The small experiments had behaved exactly as expected, but the real plants would grow on a much larger scale.
+We prepared another set of varieties #YOUR_NOTES, this time covering a much wider range of
+
+ growth 
+and
+ limit 
+values, including some considerably larger than before.
+
+All the rules from Part II remained exactly the same.
+Every branch grew by one element per second, branches split in the same way,
+and the
+ limit 
+still referred to the number of leaves.
+The experiment still ended after the first second in which the number of leaves reached or exceeded that limit.
+
+Actually growing plants of this size did not seem like a particularly good idea.
+Fortunately, our earlier experiments had given us enough information to
+calculate their growth efficiently without simulating every single second.
+
+What was the sum of the growth times for all plants?

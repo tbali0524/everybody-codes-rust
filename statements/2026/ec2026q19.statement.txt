@@ -61,7 +61,215 @@ white crystal cubes on the platform inside the structure.
 How many white crystal cubes must be placed on the platform for the first stained-glass window?
 
 Part II
-...
+
+Once the first stained-glass window was complete, I moved on to the second wall.
+The instructions looked almost the same, but there was one complication.
+The second layer was no longer described using colour letters.
+Instead, it contained the numbers
+
+ 1 
+,
+
+ 2 
+,
+
+ 3 
+
+and
+
+ 4 
+.
+A note attached to the drawing #YOUR_NOTES explained that
+each number represented a different one of the four original colours:
+
+ C 
+,
+ M 
+,
+ Y 
+or
+ K 
+.
+The same number had to stand for the same colour throughout the second layer, but the actual assignment was missing.
+
+Apart from that, all the rules remained the same.
+The two layers were placed directly on top of each other,
+and every pair of crystal pieces mixed using the same rules as before.
+
+The instructions said to choose an assignment of colours to the four numbers
+that produced the largest possible number of white crystal cubes.
+As before, this number was found by counting the resulting colours,
+taking the three most common ones and multiplying their numbers of squares together.
+
+Example based on the following notes:
+
+CCCCC
+MMMMM
+YYYYY
+KKKKK
+CCMYY
+
+14231
+14231
+14231
+14231
+14231
+
+The first grid still describes the first layer:
+
+CCCCC
+MMMMM
+YYYYY
+KKKKK
+CCMYY
+
+The second grid describes the second layer,
+but its four colours are represented by numbers:
+
+14231
+14231
+14231
+14231
+14231
+
+One assignment that gives the largest possible result is:
+
+1 = M
+2 = C
+3 = Y
+4 = K
+
+With this assignment, the combined stained-glass window becomes:
+
+BKCGB
+MKBRM
+RKGYR
+KKKKK
+BKBYR
+
+The three most common resulting colours appear
+
+ 9 
+,
+
+ 5 
+
+and
+
+ 4 
+
+times.
+Their product is 180, so I had to place exactly
+
+ 180 
+
+white crystal cubes on the platform.
+
+What is the largest possible number of white crystal cubes that must be placed on the platform for the second stained-glass window?
 
 Part III
-...
+
+Two stained-glass windows were complete.
+I moved to the last wall and checked the final instructions #YOUR_NOTES.
+This time, they contained only one grid.
+It described the first layer of the window, but the second layer was entirely up to me.
+I could place exactly one crystal piece behind each square of the first layer.
+For the second layer, I could use only
+
+ C 
+,
+
+ M 
+
+and
+
+ Y 
+
+pieces.
+Black
+ K 
+pieces could not be used.
+
+The colour-mixing rules remained exactly the same as before.
+This also meant that every
+ K 
+already present in the first layer
+would still produce
+ K 
+, regardless of which allowed piece was placed behind it.
+
+I could choose the colour of every piece in the second layer independently.
+As before, multiplying the square counts of the three most common resulting colours
+gave the number of white crystal cubes.
+I closed my eyes and used my new powers to explore every possible future at once,
+trying all three colours at each successive square and comparing the results of every complete arrangement.
+No combination could be left unchecked. Frodoff's fate depended on it.
+Then I chose the combination that yielded the largest possible number of white crystal cubes
+to place on the platform.
+
+Example based on the following notes:
+
+CCMM
+YYKK
+
+The notes describe only the first layer:
+
+CCMM
+YYKK
+
+One possible choice for the second layer is:
+
+MMCY
+MMCC
+
+Combining these two layers produces:
+
+BBBR
+RRKK
+
+The three most common colours appear
+
+ 3 
+,
+
+ 3 
+
+and
+
+ 2 
+
+times.
+Their product is 18.
+No other choice of the second layer can produce a larger result,
+so I would need to place exactly
+
+ 18 
+
+white crystal cubes on the platform.
+
+CCCMMM
+CCMMYY
+CCCYKK
+CMMYYK
+
+For the second example, the largest possible number of white crystal cubes,
+after choosing the second layer optimally, is
+
+ 343 
+.
+
+CCCCYMMM
+CCMMMYYY
+CCCYYYMM
+MMCCCYYY
+YYYMMMCC
+CCYYMMKK
+MMYYCCKK
+YYYCCMMM
+
+For the third example, the largest possible number of white crystal cubes is
+
+ 8000 
+.
+
+What is the largest possible number of white crystal cubes that must be placed on the platform for the third stained-glass window?

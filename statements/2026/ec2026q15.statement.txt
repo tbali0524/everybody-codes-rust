@@ -35,7 +35,117 @@ seconds, and it looks like this:
 What is the minimum number of seconds required for the wagon to collect sulphur from every deposit and reach E ?
 
 Part II
-...
+
+The Ents' plants had already started doing their work behind us,
+so there was no reason to stay and watch.
+We moved on to the next section of the sulphur mines,
+where I prepared another map #YOUR_NOTES.
+
+The new caverns had the same regular structure as before, and the wagon's movement rules remained unchanged.
+This time, however, we were directly beneath Nulldor's military barracks.
+Bringing down only the entrance would not be enough here.
+We needed to collect considerably more sulphur
+to give the Ents' plants enough fuel to destroy the entire structure above us.
+
+There was something new about the sulphur deposits in this part of the mine.
+They were still active, with fresh sulphur constantly falling from the cavern ceiling.
+This meant that every time the wagon passed through a deposit marked with
+ @ 
+,
+it could collect another unit of sulphur.
+Sulphur could therefore be collected from the same deposit any number of times, and we didn't have to visit every deposit.
+
+We still could not afford to keep Frodoff waiting indefinitely.
+The wagon had to reach
+ E 
+as quickly as possible,
+carrying at least
+ 2026 
+units of sulphur.
+
+Example based on the following notes:
+
+#####################################################
+#.@.........#................#.....................##
+#.#########@#.##############.#.###################.##
+#.#.......#.#.##..........##.#.###..@..@......@###.##
+#.#.#####.#.#.##.########.##.#.###@###########.###.##
+#.#.#@@@#.#.#.##.##....##.##@#.###.###.....###.###.##
+#.#.#.#.#.#.#.##.##.##.##.##.#.###.###.###.###.###.##
+S...................................................E
+#.#.#.#.#.#.#.##.##.##.##.##.#.###.###.###.###.###@##
+#.#.#...#.#.#.##@##.@..##.##.#.###.###@....###.###.##
+#.#.#####.#.#.##.########.##.#.###.###########.###.##
+#.#.......#.#.##..@.......##.#.###.............###.##
+#.#########.#.##############.#.###################.##
+#...........#................#................@....##
+#####################################################
+
+The fastest route that reaches
+ E 
+with at least
+ 2026 
+
+units of sulphur takes
+ 5448 
+seconds.
+
+What is the minimum number of seconds required for the wagon to collect at least
+ 2026 
+units of sulphur and reach
+ E 
+?
 
 Part III
-...
+
+Nulldor's castle was our last target. Within its walls stood Glitchron's tower,
+which housed the source of his dark power.
+I knew we'd need far more sulphur than before to bring them both down.
+Gimlock set up the wagon to follow a programmed route so we could get clear before the Ents' plants started growing.
+While he worked, I drew one last map of the caverns #YOUR_NOTES.
+The tunnels followed the same pattern, the deposits were still active, and the wagon moved by the same rules.
+
+We planned to release the plants in the chamber marked
+ E 
+, directly beneath the castle.
+We'd worked out that the plants needed exactly
+ 202620262026 
+units of sulphur.
+A single unit too many or too few would ruin the plan.
+
+We still had to find the quickest route that would deliver the right amount.
+Then we could load the route, send the wagon on its way and hurry out of Nulldor.
+
+Example based on the following notes:
+
+#####################################################
+#.@.........#................#..........@..........##
+#.#########@#.##############.#.###################.##
+#.#...@...#.#.##.....@....##.#.###..@..@......@###.##
+#.#.#####.#.#.##.########.##.#.###@###########.###.##
+#.#.#@@@#.#.#.##.##..@.##.##@#.###.###..@..###.###.##
+#.#.#.#.#.#.#.##.##.##.##.##.#.###.###.###.###.###.##
+S...................................................E
+#.#.#.#.#.#.#.##.##.##.##.##.#.###.###.###.###.###@##
+#.#.#.@.#.#.#.##@##.@..##.##.#.###.###@....###.###.##
+#.#.#####.#.#.##.########.##.#.###.###########.###.##
+#.#...@...#.#.##..@.......##.#.###......@......###.##
+#.#########.#.##############.#.###################.##
+#.....@.....#........@.......#................@....##
+#####################################################
+
+For this map, the fastest route to
+ E 
+with exactly
+
+ 202620262026 
+units of sulphur takes
+
+ 540320698784 
+seconds.
+
+What is the shortest time, in seconds, for the wagon to reach
+ E 
+carrying exactly
+ 202620262026 
+units of sulphur?

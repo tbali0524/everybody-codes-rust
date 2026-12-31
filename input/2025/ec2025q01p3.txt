@@ -1,0 +1,3 @@
+Orontyr,Kharadarin,Fyrhynd,Fenynn,Brivnor,Xaralnoris,Axalnix,Axalbryn,Krythmyr,Yndzar,Rythanvoran,Zraalrex,Urithnoris,Falulth,Nyrixzal,Zyrnoris,Elarselor,Lornoris,Zaradir,Rythzryn,Xaraladar,Zalvynar,Daradir,Ulmarjoris,Nexdar,Olarynn,Zyngonn,Zyraxar,Grimiral,Xendfroth
+
+L20,R47,L8,R41,L11,R15,L38,R42,L11,R33,L17,R17,L14,R8,L14,R24,L44,R23,L24,R38,L5,R40,L5,R31,L5,R40,L5,R18,L5,R42,L5,R34,L5,R49,L5,R16,L5,R25,L5,R19,L27,R30,L9,R35,L43,R19,L8,R44,L27,R28,L27,R18,L46,R34,L44,R33,L23,R44,L14

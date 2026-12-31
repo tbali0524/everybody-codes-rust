@@ -27,7 +27,53 @@ There are many ways to pack crates; however, out of all the packing options, the
 What is the largest possible set of crates that can be formed from a given list?
 
 Part II
-...
+
+The knight nods, confirming your answer. It seems that it was just a small test of your skills.
+You are receiving another list with the sizes of the crates #YOUR_NOTES. The packing rules remain the same as before.
+
+One of the purchased items is a special mushroom used for brewing potions, which will fit in any crate from the received list, but it cannot be packed with anything else and needs a bit of air to survive the journey.
+That's why it needs to be packed into the smallest possible set of exactly
+ 20 
+crates.
+This will allow the larger crates remain continuously available.
+
+Example based on the following notes:
+
+4,51,13,64,57,51,82,57,16,88,89,48,32,49,49,2,84,65,49,43,9,13,2,3,75,72,63,48,61,14,40,77
+
+To pack the mushroom into exactly 20 crates according to the rules, the following sizes should be used:
+
+
+75 > 72 > 65 > 64 > 63 > 61 > 57 > 51 > 49 > 48 > 43 > 40 > 32 > 16 > 14 > 13 > 9 > 4 > 3 > 2
+
+The total size of this set is 781, and it is the smallest possible set of 20 crates for this list of crates.
+
+Pack the mushroom into exactly
+ 20 
+crates. What is the smallest possible set of the crates that can be used for this purpose?
 
 Part III
-...
+
+The mushroom and other goods are loaded onto the carts. The only task left is to pack the empty crates #YOUR_NOTES.
+
+Your final task is to pack these crates as efficiently as possible.
+The rules for packing remain unchanged.
+There is also no limit on the number of crates that can be packed into one set.
+The goal is to pack everything into as few sets as possible.
+
+Example based on the following notes:
+
+4,51,13,64,57,51,82,57,16,88,89,48,32,49,49,2,84,65,49,43,9,13,2,3,75,72,63,48,61,14,40,77
+
+The given list can be packed into
+ 3 
+sets.
+
+Here is an example of such packaging:
+
+
+88 > 82 > 64 > 57 > 51 > 49 > 16 > 13 > 4 > 2
+89 > 84 > 65 > 61 > 57 > 51 > 49 > 48 > 43 > 32 > 2
+77 > 75 > 72 > 63 > 49 > 48 > 40 > 14 > 13 > 9 > 3
+
+Pack the given list as efficiently as possible. How many sets do you need for this?

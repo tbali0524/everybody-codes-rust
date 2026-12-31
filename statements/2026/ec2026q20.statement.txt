@@ -24,7 +24,178 @@ They use 26 , 24 and 25 segments respectively, giving a total of
 What is the total number of segments used by all correct equations?
 
 Part II
-...
+
+The Curse was not pleased that Frodoff had reclaimed some of its treasures.
+It let another handful of glowing segments fall. As before, they settled into equations on their own.
+This time, Frodoff immediately noticed something unusual.
+Some of the equations contained an additional symbol:
+
+ A 
+.
+The creature gave him a crooked grin.
+The new riddles did not use the decimal system at all.
+They were written in base 11, where
+ A 
+represented the decimal value
+ 10 
+.
+
+The first few values therefore looked like this:
+
+Decimal   Base 11       Decimal   Base 11
+      0         0            21        1A
+      1         1            22        20
+      2         2            23        21
+      3         3            24        22
+      4         4            25        23
+      5         5            26        24
+      6         6            27        25
+      7         7            28        26
+      8         8            29        27
+      9         9            30        28
+     10         A            31        29
+     11        10            32        2A
+     12        11            33        30
+     13        12            34        31
+     14        13            35        32
+     15        14            36        33
+     16        15            37        34
+     17        16            38        35
+     18        17            39        36
+     19        18            40        37
+     20        19
+
+The new digit
+ A 
+was also made from straight glowing segments and used 6 segments.
+
+All the other digits and symbols used exactly the same number of segments as before.
+
+Frodoff examined the new equations formed by the segments #YOUR_NOTES.
+As before, he had to count the segments used in all the mathematically correct equations.
+There was one more rule to the creature's game:
+it refused to accept a decimal total.
+Its treasures had to be counted in the same system as its riddles,
+so Frodoff had to express the final total number of segments in base 11 as well.
+If he gave the right answer, he would win back all the segments from that round.
+
+Example based on the following notes:
+
+10 + 2A = 13 + 27
+98 - 54 = 76 - 32
+10 + 12 = 30 - 9
+20 - 10 = 5 + 5
+
+Remember that all values are written in base 11.
+The first three equations are correct, while the last one is not.
+Therefore, only these equations are counted:
+
+They use
+ 40 
+,
+ 45 
+and
+ 37 
+segments respectively.
+
+This gives
+ 122 
+segments in decimal,
+which is
+ 101 
+in base 11.
+
+What is the total number of segments used by all correct equations, written in base 11?
 
 Part III
-...
+
+Frodoff had already taken back so many of the Curse's treasures that the creature finally lost its temper.
+It scattered all its remaining glowing segments. As before, they settled into equations on their own.
+Then it hissed that the rules were changing.
+
+ 
+ "This time, all or nothing!"
+        
+
+Its long dark hands darted across the equations, moving segments from place to place.
+Frodoff tried to follow what it was doing.
+
+ 
+ "NO PEEKING!"
+        
+
+The Curse hid the equations behind a cloud of black smoke while it finished moving the segments.
+
+When the smoke cleared, Frodoff studied the equations #YOUR_NOTES.
+Some of them still made sense. Others looked wrong from the moment he read them.
+He reached for a glowing segment, and the Curse tapped the ground beside his hand.
+
+"Keep the equations that are already right," it said.
+"If one is wrong, see if you can make it right by moving exactly one segment. Leave out any equation you can't fix that way."
+
+The Curse pointed at a glowing segment and twisted its hand as if turning the piece.
+"You can move it within its own symbol or to another symbol in the same equation. Turn it if you like.
+Digits have to stay valid base 11 digits, and operators have to stay either
+ + 
+or
+ - 
+.
+And keep your hands off the
+ = 
+sign."
+
+"Count the segments in every equation that's already correct or can be fixed in one move.
+Give me the total in base 11," it said.
+The Curse leaned closer. "Answer correctly and you'll get your whole mind back. Get it wrong, and it's mine forever."
+
+Frodoff also noticed that some numbers had leading zeros.
+He included those zeros when counting the segments in correct or repairable equations.
+He took a slow breath and looked at the first equation again.
+His hand had started shaking.
+
+Example based on the following notes:
+
+1 + 1 = 5 - 1
+1 + 1 = 3 - 3
+0 - 1 = 1 + 7
+1 + 1 = 1 - 6
+1 + 1 = 2 - 1
+1 + 1 = 5 + 7
+1 + 4 = 9 - 9
+1 + 1 = 2 + 9
+1 + 1 = 1 + 2
+
+The diagram shows a repair for each of the first eight equations:
+
+No single move makes
+ 1 + 1 = 1 + 2 
+correct.
+The other eight equations use
+ 148 
+segments, or
+ 125 
+in base 11.
+
+4469 - 5934 = 1631 - 2AA7
+8471 - 2276 = 4510 + 2736
+A767 - 6104 = 1825 + 2538
+9961 + 1140 = 5963 + 2974
+9188 - 406A = 3598 + 1533
+96A6 - 1606 = 4676 - 3524
+9114 - 15A2 = 5258 + 2371
+7023 - 2209 = 1433 + 3436
+921A - 2696 = 2A91 + 3688
+8492 - 2055 = 4186 + 3260
+1234 + 4567 = 8901 + 2345
+
+The diagram shows the first equation, which is already correct, and one possible repair for each of the next nine.
+The eleventh equation in the notes cannot be fixed by moving a single segment.
+
+The ten equations that are already correct or can be repaired in one move use a total of
+ 828 
+segments in decimal,
+or
+ 693 
+in base 11.
+
+What is the total number of segments used by all correct or repairable equations, written in base 11?

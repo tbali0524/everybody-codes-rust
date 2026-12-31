@@ -57,7 +57,9 @@ Detailed steps below.
 - __Get the seed value__: Send a GET request to: [https://api.everybody.codes/user/me] and read the `seed` value. The `{SEED}` is constant for the user, so you need to get it only once.
 - __Get the encoded input__: Send a GET request to: [https://everybody.codes/assets/{YYYY}/{D}/input/{SEED}.json], where the Year and Day are not padded. The response will return encoded input notes for all 3 parts of the given puzzle in json with keys 1, 2 and 3.
 - __Get the AES key__: Send a GET request to [https://api.everybody.codes/event/{YYYY}/quest/{D}], where the Year and Day are not padded. You will receive the AES keys required for decoding (for the parts you solved). Each part of each Quest has a different key.
-- __Decrypt__ the encoded input with the AES key and save result to a local file in `input/{YYYY}/` subfolder. Filename convention is `ec{YYYY}q{DD}p{P}.txt`. where `{P}` is the part number (1, 2 or 3). There is a sample decoder java function in [.agents/skills/download-puzzle/references/decode.java], but you don't need to use this, you can use your own code.
+- __Decrypt__ the encoded input with the AES key and save result to a local file in `input/{YYYY}/` subfolder. Filename convention is `ec{YYYY}q{DD}p{P}.txt`. where `{P}` is the part number (1, 2 or 3). Use the reusable standard-library Python decoder in [.agents/skills/download-puzzle/references/decode.py]: pass the key and either the encrypted hex string, a file containing it, or `-`/stdin (recommended for large inputs), plus an optional output file:
+    - `python .agents/skills/download-puzzle/references/decode.py "<AES_KEY>" "<ENCRYPTED_HEX>" "input/{YYYY}/ec{YYYY}q{DD}p{P}.txt"`
+    - The key is UTF-8 encoded and the IV is its first 16 bytes, matching [.agents/skills/download-puzzle/references/decode.java].
 
 ## Logging
 

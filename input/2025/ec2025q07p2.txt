@@ -1,0 +1,29 @@
+Hyraphor,Paldnarith,Paldsar,Xanoth,Paldnarith,Hyraoth,Sarnural,Paldfarin,Brynoth,Xanzeth,Ascalzeth,Paldural,Garural,Xendnarith,Xendsar,Quarnural,Paldgonn,Orahoth,Quarnzeth,Xendsarix,Sarnsar,Sarnnarith,Quarnsarix,Sarnfarin,Xendfarin,Brynzeth,Xanural,Orahzeth,Hyrafarin,Xangonn,Xansar,Hyragonn,Xendgonn,Ascalnarith,Paldzeth,Sarnphor,Quarnsar,Paldsarix,Garsar,Xendphor,Hyrazeth,Orahnarith,Garnarith,Xendoth,Brynural,Hyranarith,Gargonn,Ascalnarith,Hyrasar,Ascaloth,Paldoth,Hyraural,Xendural,Garnarith,Sarnnarith,Ascalsar,Quarnphor,Quarnoth,Garfarin,Sarngonn,Xanfarin,Orahgonn,Ascalphor,Quarnfarin,Garoth,Brynphor,Xendzeth,Xannarith,Brynfarin,Sarnoth,Xannarith,Quarnnarith,Garzeth,Hyrasarix,Xendnarith,Sarnsarix,Paldphor,Bryngonn,Brynnarith,Xanphor,Brynsarix,Sarnzeth,Brynsar,Garphor,Ascalfarin,Xansarix,Orahphor,Quarnnarith,Orahfarin,Ascalural,Orahsar,Ascalsarix,Orahsarix,Hyranarith,Garsarix,Quarngonn,Orahnarith,Orahural,Brynnarith,Ascalgonn
+
+a > r,l,h,v,n,g,p,o,s,z,u,f
+t > h
+Q > u
+G > a
+p > h
+y > n,v
+o > n,r,t
+f > a
+X > e,a
+S > a
+e > t,v
+g > o
+u > r,v
+n > u,n,a,g,p,o,s,z,f,d
+d > n,g,p,o,s,z,u,f
+H > y
+l > d,n,g,p,o,s,z,u,f
+A > s
+r > n,a,v,i,g,p,o,s,z,u,f
+z > e
+s > a,v
+P > a
+B > r
+O > r
+i > t,x,n
+c > a
+h > o,n,g,p,s,z,u,f

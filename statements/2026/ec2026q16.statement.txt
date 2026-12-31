@@ -76,7 +76,77 @@ Final:   BBBBBBBBBBBBBBBBBBBBBBGGGGGGGGGGGGGGGGGGGGGGRRRRRRRRRRRRRRRRRRRRRRRRRR
 How many flips are required to group all tablets on the first shelf by shade?
 
 Part II
-...
+
+As soon as we finished arranging the first shelf, a deep
+
+ click! 
+
+echoed through the library.
+That seemed promising, so we moved on to the second shelf.
+It contained far more stone tablets than the first.
+Fortunately, their shades followed a repeating pattern, so I only wrote down one section of the sequence #YOUR_NOTES.
+The full shelf was made up of exactly
+ 10 
+copies of that noted section, laid end to end.
+I also spotted a new shade of stone and marked it
+ Y 
+in my notes.
+
+The second shelf had a counter of its own. Its carving showed several tablets being set back on the shelf,
+with a tally mark under each one. This counter would tick down once for every tablet we put back.
+The order of the flips followed the same rules as before, with the new shade treated just like the others.
+
+For each flip, we had to lift the whole section off the shelf and put its tablets back in reverse order.
+Every tablet we put back counted, even if it returned to the same spot.
+If we put the same tablet back in a later flip, it counted again.
+
+To set the counter before we began, we had to add up the lengths of all the flips needed to put the second shelf in order.
+
+Example based on the following notes:
+
+RRYGYBYG
+
+The actual shelf therefore contained:
+
+RRYGYBYGRRYGYBYGRRYGYBYGRRYGYBYGRRYGYBYGRRYGYBYGRRYGYBYGRRYGYBYGRRYGYBYGRRYGYBYG
+
+After following the same sorting procedure as before,
+the total number of tablets involved in all flips is
+
+ 1053 
+.
+
+What is the sum of the lengths of all flips required to arrange the second shelf?
 
 Part III
-...
+
+Another deep
+ click! 
+echoed through the library as the second shelf finally fell into order.
+Only one shelf remained between us and whatever mechanism was hidden inside this place.
+
+The third shelf was enormous.
+It stretched so far into the library that counting its tablets individually would have taken far too long.
+Fortunately, its arrangement followed the same kind of repeating pattern as before.
+I wrote down only one section #YOUR_NOTES, but this time
+the full shelf was made up of exactly
+ 100 
+copies of that section, laid end to end.
+
+At the far end I found another counter with a tally mark carved beneath each tablet, just like on the second shelf.
+I wondered what a third click might set in motion.
+Before we could find out, we had to add up the lengths of all the flips on the full shelf and set the counter.
+
+Example based on the following notes:
+
+RRYGGYBBYG
+
+With this sequence repeated
+ 100 
+times,
+the lengths of all the flips add up to
+
+ 135154 
+.
+
+What is the sum of the lengths of all flips required to arrange the third shelf?

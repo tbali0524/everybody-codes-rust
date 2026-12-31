@@ -198,7 +198,460 @@ After 7 seconds of flight, you can reach an area of warm air, which is large eno
 What is the highest altitude you can reach after the first 100 seconds of flight?
 
 Part II
-...
+
+ The crowds cheer and go wild with excitement! It's time for the race, the final event of the tournament, which could determine who gets into the Order!
+
+ Sir Greg presents the race area map and explains the rules. The top of the cliff is at an altitude of
+ 10000
+ meters. The map, in addition to the symbols from the training map, includes some checkpoints:
+ A
+,
+ B
+, and
+ C
+, which work in the same way as a regular
+ .
+ segment. Contestants must visit all these points in this exact order and then return to the starting point. Reaching point S after passing all the checkpoints stops the time measurement.
+
+ To land on the cliff, your altitude must be at least 10000 meters at the center of the S segment.
+
+ The participants put on their heat-detecting goggles to navigate more easily between air streams and wait for the starting signal. Everyone is searching desperately for the optimal path to ensure victory, but there is little time to decide. Maybe you can find the winning route? Your goal is to find the shortest time to reach all three checkpoints and go back to the starting position.
+
+ Example based on the following notes:
+
+####S####
+#-.+++.-#
+#.+.+.+.#
+#-.+.+.-#
+#A+.-.+C#
+#.+-.-+.#
+#.+.B.+.#
+#########
+
+The shortest possible time to reach all three checkpoints and go back is 24 seconds.
+
+####G####
+#-.+++.-#
+#.+.+.+.#
+#-.+.+.-#
+#A+.-.+C#
+#.+-.-+.#
+#.+.B.+.#
+#########
+
+time: 0
+alt: 10000
+
+####S####
+#-.+G+.-#
+#.+.+.+.#
+#-.+.+.-#
+#A+.-.+C#
+#.+-.-+.#
+#.+.B.+.#
+#########
+
+time: 1
+alt: 10001
+
+####S####
+#-.G++.-#
+#.+.+.+.#
+#-.+.+.-#
+#A+.-.+C#
+#.+-.-+.#
+#.+.B.+.#
+#########
+
+time: 2
+alt: 10002
+
+####S####
+#-.+++.-#
+#.+G+.+.#
+#-.+.+.-#
+#A+.-.+C#
+#.+-.-+.#
+#.+.B.+.#
+#########
+
+time: 3
+alt: 10001
+
+####S####
+#-.+++.-#
+#.G.+.+.#
+#-.+.+.-#
+#A+.-.+C#
+#.+-.-+.#
+#.+.B.+.#
+#########
+
+time: 4
+alt: 10002
+
+####S####
+#-.+++.-#
+#.+.+.+.#
+#-G+.+.-#
+#A+.-.+C#
+#.+-.-+.#
+#.+.B.+.#
+#########
+
+time: 5
+alt: 10001
+
+####S####
+#-.+++.-#
+#.+.+.+.#
+#-.+.+.-#
+#AG.-.+C#
+#.+-.-+.#
+#.+.B.+.#
+#########
+
+time: 6
+alt: 10002
+
+####S####
+#-.+++.-#
+#.+.+.+.#
+#-.+.+.-#
+#G+.-.+C#
+#.+-.-+.#
+#.+.B.+.#
+#########
+
+time: 7
+alt: 10001
+
+####S####
+#-.+++.-#
+#.+.+.+.#
+#-.+.+.-#
+#A+.-.+C#
+#G+-.-+.#
+#.+.B.+.#
+#########
+
+time: 8
+alt: 10000
+
+####S####
+#-.+++.-#
+#.+.+.+.#
+#-.+.+.-#
+#A+.-.+C#
+#.G-.-+.#
+#.+.B.+.#
+#########
+
+time: 9
+alt: 10001
+
+####S####
+#-.+++.-#
+#.+.+.+.#
+#-.+.+.-#
+#A+.-.+C#
+#.+-.-+.#
+#.G.B.+.#
+#########
+
+time: 10
+alt: 10002
+
+####S####
+#-.+++.-#
+#.+.+.+.#
+#-.+.+.-#
+#A+.-.+C#
+#.+-.-+.#
+#.+GB.+.#
+#########
+
+time: 11
+alt: 10001
+
+####S####
+#-.+++.-#
+#.+.+.+.#
+#-.+.+.-#
+#A+.-.+C#
+#.+-.-+.#
+#.+.G.+.#
+#########
+
+time: 12
+alt: 10000
+
+####S####
+#-.+++.-#
+#.+.+.+.#
+#-.+.+.-#
+#A+.-.+C#
+#.+-.-+.#
+#.+.BG+.#
+#########
+
+time: 13
+alt: 9999
+
+####S####
+#-.+++.-#
+#.+.+.+.#
+#-.+.+.-#
+#A+.-.+C#
+#.+-.-+.#
+#.+.B.G.#
+#########
+
+time: 14
+alt: 10000
+
+####S####
+#-.+++.-#
+#.+.+.+.#
+#-.+.+.-#
+#A+.-.+C#
+#.+-.-G.#
+#.+.B.+.#
+#########
+
+time: 15
+alt: 10001
+
+####S####
+#-.+++.-#
+#.+.+.+.#
+#-.+.+.-#
+#A+.-.+C#
+#.+-.-+G#
+#.+.B.+.#
+#########
+
+time: 16
+alt: 10000
+
+####S####
+#-.+++.-#
+#.+.+.+.#
+#-.+.+.-#
+#A+.-.+G#
+#.+-.-+.#
+#.+.B.+.#
+#########
+
+time: 17
+alt: 9999
+
+####S####
+#-.+++.-#
+#.+.+.+.#
+#-.+.+.-#
+#A+.-.GC#
+#.+-.-+.#
+#.+.B.+.#
+#########
+
+time: 18
+alt: 10000
+
+####S####
+#-.+++.-#
+#.+.+.+.#
+#-.+.+.-#
+#A+.-G+C#
+#.+-.-+.#
+#.+.B.+.#
+#########
+
+time: 19
+alt: 9999
+
+####S####
+#-.+++.-#
+#.+.+.+.#
+#-.+.G.-#
+#A+.-.+C#
+#.+-.-+.#
+#.+.B.+.#
+#########
+
+time: 20
+alt: 10000
+
+####S####
+#-.+++.-#
+#.+.+G+.#
+#-.+.+.-#
+#A+.-.+C#
+#.+-.-+.#
+#.+.B.+.#
+#########
+
+time: 21
+alt: 9999
+
+####S####
+#-.+++.-#
+#.+.G.+.#
+#-.+.+.-#
+#A+.-.+C#
+#.+-.-+.#
+#.+.B.+.#
+#########
+
+time: 22
+alt: 10000
+
+####S####
+#-.+G+.-#
+#.+.+.+.#
+#-.+.+.-#
+#A+.-.+C#
+#.+-.-+.#
+#.+.B.+.#
+#########
+
+time: 23
+alt: 10001
+
+####G####
+#-.+++.-#
+#.+.+.+.#
+#-.+.+.-#
+#A+.-.+C#
+#.+-.-+.#
+#.+.B.+.#
+#########
+
+time: 24
+alt: 10000
+
+ Additional example based on the following notes:
+
+###############S###############
+#+#..-.+.-++.-.+.--+.#+.#++..+#
+#-+-.+-..--..-+++.+-+.#+.-+.+.#
+#---.--+.--..++++++..+.-.#.-..#
+#+-+.#+-.#-..+#.--.--.....-..##
+#..+..-+-.-+.++..-+..+#-.--..-#
+#.--.A.-#-+-.-++++....+..C-...#
+#++...-..+-.+-..+#--..-.-+..-.#
+#..-#-#---..+....#+#-.-.-.-+.-#
+#.-+.#+++.-...+.+-.-..+-++..-.#
+##-+.+--.#.++--...-+.+-#-+---.#
+#.-.#+...#----...+-.++-+-.+#..#
+#.---#--++#.++.+-+.#.--..-.+#+#
+#+.+.+.+.#.---#+..+-..#-...---#
+#-#.-+##+-#.--#-.-......-#..-##
+#...+.-+..##+..+B.+.#-+-++..--#
+###############################
+
+The shortest possible time to reach all three checkpoints and go back is 78 seconds.
+
+ Another example, which is very unlikely to occur, yet might be useful for planning a good strategy:
+
+###############S###############
+#-----------------------------#
+#-------------+++-------------#
+#-------------+++-------------#
+#-------------+++-------------#
+#-----------------------------#
+#-----------------------------#
+#-----------------------------#
+#--A-----------------------C--#
+#-----------------------------#
+#-----------------------------#
+#-----------------------------#
+#-----------------------------#
+#-----------------------------#
+#-----------------------------#
+#--------------B--------------#
+#-----------------------------#
+#-----------------------------#
+###############################
+
+The shortest possible time to reach all three checkpoints and go back is 206 seconds.
+
+What is the shortest time to reach all three checkpoints and go back to the starting position?
 
 Part III
-...
+
+ Right when you were leading the race at the C checkpoint, a large, hot whirlwind unexpectedly appeared, carrying you further and further from land, higher and higher, way above the clouds to the very far north!
+
+ When the air stabilises, you notice a flock of moonstorks gliding right in front of you. You remember from the book of legends that these birds are very accurate measuring altitude, and they're using their extraordinary gliding skills at exactly
+ 384400
+ meters above sea level. At least you know your current altitude.
+
+ The sun has just set, but thanks to your goggles, you can still see the air streams. At this altitude, they are much more sparsely distributed, and strangely enough, they repeat a certain pattern infinitely to the south. #YOUR_NOTES You also notice some odd whirlwinds (marked with
+ #
+), which you decide to avoid just in case. It appears that everything is still located at exactly the same coordinates at every altitude, infinitely upwards and downwards.
+
+ In the distance, you see faint flashes. It's probably the pyromancers using their sparkballs to signal you which direction to fly. It seems very far away, but maybe if you find the right path, you will be able to make it home.
+
+ The warm air streams are too distant from each other to gain significant altitude, so you decide to navigate in a way that allows you to fly as many segments to the south as possible, until you reach an altitude of 0.
+
+ Example based on the following notes:
+
+#......S......#
+#-...+...-...+#
+#.............#
+#..+...-...+..#
+#.............#
+#-...-...+...-#
+#.............#
+#..#...+...+..#
+
+ The part of the map in the notes repeats infinitely to the south, so in fact, the real map looks like this:
+
+#......S......#  - notes
+#-...+...-...+#
+#.............#
+#..+...-...+..#
+#.............#
+#-...-...+...-#
+#.............#
+#..#...+...+..#
+#.............#  - repeat 1
+#-...+...-...+#
+#.............#
+#..+...-...+..#
+#.............#
+#-...-...+...-#
+#.............#
+#..#...+...+..#
+#.............#  - repeat 2
+#-...+...-...+#
+#.............#
+#..+...-...+..#
+#.............#
+#-...-...+...-#
+#.............#
+#..#...+...+..#
+...............  - continued
+
+ Below, you can find a few examples of how many segments you can travel south on this map, depending on your starting altitude:
+
+Altitude   Distance
+      1          1
+      2          2
+      3          3
+      4          4
+      5          5
+      6          6
+      7          7
+      8          9
+      9         10
+     10         11
+    100        190
+   1000       1990
+  10000      19990
+ 100000     199990
+ 384400     768790
+
+How many segments to the south can you possibly go with your current altitude,
+ 384400
+ meters?

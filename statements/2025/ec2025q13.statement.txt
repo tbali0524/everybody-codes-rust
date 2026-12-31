@@ -31,7 +31,72 @@ positions clockwise, the pointer will land on the number
 What number should the pointer of the first dial be set to?
 
 Part II
-...
+
+After setting the first dial, you hear a faint "click!" confirming that your interpretation of the documents is correct.
+
+The instructions for the second wheel are very similar, but instead of individual numbers, they contain entire ranges of numbers,
+for example,
+ 5-19 
+means the numbers
+ 5,6,7,8,9,10,11,12,13,14,15,16,17,18,19 
+.
+
+The method of adding numbers to the wheel is almost identical, but instead of alternately adding individual numbers,
+entire ranges of numbers are added on one side or the other. All numbers from the first range on the list should be added clockwise
+from
+ 1 
+. All numbers from the second range should be added counterclockwise from
+ 1 
+, and so on.
+
+To unlock the second lock, the dial must be turned
+ 20252025 
+positions clockwise, starting from the number
+ 1 
+.
+
+Example based on the following notes:
+
+
+10-15
+12-13
+20-21
+19-23
+30-37
+
+The entire first range
+ 10-15 
+is placed clockwise from
+ 1 
+:
+
+The second range, containing only numbers
+ 12 
+and
+ 13 
+, is placed in the opposite direction from
+ 1 
+.
+After adding all the ranges and listing all numbers in a clockwise direction, we get the following list:
+
+ 1,10,11,12,13,14,15,20,21,30,31,32,33,34,35,36,37,23,22,21,20,19,13,12 
+
+If we turn the dial
+ 20252025 
+positions clockwise, the pointer will land on the number
+ 30 
+.
+
+What number should the pointer of the second dial be set to?
 
 Part III
-...
+
+The third wheel differs from the second one only in size.
+There are more ranges on the list, and the numbers are larger, but all construction rules remain unchanged.
+Your solution for Part II should work for this one as well.
+
+To unlock the last lock, you need to turn the dial
+ 202520252025 
+positions clockwise.
+
+What number should the pointer of the third dial be set to?

@@ -37,7 +37,148 @@ The final answer for the second example is therefore 5 + 8 + 8 + 13 = 34 .
 What is the sum of the final points of all your sequences?
 
 Part II
-...
+
+The ornaments are starting to look quite impressive, but there is one small flaw.
+Sometimes the path lands on a point that has already been used before,
+making parts of the design overlap and become harder to appreciate.
+Rather than changing the jump lengths, you decide to refine the construction rules instead.
+
+The additional rule is simple: whenever a forward jump would land on a previously visited point,
+increase the destination by one until you reach the first unvisited point.
+Backward jumps still follow exactly the same rules as before.
+Draw each ornament of your new list #YOUR_NOTES using this updated method and determine its final point as before.
+
+Example based on the following notes:
+
+1,1,1,1,1
+5,1,2,3,4,5,1,2,3,4
+2,1,1,2,1,1,2,1,1,2,1,1
+5,1,2,1,2,7,1,2,1,2,7,1,2,1,2
+
+To understand the changes better, let us look again at the second, larger example from the previous part.
+
+The first sequence still moves only forwards and finishes at the point
+ 5 
+.
+
+1,1,1,1,1
+
+The second sequence now finishes at the point
+ 13 
+. Note that point
+ 5 
+is no longer visited twice.
+After the jumps
+ 5,1,2 
+, the next forward landing point would be 5, but point 5 had already been visited. Therefore, the landing point is increased to the next unvisited point, 6.
+
+5,1,2,3,4,5,1,2,3,4
+
+The third sequence also changes, but it is still quite artistic. It finishes at the point
+ 12 
+.
+
+2,1,1,2,1,1,2,1,1,2,1,1
+
+The final sequence is not affected by the changes and still finishes at the point
+ 13 
+.
+
+5,1,2,1,2,7,1,2,1,2,7,1,2,1,2
+
+The final answer is therefore 5 + 13 + 12 + 13 =
+ 43 
+.
+
+What is the sum of the final points of all your sequences?
 
 Part III
-...
+
+The ornaments already look beautiful,
+but to improve your chances of winning the competition, you decide to prepare one final design.
+You begin to wonder whether intersecting arcs might make the pattern feel too chaotic for such an elegant occasion.
+To create a cleaner design, this final version of the algorithm additionally avoids all crossings.
+Compared with the previous part, the additional restrictions are:
+
+if a backward jump would cause the new arc to cross an existing one, try moving forwards instead
+
+if a forward jump would cause a crossing, keep increasing its length by one until the arc no longer crosses any existing arc (while still following the forward-jump rules introduced in the previous parts)
+
+if no valid forward jump exists, skip that jump entirely and continue with the next jump length in the sequence
+
+Draw every ornament of your final list #YOUR_NOTES using the updated rules and determine its final point.
+
+Example based on the following notes:
+
+1,1,1,1,1
+5,1,2,3,4,5,1,2,3,4
+2,1,1,2,1,1,2,1,1,2,1,1
+5,1,2,1,2,7,1,2,1,2,7,1,2,1,2
+
+Once again, let us first analyse the same example as in the previous parts.
+
+The first sequence still moves only forwards and finishes at the point
+ 5 
+.
+
+1,1,1,1,1
+
+The second sequence now finishes at the point
+ 20 
+.
+
+5,1,2,3,4,5,1,2,3,4
+
+The third sequence reaches point
+ 1 
+, after which all remaining jump lengths are skipped.
+
+2,1,1,2,1,1,2,1,1,2,1,1
+
+The final sequence also cannot continue after reaching point
+ 1 
+.
+
+5,1,2,1,2,7,1,2,1,2,7,1,2,1,2
+
+The final answer is therefore 5 + 20 + 1 + 1 =
+ 27 
+.
+
+5,3,1,1
+5,3,1,1,5,1,1,3,4,8,1,1
+5,3,1,1,5,1,1,3,4,8,2,1
+10,9,9,8,8,7,7,6,6,5,5,4,4,3,3,2,2,1
+
+The second example shows several interesting cases.
+The first sequence finishes at point
+ 6 
+but it is worth noting that the length of the final forward jump increased from 1 to 5 to meet the new requirements.
+
+5,3,1,1
+
+The second sequence finishes at point
+ 17 
+. The last step of this sequence increased from 1 all the way to a length of 10.
+
+5,3,1,1,5,1,1,3,4,8,1,1
+
+The third sequence is a slight modification of the previous one. The jump
+ 2 
+cannot be performed, so it is skipped, and the pattern finally finishes at point
+ 7 
+.
+
+5,3,1,1,5,1,1,3,4,8,2,1
+
+The last sequence generates a spiral and skips many jumps along the way, eventually ending at point
+ 5 
+.
+
+10,9,9,8,8,7,7,6,6,5,5,4,4,3,3,2,2,1
+
+The final answer is therefore 6 + 17 + 7 + 5 =
+ 35 
+.
+
+What is the sum of the final points of all your sequences?

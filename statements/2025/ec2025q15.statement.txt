@@ -68,7 +68,55 @@ segments to reach the exit point E .
 What is the length of the shortest path to the exit point?
 
 Part II
-...
+
+Story section
+
+As you walk, you talk with the elder dragonduck and tell him your story -
+from your first night at the blacksmith’s to the present moment.
+While recalling your visit to the Sanctuary and your desire to find your family,
+you notice a slight look of contemplation on your companion’s face.
+
+When you finish your tale, your new friend tells you that every dragonduck egg is celebrated with great ceremony.
+It’s during these celebrations that the child’s name and the names of the parents are inscribed,
+but in the lineage you just saved, there hasn’t been a new egg in many, many years.
+Besides, both your name and your parents’ names have a completely different style.
+
+What truly proves your uniqueness is the score you achieved in the Dragon Chess Tournament .
+- Absolutely no dragonduck I know would be capable of achieving such a result, especially at such a young age - the elder dragonduck concludes.
+
+At the end of the planned route, you discover a staircase leading downward.
+You’re not sure what’s more suspicious -
+stairs in a place like this or the fact that they lead down instead of up.
+Nevertheless, you decide to find out what lies on the other side.
+
+It turns out there’s another tunnel at the bottom of the stairs.
+A whistle from the experienced dragonducks indicates that this tunnel has a similar single-wall layout to the previous one, but it is slightly larger #YOUR_NOTES.
+Given the success of the first plan, it seems reasonable to continue with it.
+
+What is the length of the shortest path to the exit point?
 
 Part III
-...
+
+Story section
+
+As you travel through the tunnel, the elder dragonduck recounts a legend that - as he says -
+has been passed down among dragonducks for many generations.
+
+- Long ago, in times no one remembers, there existed Golden Ducks, wielding power so immense they could shape reality itself.
+Their abilities surpassed anything we know.
+They could see paths of the future, command flames hotter than the sun, and with a single flap of their wings, banish darkness.
+But one day... they vanished. No one knows what happened to them. They left no traces or writings behind. As if they simply dissolved in time.
+
+Everyone listens in silence, and you feel your heart beating faster.
+
+- According to legend, they formed a partnership with dragons, and that was the beginning of all dragonducks.
+The Golden Ducks passed down some unique traits to their children, but they became less noticeable over time.
+Our skills are still very impressive, but if the story is true, they were much stronger in the past.
+
+Another staircase down, and another tunnel at its end. This time, however, the echo of the whistles lasts much longer.
+The wall must be truly long #YOUR_NOTES, but just like before,
+it definitely doesn’t intersect itself at any point.
+The endpoint seems somewhat different though. Could it be the exit to the outside? At this stage, you're already able to quickly plan
+the shortest path in exactly the same way as in the earlier parts of your journey.
+
+What is the length of the shortest path to the exit point?
